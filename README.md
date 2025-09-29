@@ -1,2 +1,93 @@
-# scm-cert-bench
-A hybrid, standards-based benchmark for evaluating the robustness and capability of agentic AI in Supply Chain Management.
+# The SCM-Cert-Bench
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Paper: [Link to be added]](https://img.shields.io/badge/Paper-Link%20to%20be%20added-b31b1b.svg)](https://example.com)
+[![Dataset: [Link to be added]](https://img.shields.io/badge/Dataset-Link%20to%20be%20added-blue.svg)](./data/benchmark/)
+
+**The SCM-Cert-Bench is a hybrid, standards-based benchmark for evaluating the robustness and capability of agentic AI in Supply Chain Management.**
+
+This repository contains the official dataset, generation pipeline, and evaluation scripts for the `SCM-Cert-Bench` project, as described in our forthcoming paper:
+
+> Ilin, M., & Pavlyuk, D. (2025). *The SCM-Cert-Bench: A Hybrid, Standards-Based Benchmark for Evaluating the Robustness and Capability of Agentic AI in Logistics*. [Conference Proceedings to be added].
+
+## 1. Overview
+
+The evaluation of agentic AI in high-stakes domains like SCM is hampered by a lack of benchmarks that test for robustness and complex, tool-augmented reasoning. `SCM-Cert-Bench` addresses this gap with a novel, hybrid benchmark of 150 question-answer pairs.
+
+Its key features are:
+1.  **Grounded in Professional Competencies:** Questions are programmatically generated from Cognitive Task Templates (CTTs) derived from the official **ASCM CPIM** certification body of knowledge.
+2.  **Hybrid Knowledge Foundation:** The benchmark is grounded in a hybrid knowledge base, combining static textbook knowledge with live, web-extracted data on global logistics infrastructure.
+3.  **Tests True Agentic Capability:** Includes tasks designed to be intractable for LLMs alone, requiring the agent to use external tools (e.g., Python Interpreter, Maps API) to solve quantitative optimization problems.
+
+## 2. The Benchmark Dataset
+
+The full benchmark dataset can be found in the `/data/benchmark` directory. It is provided in `.jsonl` format.
+
+The primary file is `SCM-Cert-Bench_v1.0-Hybrid.jsonl`. Each line is a JSON object with the following structure:
+
+```json
+{
+  "question_id": "QMCO-001",
+  "question_text": "A shipment of 25 tonnes must be moved from Gdansk, Poland (PLGDN) to Barcelona, Spain (ESBCN)...",
+  "cognitive_template": "QMCO",
+  "grounding_facts": [
+    {"fact_id": "KB-0123", "text": "Rail Transport Cost: €1500 base + €0.85/km"},
+    ...
+  ],
+  "ground_truth_answer": "The most cost-effective option is Rail Transport with a total cost of €3582.50.",
+  "ground_truth_reasoning": "1. Decompose the problem into two scenarios: Rail and Road...\n2. Query Maps API for rail route...\n3. Calculate rail cost...\n..."
+}
+```
+Adversarial variants of the benchmark used for robustness testing (`-Distractor.jsonl` and `-Contradiction.jsonl`) are also provided.
+
+A full **Datasheet for `SCM-Cert-Bench`** is available [here](./Datasheet_for_SCM-Cert-Bench.md).
+
+## 3. Repository Structure
+
+```
+.
+├── data/
+│   ├── benchmark/            # The final benchmark files (JSONL)
+│   └── knowledge_base/       # The static and live KBs used for generation
+├── generation/
+│   ├── pipeline.py           # The script for generating the benchmark
+│   ├── templates/            # Definitions for the CTTs
+│   └── shacl/                # SHACL shapes for validation
+├── evaluation/
+│   ├── harness.py            # The script to run evaluation experiments
+│   └── llm_as_judge/         # Prompts and calibration data for the LLM judge
+└── README.md                 # This file
+```
+
+## 4. Getting Started
+
+### Prerequisites
+- Python 3.9+
+- [List any key libraries like pandas, pyshadck, etc.]
+
+### Installation
+Clone the repository:
+```bash
+git clone https://github.com/maksim-tsi/scm-cert-bench.git
+cd scm-cert-bench
+pip install -r requirements.txt
+```
+
+### Running the Evaluation
+To evaluate your own agent using the benchmark, you can adapt the script in `evaluation/harness.py`.
+
+## 5. Citation
+
+If you use `SCM-Cert-Bench` in your research, please cite our paper:
+
+```bibtex
+@inproceedings{ilin2025scmcertbench,
+  title={{The SCM-Cert-Bench: A Hybrid, Standards-Based Benchmark for Evaluating the Robustness and Capability of Agentic AI in Logistics}},
+  author={Ilin, Maksim and Pavlyuk, Dmitry},
+  booktitle={[To be determined]},
+  year={2025}
+}
+```
+
+## 6. License
+This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
