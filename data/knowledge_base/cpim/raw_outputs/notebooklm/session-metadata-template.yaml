@@ -1,0 +1,68 @@
+---
+session_id: "notebooklm-YYYY-MM-DD-kb-cpim-XXX"
+date: "YYYY-MM-DD"
+tool: "Google NotebookLM"
+source_id: "KB-CPIM-XXX"
+source_title: "[CPIM Part X: Module Name]"
+certification_level: "CPIM Part 1|Part 2"
+module: "Module X: [Module Name]"
+section: "Section X: [Section Name]"
+topic: "Topic X: [Topic Name] (if applicable)"
+reviewer: "[Your Name]"
+status: "draft"  # draft | review | approved
+
+# Generation Statistics
+mcqs_generated: 0
+mcqs_approved: 0
+mcqs_rejected: 0
+rejection_reasons: []
+
+# Cognitive Task Template Distribution
+ctt_distribution:
+  PR: 0   # Procedural Recall
+  DR: 0   # Diagnostic Reasoning
+  QMCO: 0 # Multi-Criteria Optimization
+  QOPT: 0 # Quantitative Optimization
+  QANA: 0 # Quantitative Analysis
+  QDES: 0 # Qualitative Design
+  QEVAL: 0 # Qualitative Evaluation
+
+# Difficulty Distribution
+difficulty_distribution:
+  basic: 0
+  intermediate: 0
+  advanced: 0
+
+# Content Coverage
+learning_objectives_covered: []
+key_concepts_extracted:
+  - "[Concept 1]"
+  - "[Concept 2]"
+apics_terminology_used:
+  - "[Term 1: Definition]"
+  - "[Term 2: Definition]"
+
+# Quality Assessment
+quality_notes: |
+  [Observations about question quality]
+  - Alignment with CPIM standards
+  - Distractor plausibility
+  - Clarity and precision
+  - Terminology consistency
+
+# Issues and Concerns
+issues: []
+
+# Next Steps
+next_steps:
+  - "[Action item 1]"
+  - "[Action item 2]"
+
+# Session Notes
+notes: |
+  [Add detailed notes about the extraction session]
+  - Session focus and approach
+  - NotebookLM prompts used
+  - Challenges encountered
+  - Insights gained
+---

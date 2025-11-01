@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-YYYY-MM-DD-kb-cpim-XXX",
+    "source_id": "KB-CPIM-XXX",
+    "source_title": "[CPIM Part X: Module Name]",
+    "module": "Module X: [Module Name]",
+    "section": "Section X: [Section Name]",
+    "topic": "Topic X: [Topic Name] (optional)",
+    "generated_date": "YYYY-MM-DD",
+    "tool": "Google NotebookLM",
+    "reviewer": "[Your Name]",
+    "status": "draft"
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "[Question text - should test certification-level competency]",
+      "options": [
+        "A) [Option A - ensure realistic distractors]",
+        "B) [Option B]",
+        "C) [Option C]",
+        "D) [Option D]"
+      ],
+      "correct_answer": "A",
+      "explanation": "[Why this answer is correct, with reasoning. Reference APICS definitions if applicable]",
+      "source_citation": "APICS CPIM Part X Exam Content Manual, Module X: [Module Name], Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "PR",
+      "apics_terminology": ["term1", "term2"],
+      "learning_objective": "[Optional: specific CPIM learning objective tested]"
+    },
+    {
+      "id": "mcq-002",
+      "question": "[Question text]",
+      "options": [
+        "A) [Option A]",
+        "B) [Option B]",
+        "C) [Option C]",
+        "D) [Option D]"
+      ],
+      "correct_answer": "B",
+      "explanation": "[Explanation with reasoning]",
+      "source_citation": "APICS CPIM Part X Exam Content Manual, Module X: [Module Name], Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "DR",
+      "apics_terminology": [],
+      "learning_objective": ""
+    }
+  ],
+  "notes": "[Add any session notes here about the extraction quality, coverage, or issues]"
+}
