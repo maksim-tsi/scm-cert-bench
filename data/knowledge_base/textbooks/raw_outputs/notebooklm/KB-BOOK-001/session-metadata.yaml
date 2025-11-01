@@ -36,40 +36,86 @@ chapters_completed:
       - QEVAL: 2 questions (centralization mechanism, Newsvendor strategy, policy comparison)
       - DR: 1 question (Steel Works inventory inefficiency diagnosis)
 
-  - chapter: "6"
-    title: "Supply Chain Integration"
-    focus: "Strategic Framework and Integration Strategy - QMCO & QEVAL"
+  - chapter: "7"
+    title: "Distribution Strategies"
+    focus: "Network Design and Strategy Alignment - QMCO & PR"
     mcqs_generated: 15
     mcqs_approved: 0
     mcqs_pending_review: 15
     mcqs_rejected: 0
     facts_extracted: 0
-    prompt_used: "All three KB-BOOK-001 specialized prompts (Case Study Diagnostic, Strategic Trade-Off, Analytical Model Application)"
+    prompt_used: "All three KB-BOOK-001 specialized prompts (Strategic Application, Core Trade-Off, Framework Logic)"
     topics_covered:
-      - Push-Pull Boundary Positioning
-      - Risk Pooling and Postponement
-      - Demand-Driven Strategies (Continuous Replenishment)
-      - Strategic Trade-Offs (Cost vs. Responsiveness, Economies of Scale vs. Uncertainty)
-      - Product Clockspeed and Strategy Alignment
-      - Coefficient of Variation in Strategy Matching
-      - Lead Time Impact on Safety Stock
-      - Newsvendor Model Application
-      - Base-Stock Policy Components
-      - Case Studies (Dell, ChemCorp, Sport Obermeyer, Barilla, Zara)
+      - Traditional Warehousing Strategy and Risk Pooling
+      - Cross-Docking (Storage Time <12 hours) and FTL Requirements
+      - Direct Shipment Strategy for Perishables and Bulk Items
+      - Transshipment and Inventory Pooling Implementation
+      - Product-Strategy Alignment (Volume, Uncertainty, Lead Time)
+      - Centralization vs. Decentralization Trade-offs
+      - Two-Tier Network Configuration and Product Positioning
+      - Inventory Cost vs. Transportation Cost Trade-offs
+      - Inventory Holding vs. Operational Cost Trade-offs
+      - Safety Stock Reduction through Demand Aggregation
+      - Reverse Logistics Complexity and Disposition Decisions
+      - Forecast Horizon Extension in Direct Shipment
+      - Information System Requirements for Transshipment
+      - Customer Response Time Implications of Centralization
     question_types:
-      - QMCO: 6 questions (strategic trade-off scenarios)
-      - QEVAL: 4 questions (case study evaluation and diagnosis)
-      - QOPT: 2 questions (analytical model optimization - Newsvendor, lead time reduction)
-      - QANA: 2 questions (analytical model analysis - CV, base-stock components)
-      - DR: 1 question (diagnostic reasoning for integration failure)
+      - QDES: 2 questions (design distribution strategies)
+      - QEVAL: 3 questions (evaluate distribution approaches)
+      - QMCO: 5 questions (trade-off analysis in network design)
+      - PR: 4 questions (procedural recall of definitions and requirements)
+      - DR: 1 question (diagnostic reasoning on forecast implications)
+
+  - chapter: "9"
+    title: "Procurement and Outsourcing Strategies"
+    focus: "Sourcing Strategy and Make/Buy Decisions - QDES & QMCO"
+    mcqs_generated: 15
+    mcqs_approved: 0
+    mcqs_pending_review: 15
+    mcqs_rejected: 0
+    facts_extracted: 0
+    prompt_used: "All three KB-BOOK-001 specialized prompts (Strategic Application, Strategic Trade-Off, Framework Logic)"
+    topics_covered:
+      - Kraljic Supply Matrix (Figure 9-4) and Item Classification
+      - Strategic Items Strategy (Long-term Partnerships)
+      - Leverage Items Strategy (Cost Minimization)
+      - Bottleneck Items Strategy (Supply Continuity)
+      - Make/Buy Decision Framework (Table 9-5)
+      - Integral vs. Modular Product Strategy
+      - Hierarchical Outsourcing Model
+      - Loss of Competitive Knowledge Risk (IBM PC Case)
+      - Portfolio Contracts for Commodity Products
+      - Single-Source vs. Multi-Source Trade-offs
+      - Supplier Footprint and Geographic Strategy
+      - E-Procurement and Administrative Cost Reduction
+      - Functional vs. Innovative Product Sourcing
+      - Conflicting Objectives in Outsourcing Relationships
+    question_types:
+      - QDES: 2 questions (design strategic sourcing approaches)
+      - QEVAL: 3 questions (evaluate sourcing frameworks and decisions)
+      - QMCO: 5 questions (trade-off analysis in sourcing strategy)
+      - DR: 2 questions (diagnostic reasoning for outsourcing risks)
+      - PR: 3 questions (procedural recall of frameworks and definitions)
 
 session_totals:
-  total_mcqs_generated: 30
+  total_chapters_processed: 4
+  total_mcqs_generated: 60
   total_mcqs_approved: 0
-  total_mcqs_pending_review: 30
+  total_mcqs_pending_review: 60
   total_mcqs_rejected: 0
   total_facts_extracted: 0
-  approval_rate: "0% (pending review)"
+  ctt_distribution:
+    QOPT: 4
+    QANA: 5
+    QMCO: 23
+    QEVAL: 10
+    QDES: 6
+    DR: 11
+    PR: 1
+  generation_status: "Phase A: Ch. 2, Ch. 6, Ch. 7, and Ch. 9 generation complete (60 MCQs). All 4 strategic chapters covered. Ready for curation phase: select 25-30 best MCQs for few-shot examples file."
+  last_updated: "2025-11-02"
+  revision: "v1.4"
 
 generation_approach: |
   NotebookLM was used with MBA supply chain strategy and operations expertise persona.

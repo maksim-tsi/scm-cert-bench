@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-02-kb-001-ch9",
+    "book_id": "KB-BOOK-001",
+    "book_title": "Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies",
+    "chapter": "Chapter 9: Procurement and Outsourcing Strategies",
+    "generated_date": "2025-11-02",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "notes": "15 high-quality MCQs spanning three design categories: Strategic Application (QDES/QEVAL), Strategic Trade-Offs (QMCO), and Framework Logic (DR/PR). All questions grounded in Chapter 9 frameworks: Kraljic Supply Matrix (Figure 9-4), Make/Buy Decision Framework (Table 9-5), and Hierarchical Outsourcing Model. Strong emphasis on procurement strategy trade-offs (cost vs. risk, outsourcing vs. knowledge retention, efficiency vs. responsiveness)."
+  },
+  "mcqs": [
+    {
+      "id": "ch9-mcq-001",
+      "category": "Strategic Application - Kraljic Matrix Strategic Items",
+      "question": "You are reviewing the sourcing strategy for the core transmission system used in your company's heavy-duty vehicles. This system accounts for a very large percentage of the final product cost, and there are only two qualified global suppliers. A disruption in supply would immediately halt production across all assembly lines. According to the Kraljic Supply Matrix (Figure 9-4), how should this component, characterized by high profit impact and high supply risk, be classified, and what primary procurement strategy should be adopted?",
+      "options": [
+        "A. Leverage Item; exploit purchasing power through forced competition.",
+        "B. Bottleneck Item; ensure continuous supply primarily through redundant inventory.",
+        "C. Non-Critical Item; simplify and automate the requisition process.",
+        "D. Strategic Item; focus on developing long-term partnerships and deep integration with suppliers."
+      ],
+      "correct_answer": "D",
+      "explanation": "The component is classified as a Strategic Item because both the impact on profit (large portion of system cost) and the supply risk (few capable suppliers/disruption stops production) are high. For Strategic Items, the appropriate supply strategy is to focus on long-term partnerships with suppliers to manage the complex relationship and high risks inherent in these key components. This approach often involves using analytical techniques, supply contracts, strategic partnering, and risk mitigation strategies.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Kraljic Supply Matrix (Figure 9-4)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch9-mcq-002",
+      "category": "Strategic Application - Kraljic Matrix Leverage Items",
+      "question": "Your firm purchases millions of standard stainless-steel fasteners annually. These fasteners are a commodity product available from dozens of qualified suppliers worldwide, meaning supply risk is extremely low. However, due to the sheer volume purchased, the total annual spending on fasteners represents a high proportion of the firm's total purchased cost. Based on the Kraljic Supply Matrix, what is the most appropriate procurement objective for this component, which has high profit impact but low supply risk?",
+      "options": [
+        "A. Form strategic alliances to co-design customized fasteners.",
+        "B. Exploit purchasing power to minimize total cost by forcing competition among multiple suppliers.",
+        "C. Simplify the procurement process using online catalogs and decentralized ordering.",
+        "D. Focus on long-term contracts primarily to ensure capacity reservation."
+      ],
+      "correct_answer": "B",
+      "explanation": "This component falls into the Leverage Items quadrant: low supply risk (many suppliers) and high profit impact (high purchase volume). For these items, the optimal procurement strategy is to exploit purchasing power and minimize cost, often by forcing competition among suppliers (e.g., through reverse auctions).",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Kraljic Supply Matrix (Figure 9-4)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch9-mcq-003",
+      "category": "Strategic Application - Make/Buy Decision Integral Products",
+      "question": "Your company is developing a new line of proprietary, complex industrial laser cutting machines. The core laser engine is an integral component of the machine's architecture, meaning its performance is highly dependent on how it interacts with the rest of the system. Your firm currently has the specialized manufacturing capacity internally, but lacks the specific deep knowledge and engineering expertise required to design the next generation of laser optics. According to the framework for make/buy decisions (Table 9-5), what strategic conclusion should be drawn about the future sourcing of this integral component?",
+      "options": [
+        "A. Outsourcing is appropriate, as having internal capacity is less critical for modular products.",
+        "B. The firm should maintain its current internal production (make), as internal capacity dependency outweighs the knowledge dependency.",
+        "C. The firm should invest to acquire the necessary knowledge internally or partner strategically, because failing to capture both knowledge and capacity for an integral component suggests the firm is potentially \"in the wrong business\" or risks losing future competitive advantage.",
+        "D. Outsourcing the manufacturing is a low-risk option because aggregate forecasts for integral components are highly accurate."
+      ],
+      "correct_answer": "C",
+      "explanation": "The framework distinguishes between modular and integral products based on dependencies on knowledge and capacity. For integral products (like the laser engine), capturing both knowledge and capacity is highly important. If the firm lacks the required knowledge to design the next generation, outsourcing is risky because it could transfer core knowledge to a supplier or competitor. The strategy must therefore be to close the knowledge gap immediately—either by developing in-house capability, acquiring a supplier, or developing strategic partnering—to ensure long-term viability in this core area.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Make/Buy Decision Framework (Table 9-5)",
+      "difficulty": "advanced",
+      "ctt": "QDES"
+    },
+    {
+      "id": "ch9-mcq-004",
+      "category": "Strategic Application - Hierarchical Outsourcing Model",
+      "question": "You are sourcing a highly customized microprocessor used in a new, cutting-edge consumer electronics product. This chip is highly important to the customer experience, has a fast technology clockspeed, but your firm currently has a weak competitive position relative to specialized chip designers/manufacturers. Based on the hierarchical model for component outsourcing, what strategic sourcing decision should the firm prioritize?",
+      "options": [
+        "A. Outsource the component entirely, as long as the component architecture is modular.",
+        "B. Outsource to a low-cost country to minimize total landed cost, given the lack of competitive advantage.",
+        "C. Invest aggressively to develop in-house capability, acquire a key supplier, or develop strategic partnering, depending on the number of capable suppliers available.",
+        "D. Utilize a Pure Push supply chain strategy to maximize manufacturing economies of scale."
+      ],
+      "correct_answer": "C",
+      "explanation": "This scenario involves critical criteria defined in the hierarchical model: high customer importance, fast clockspeed, and weak competitive position. When the component is critical and technology changes rapidly but the firm is weak, the textbook prescribes a necessity to rapidly acquire the required competitive edge. The strategies suggested are to invest to develop in-house capability, acquire a supplier, or develop strategic partnering.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Hierarchical Outsourcing Model",
+      "difficulty": "advanced",
+      "ctt": "QDES"
+    },
+    {
+      "id": "ch9-mcq-005",
+      "category": "Strategic Application - Portfolio Contracts",
+      "question": "Your electronics company must procure DRAM memory chips (a commodity product). Demand for finished products using this memory is highly uncertain, and market prices for the chips fluctuate wildly. A single, fixed commitment long-term contract presents high inventory risk and financial risk. To effectively hedge the inventory risk, price risk, and shortage risk associated with procuring this commodity product, which procurement strategy outlined in Chapter 9 is most appropriate?",
+      "options": [
+        "A. Long-Term Contracts (Fixed Commitment) only, to eliminate all price risk.",
+        "B. Spot Market Purchases only, to ensure maximum flexibility and lowest immediate purchase price.",
+        "C. Portfolio Contracts, combining fixed commitment (long-term), option contracts, and spot market purchases to hedge against multiple risks simultaneously.",
+        "D. A Pure Push sourcing strategy focusing on large batch purchasing to maximize economies of scale."
+      ],
+      "correct_answer": "C",
+      "explanation": "Commodity products often expose the buyer to inventory risk, price risk, and shortage risk. Long-term fixed contracts eliminate price risk but maximize inventory risk. The textbook specifically recommends the Portfolio Contract approach for commodity products like memory. This strategy strategically combines low-price, low-flexibility long-term contracts (base commitment), reasonable price, better flexibility option contracts (capacity reservation), and no-commitment spot purchases to achieve an optimal expected profit and minimize overall risk exposure.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Portfolio Contracts for Commodity Products",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch9-mcq-006",
+      "category": "Strategic Trade-Off - Outsourcing Core Competency",
+      "question": "TechCore produces a proprietary, highly complex industrial component that is integral to the performance and customer experience of its flagship product line. TechCore currently manufactures this component internally (capacity exists) but recognizes it lacks the cutting-edge knowledge required to design the next generation of the component. A Contract Manufacturer (CM) has offered a significant cost reduction (15% unit cost saving) if TechCore fully outsources the component production and design immediately. Evaluating the trade-off between immediate cost savings and long-term strategic viability for this integral component, what should TechCore's primary strategic focus be?",
+      "options": [
+        "A. Accept the outsourcing offer to realize immediate cost savings, since the component architecture is integral and complex, making the internal learning curve too steep.",
+        "B. Outsource capacity immediately to the CM to reduce costs, but retain all design and development knowledge internally.",
+        "C. Decline immediate full outsourcing and instead focus investment on acquiring the necessary knowledge internally or through strategic partnering, as integral components require both knowledge and capacity for long-term competitive advantage.",
+        "D. Since the company lacks the knowledge, it should conclude it is \"in the wrong business\" and divest the entire product line immediately."
+      ],
+      "correct_answer": "C",
+      "explanation": "The make/buy framework suggests that for integral products (where failure in one part significantly impacts the system), capturing both knowledge and capacity is paramount for competitive differentiation. If a firm lacks the knowledge for an integral component, outsourcing risks transferring core expertise to the supplier, jeopardizing future product competitiveness (loss of competitive knowledge). The firm must first secure the missing knowledge, either by internal investment, acquisition, or strategic partnership, before considering outsourcing, especially if the competitive position is weak and the component is critical.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Knowledge and Competitive Advantage",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch9-mcq-007",
+      "category": "Strategic Trade-Off - Single vs. Multi-Sourcing",
+      "question": "A heavy equipment manufacturer is sourcing a specialized hydraulic valve. The valve is inexpensive (low profit impact) but is engineered specifically for safety regulations, meaning only three global suppliers are qualified to produce it (high supply risk). A disruption of this component would halt the final assembly line for months. Supplier A offers a 10% unit cost discount if the manufacturer commits to a single-source, high-volume contract (Leverage strategy). Applying the Kraljic Matrix framework, how should the manufacturer resolve the trade-off between maximizing cost savings (single sourcing) and mitigating catastrophic risk (multi-sourcing)?",
+      "options": [
+        "A. Accept the single-source contract to leverage purchasing power, as the item has a high volume/profit impact.",
+        "B. Reject the single-source contract and implement dual sourcing or carry high safety stock, as this component is a Bottleneck Item where ensuring continuous supply is the primary objective, even at a premium cost.",
+        "C. Classify the item as a Non-Critical item and automate procurement since the unit cost is low, ignoring supply risk.",
+        "D. Classify the item as a Strategic Item and immediately acquire one of the suppliers to secure both knowledge and capacity."
+      ],
+      "correct_answer": "B",
+      "explanation": "This component is categorized as a Bottleneck Item (low profit impact, high supply risk). For Bottleneck Items, the strategic focus shifts entirely away from cost minimization (exploiting purchasing power) toward ensuring continuous supply. Accepting a single-source contract maximizes risk exposure to potentially critical supply disruptions. The appropriate strategy includes risk mitigation tactics such as carrying high inventory (stock) or utilizing dual sourcing to maintain supply continuity, even if this means incurring higher per-unit costs.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Bottleneck Item Strategy (Figure 9-4)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch9-mcq-008",
+      "category": "Strategic Trade-Off - Sourcing Footprint and Product Type",
+      "question": "An apparel retailer, similar to Zara, is designing its supplier footprint for two product categories: Basic Denim Jeans (low demand uncertainty, slow clockspeed) and Seasonal Designer Blouses (high demand uncertainty, fast clockspeed). To optimize the supply chain strategy for these two categories, what trade-off must be made regarding the sourcing footprint, and how should it be implemented?",
+      "options": [
+        "A. Source both items from nearby suppliers to ensure rapid replenishment and responsiveness, trading cost efficiency for speed.",
+        "B. Source both items from low-cost countries (LCCs) to minimize total landed cost, accepting longer lead times and higher inventory risk.",
+        "C. Source Basic Denim Jeans from LCCs to minimize Total Landed Cost (efficiency focus), but source Seasonal Designer Blouses locally or use fast freight to reduce lead time (responsiveness focus).",
+        "D. Source Basic Denim Jeans locally to allow for continuous replenishment, and source Seasonal Designer Blouses from LCCs due to their higher profit margins."
+      ],
+      "correct_answer": "C",
+      "explanation": "This is a classic application of matching the product type (Functional vs. Innovative) to the appropriate supply chain strategy. Basic Denim Jeans are Functional products (low uncertainty, low margin), requiring a Push strategy focused on Total Landed Cost minimization. This is best achieved by sourcing from LCCs. Seasonal Designer Blouses are Innovative products (high uncertainty, fast clockspeed), requiring a Pull strategy focused on responsiveness and lead time reduction. This typically requires local sourcing or the use of expensive, short-lead-time transportation (like air freight).",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Functional vs. Innovative Product Sourcing",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch9-mcq-009",
+      "category": "Strategic Trade-Off - Conflicting Partner Objectives",
+      "question": "An Original Equipment Manufacturer (OEM) outsources the production of sub-assemblies to a Contract Manufacturer (CM). The OEM operates in a high-tech sector where demand forecasts are volatile. The OEM requires the CM to maintain high capacity flexibility (the ability to ramp production up or down quickly) to buffer the OEM from demand uncertainty. The CM's profitability, however, depends heavily on stable, long production runs to maximize facility utilization (economies of scale). Which strategic tension inherently arises from this outsourcing relationship, and what tool is typically used to align these conflicting objectives?",
+      "options": [
+        "A. The trade-off between increasing capacity redundancy (CM's cost) and reducing lead time (OEM's benefit), which is resolved through centralized information sharing.",
+        "B. The trade-off between price risk (CM's risk) and inventory risk (OEM's risk), which is resolved by shifting inventory ownership to the CM (VMI).",
+        "C. The conflict between the CM's objective of stable, long-term commitment (efficiency) and the OEM's objective of production flexibility (responsiveness), which is resolved using carefully designed supply contracts.",
+        "D. The risk of the OEM losing competitive knowledge, which is resolved by eliminating all outsourcing and bringing production back in-house."
+      ],
+      "correct_answer": "C",
+      "explanation": "Outsourcing creates conflicting objectives between the buyer (OEM) and the supplier (CM). The OEM prioritizes flexibility and responsiveness to meet volatile demand, requiring the CM to frequently adjust production volumes. The CM, with typically smaller margins, requires long-term, stable commitments to justify capital investment and minimize cost. This strategic tension is best resolved not by eliminating the outsourcing relationship, but by using effective supply contracts (e.g., pay-back or cost-sharing contracts) designed specifically to share risk and incentive between the parties, thereby motivating the CM to act in a way that maximizes overall supply chain profit (global optimization).",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Conflicting Objectives and Supply Contracts",
+      "difficulty": "advanced",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch9-mcq-010",
+      "category": "Strategic Trade-Off - Financial Risk vs. Inventory Risk",
+      "question": "A computer manufacturer is procuring dynamic random-access memory (DRAM) chips. DRAM is a commodity product subject to high price volatility and supply shortages. If the manufacturer enters a long-term contract (fixed commitment), the price is low, but the manufacturer bears all the demand risk (inventory risk). If the manufacturer relies solely on the spot market, it avoids inventory risk but faces high price and shortage risk. To optimally manage the procurement trade-off for this commodity item (high price and inventory volatility), which sourcing strategy is recommended?",
+      "options": [
+        "A. Utilize Long-Term Fixed Commitment Contracts exclusively, trading high inventory risk for the elimination of financial risk.",
+        "B. Rely exclusively on Spot Market Purchases, trading high price and shortage risk for maximum flexibility.",
+        "C. Implement a Portfolio Contract strategy, strategically combining fixed commitment, option contracts, and spot purchases to hedge against inventory, price, and shortage risks.",
+        "D. Implement a cost-sharing contract, since the commodity component is a strategic item."
+      ],
+      "correct_answer": "C",
+      "explanation": "For commodity products like memory, volatile prices and uncertain demand expose the buyer to inventory risk, price risk, and shortage risk simultaneously. The strategic approach to mitigate these competing risks is the Portfolio Contract. This strategy involves committing a base amount via low-price, low-flexibility long-term contracts (covering expected demand), purchasing capacity via option contracts (providing flexibility against demand uncertainty), and leaving a final portion for spot purchases (for unexpected, late needs or unexpected price drops). This blend balances risk and optimizes expected profit.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Portfolio Contracts",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch9-mcq-011",
+      "category": "Framework Logic - Make/Buy Decision Product Architecture",
+      "question": "AutoCorp is deciding whether to outsource the design and manufacture of its standard car battery (a modular component whose performance is not critically dependent on the rest of the car's system architecture). AutoCorp currently has the internal manufacturing capacity but recognizes a specialized battery firm possesses superior, cutting-edge knowledge in materials science required for next-generation, higher-capacity designs. According to the framework for make/buy decisions (Table 9-5), what strategic action is recommended for AutoCorp regarding this component?",
+      "options": [
+        "A. Outsource capacity immediately to the specialized firm, as capacity is less critical for modular products, but invest to acquire the design knowledge in-house.",
+        "B. Invest immediately in building internal knowledge and capacity, as both are critical for all component types.",
+        "C. Maintain internal production (make), as internal capacity dependency outweighs the lack of specialized knowledge for modular products.",
+        "D. Fully outsource both knowledge and capacity, as the product is modular and a third-party manufacturer can aggregate volume for efficiency."
+      ],
+      "correct_answer": "A",
+      "explanation": "The framework differentiates strategies based on product architecture and dependencies. For modular products, capturing knowledge (design and expertise) is paramount, while having internal production capacity is less critical. Since AutoCorp lacks cutting-edge knowledge, it must prioritize acquiring or developing that expertise. However, because the product is modular, outsourcing the manufacturing capacity to a specialist who can leverage economies of scale is a viable strategy to reduce costs, provided AutoCorp manages the relationship to retain strategic knowledge and design control.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Make/Buy Decision Framework (Table 9-5)",
+      "difficulty": "advanced",
+      "ctt": "DR"
+    },
+    {
+      "id": "ch9-mcq-012",
+      "category": "Framework Logic - Kraljic Matrix Classification",
+      "question": "In the Kraljic Supply Matrix (Figure 9-4), what combination of factors defines a Strategic Item, and what is the corresponding primary procurement strategy recommended?",
+      "options": [
+        "A. Low Profit Impact and High Supply Risk; strategy is to ensure continuous supply, often through high safety stock.",
+        "B. High Profit Impact and Low Supply Risk; strategy is to minimize cost by exploiting purchasing power.",
+        "C. Low Profit Impact and Low Supply Risk; strategy is to simplify and automate the requisition process.",
+        "D. High Profit Impact and High Supply Risk; strategy is to develop long-term partnerships and deep integration with suppliers."
+      ],
+      "correct_answer": "D",
+      "explanation": "The Kraljic Matrix classifies items based on Profit Impact (vertical axis) and Supply Risk (horizontal axis). Strategic Items fall into the quadrant where both dimensions are high. For these critical, hard-to-source components (like car engines or transmission systems), the key procurement objective is not cost minimization, but rather risk mitigation through long-term partnerships and integration to guarantee supply stability and manage the complex relationship.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Kraljic Supply Matrix (Figure 9-4)",
+      "difficulty": "basic",
+      "ctt": "PR"
+    },
+    {
+      "id": "ch9-mcq-013",
+      "category": "Framework Logic - Loss of Competitive Knowledge",
+      "question": "In the early 1980s, IBM decided to outsource the operating system for its new Personal Computer (PC) to Microsoft. While this rapidly reduced IBM's time-to-market and initial cost, it fundamentally transferred control over the core interface technology to an external partner. The outcome where Microsoft later became a dominant market force, largely independent of IBM's PC business, is a classic illustration of which major risk associated with outsourcing, as identified in Chapter 9?",
+      "options": [
+        "A. Conflicting objectives, as Microsoft's profit margins required stable production volumes.",
+        "B. Increased flexibility, as the supplier leveraged demand uncertainty across multiple buyers.",
+        "C. Loss of competitive knowledge, as outsourcing critical, integral components to suppliers may open opportunities for competitors and inhibit internal innovation.",
+        "D. Failure to leverage economies of scale, as the component volume was too low to aggregate effectively."
+      ],
+      "correct_answer": "C",
+      "explanation": "The case of the IBM PC is used specifically to illustrate the risk of loss of competitive knowledge. When a core, integral component or technology is outsourced, the firm risks transferring or developing crucial expertise with a supplier, enabling that supplier to become a competitor or control future technology development, thereby losing the buyer's competitive advantage.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - IBM PC Case Study (Example 9-1)",
+      "difficulty": "intermediate",
+      "ctt": "DR"
+    },
+    {
+      "id": "ch9-mcq-014",
+      "category": "Framework Logic - E-Procurement Administrative Cost",
+      "question": "What specific administrative or transaction benefit was one of the original core promises of early e-procurement software and online marketplaces (like Ariba), particularly regarding the purchasing process?",
+      "options": [
+        "A. The ability to increase inventory turnover ratios by 25–35 times per year.",
+        "B. Reducing the cost of processing an individual order, which previously ranged up to $150, to a significantly lower amount, such as $5 per order.",
+        "C. Providing advanced analytical capabilities for strategic network design and inventory positioning.",
+        "D. Eliminating the need for long-term supply contracts by shifting all purchases to the spot market."
+      ],
+      "correct_answer": "B",
+      "explanation": "One of the key motivations for the adoption of early e-procurement solutions was the recognition that the procurement process itself was highly costly and bureaucratic. The promise of automating the requisitioning process through software was the massive reduction in the processing cost per order, from potentially $150 to as low as $5.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - E-Procurement and Administrative Cost Reduction",
+      "difficulty": "basic",
+      "ctt": "PR"
+    },
+    {
+      "id": "ch9-mcq-015",
+      "category": "Framework Logic - Supplier Footprint and Product Type",
+      "question": "An electronics OEM sources two components: Component Y, a generic power cable sold in high volume (Functional product characteristics), and Component Z, a newly designed, highly customized cooling system that defines product performance (Innovative product characteristics). To minimize total supply chain cost and risk, how should the sourcing strategy for Component Y (Functional) fundamentally differ from Component Z (Innovative)?",
+      "options": [
+        "A. Component Y should prioritize lead time reduction, while Component Z should prioritize using only single-source, fixed-commitment contracts.",
+        "B. Component Y should be managed with a Pull strategy, while Component Z should be managed with a Push strategy.",
+        "C. Component Y should prioritize Total Landed Cost minimization by sourcing from Low-Cost Countries (LCCs), while Component Z should prioritize lead time reduction and supply flexibility.",
+        "D. Component Y requires a high degree of integration and partnership, while Component Z is best suited for spot market purchases."
+      ],
+      "correct_answer": "C",
+      "explanation": "This decision aligns supply chain strategy with product characteristics. Component Y (Functional: stable, low margin) requires maximizing efficiency, meaning the procurement focus must be on minimizing Total Landed Cost (unit cost + transportation + holding + duties), often achieved through sourcing from LCCs. Component Z (Innovative: fast clockspeed, high uncertainty) demands responsiveness and speed; the focus must be on reducing lead times and ensuring flexibility, even if this means higher unit costs or using shorter-lead-time suppliers or faster freight options.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 9: Procurement and Outsourcing Strategies - Functional vs. Innovative Product Strategy Alignment",
+      "difficulty": "intermediate",
+      "ctt": "QANA"
+    }
+  ],
+  "notes": "Generated via NotebookLM from Chapter 9: Procurement and Outsourcing Strategies textbook content. Three prompt categories used: (1) Strategic Application (5 questions covering Kraljic Matrix, Make/Buy decisions, Hierarchical Outsourcing, Portfolio Contracts), (2) Strategic Trade-Off (5 questions covering core competency outsourcing, single vs. multi-sourcing, sourcing footprint, conflicting objectives, commodity hedging), and (3) Framework Logic (5 questions covering product architecture decisions, matrix classification, knowledge loss risks, e-procurement, product-strategy alignment). Strong emphasis on procurement decision frameworks (Kraljic Matrix Figure 9-4, Make/Buy Framework Table 9-5) and real-world cases (IBM PC, Zara, TechCore, DRAM sourcing). Rigorous treatment of sourcing trade-offs and risk mitigation strategies."
+}
