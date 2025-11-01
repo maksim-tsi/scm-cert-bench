@@ -187,6 +187,7 @@ Aligns with ADR-002's phased implementation:
 - **Supervisor Discussion (2025-11-01)**: Three-stage pipeline framework
 - **ASCM CPIM Body of Knowledge**: Source material for domain knowledge
 - **Textbook Manifest**: `data/knowledge_base/textbooks/manifest.json`
+- **NotebookLM Prompt Suite**: `docs/plan/notebooklm-prompts.md` (Phase A operational prompts)
 
 ---
 ## **7. Success Criteria**
