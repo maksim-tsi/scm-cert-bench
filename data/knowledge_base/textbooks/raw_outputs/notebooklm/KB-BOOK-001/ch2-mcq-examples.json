@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-02-kb-001-ch2",
+    "book_id": "KB-BOOK-001",
+    "book_title": "Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies",
+    "chapter": "Chapter 2: Inventory Management and Risk Pooling",
+    "generated_date": "2025-11-02",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "notes": "15 high-quality MCQs spanning three design categories: Case Study Diagnosis (DR/QEVAL), Strategic Trade-Offs (QMCO), and Analytical Model Application (QOPT/QANA). All questions grounded in Chapter 2 foundational inventory models (EOQ, Newsvendor, (Q,R) policy) and risk pooling principle. Strong quantitative rigor with mathematical relationships (SS ∝ √L, CV reduction, √K proportionality in EOQ)."
+  },
+  "mcqs": [
+    {
+      "id": "ch2-mcq-001",
+      "category": "Case Study Diagnostic - Risk Pooling and Centralization",
+      "question": "ACME, an electronics distributor, currently operates two separate regional warehouses (Paramus, NJ, and Newton, MA) that maintain inventory independently to serve local retailers at a target 97% service level. ACME is considering replacing these two distributed facilities with a single, centrally located warehouse that will serve all customers while maintaining the same service level. What is the primary analytical mechanism enabled by this centralization strategy that allows ACME to significantly reduce total safety stock across the system while maintaining service levels?",
+      "options": [
+        "A. The resulting reduction in fixed ordering costs (setup costs) leads to a higher Economic Order Quantity (EOQ) per order, thereby reducing the frequency of stockouts.",
+        "B. The reduction in physical delivery lead time from the centralized location directly reduces the cycle stock required at the facility.",
+        "C. Demand aggregation across the two markets leads to a significantly lower Coefficient of Variation (CV) for the combined demand, leveraging the concept of risk pooling.",
+        "D. Centralization allows the firm to switch from a Continuous Review (Q, R) policy to a less inventory-intensive Periodic Review (s, S) policy."
+      ],
+      "correct_answer": "C",
+      "explanation": "The core benefit of consolidating inventory (centralized vs. distributed systems) is the ability to leverage risk pooling. Risk pooling works because aggregating demand across multiple locations or products makes the total demand more predictable. Analytically, this means the variability (standard deviation) of the aggregate demand decreases disproportionately relative to its mean, resulting in a lower Coefficient of Variation (CV = STD/AVG). Since safety stock is determined by demand variability, this decrease in CV allows the firm to hold significantly less total safety stock in the centralized warehouse compared to the sum of the safety stocks held in the two independent warehouses.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management and Risk Pooling - Centralization and Demand Aggregation",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch2-mcq-002",
+      "category": "Case Study Application - Newsvendor Model",
+      "question": "Sport Obermeyer, a seasonal skiwear company, must make a single, high-stakes initial production commitment for a trendy, new jacket style six months before the selling season. The jacket costs $55 to produce and sells for $125. However, if demand is over-forecasted, leftover jackets must be salvaged for $20, representing a substantial loss on each unsold unit. Given that the manufacturer operates under this Single Period Model (Newsvendor Model), and assuming a fixed cost is involved, what strategic outcome is most likely to result from the large difference between the salvage value ($20) and the production cost ($55)?",
+      "options": [
+        "A. The optimal order quantity must be set equal to the average forecast demand, as this maximizes the probability of meeting the mean market.",
+        "B. The manufacturer should produce until the total marginal loss equals the total marginal profit, resulting in an order quantity less than the average forecast demand.",
+        "C. The manufacturer should produce an order quantity significantly greater than average demand, anticipating higher demand scenarios to capture high marginal profits.",
+        "D. The calculation should rely solely on the Economic Lot Size Model (EOQ) since demand uncertainty is too difficult to model reliably."
+      ],
+      "correct_answer": "B",
+      "explanation": "The Newsvendor Model is used for single ordering opportunities under uncertainty, balancing the cost of overstocking (marginal loss or salvage) against the cost of understocking (lost profit or marginal profit). In this case, the cost of overstocking (loss of $35 = $55 - $20 per salvaged unit) is numerically significant. The rule states that if the cost of not selling an additional unit (overstocking/marginal loss) is larger than the profit from selling an additional unit (underage/marginal profit), the optimal quantity will generally be less than the average demand. This conservative approach minimizes the risk exposure associated with highly uncertain fashion items.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Newsvendor Model (Single Period Model) for Seasonal Products",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch2-mcq-003",
+      "category": "Case Study Application - Lead Time Impact",
+      "question": "An electronics distributor uses a Continuous Review (Q, R) inventory policy for a standardized component that has highly variable demand. The current supply lead time (L) is 16 weeks. Management successfully negotiates a contract that reduces the lead time to just 4 weeks. Assuming that the standard deviation (STD) of daily demand and the target service level remain unchanged, what is the immediate analytical impact of reducing the lead time from 16 weeks to 4 weeks on the required safety stock? (Recall that safety stock is proportional to the square root of the lead time).",
+      "options": [
+        "A. Safety stock increases by 4 times.",
+        "B. Safety stock decreases by approximately 75%.",
+        "C. Safety stock decreases by 50%.",
+        "D. Safety stock remains constant, as safety stock is determined primarily by the uncertainty in demand, not the lead time itself."
+      ],
+      "correct_answer": "C",
+      "explanation": "In continuous review policies, safety stock is held to cover unexpected demand during the replenishment lead time. Analytically, the required safety stock is proportional to the square root of the lead time (SS ∝ √L). Old Lead Time Factor: √16 = 4; New Lead Time Factor: √4 = 2. The required safety stock is halved (reduced by 50%) because the uncertainty exposure period has been reduced by half relative to the standard deviation.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Continuous Review Policy and Lead Time Impact on Safety Stock",
+      "difficulty": "intermediate",
+      "ctt": "QOPT"
+    },
+    {
+      "id": "ch2-mcq-004",
+      "category": "Case Study Diagnosis - Inventory Inefficiencies",
+      "question": "Steel Works, Inc.'s new logistics head, Gary Lemming, finds that despite implementing MRP systems, the firm faces large inventories of slow-moving products while simultaneously experiencing high service level failures (only about 70% of orders delivered on time at Meditech Surgical, a similar operational paradox). A young forecasting expert notes that 80% of the products fall into a \"highly volatile\" category with large standard deviations. Based on inventory management principles outlined in Chapter 2, what is the most likely root cause of this paradoxical problem (high inventory, low service)?",
+      "options": [
+        "A. Excessive use of the Economic Lot Size Model (EOQ), resulting in large fixed order batches that increase cycle stock unnecessarily.",
+        "B. A lack of effective segmentation and inventory positioning, leading to the same inventory policy being applied across both low-volatility/high-volume and high-volatility/low-volume products.",
+        "C. Failure to account for initial inventory in the single-period planning models, causing unnecessary production runs.",
+        "D. Variable lead times in the continuous review system, requiring excessive safety stock levels beyond what the STD of demand justifies."
+      ],
+      "correct_answer": "B",
+      "explanation": "The problem of holding excessive inventory of unwanted products alongside high stockouts for demanded products suggests that inventory management is focused on system average performance rather than tailored product characteristics. When products span categories from high-volume/low-uncertainty to low-volume/high-uncertainty, a single strategy is only effective \"on average\". The firm needs to adjust its inventory policies by segmenting products based on characteristics like volume and variability (for instance, using high uncertainty products to drive responsiveness strategies, and low uncertainty products to drive efficiency). This need for inventory positioning is critical in coordinating inventory across multiple SKUs.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Product Segmentation and Inventory Positioning",
+      "difficulty": "intermediate",
+      "ctt": "DR"
+    },
+    {
+      "id": "ch2-mcq-005",
+      "category": "Case Study Application - Inventory Policy Characteristics",
+      "question": "A warehouse manager is selecting an inventory policy and must decide between a Continuous Review Policy (Q, R) or a Periodic Review Policy (s, S). Compared to the Periodic Review Policy, what is the key advantage of the Continuous Review Policy that leads the textbook to classify it as generally providing a \"more responsive inventory management strategy\"?",
+      "options": [
+        "A. The continuous policy eliminates the need to carry safety stock, as inventory is constantly monitored.",
+        "B. The continuous policy uses a fixed order quantity (Q), which minimizes the total ordering costs regardless of demand volume (EOQ principle).",
+        "C. Inventory status is reviewed continuously, allowing an order to be placed immediately when the inventory position reaches the reorder point (R), minimizing the risk exposure during the review interval.",
+        "D. The periodic policy uses a base-stock level (S), which inherently results in a much higher average inventory level."
+      ],
+      "correct_answer": "C",
+      "explanation": "In a Continuous Review (Q, R) policy, inventory is monitored continuously (or nearly continuously). The system places an order as soon as the reorder point (R) is hit. In contrast, the Periodic Review (s, S) policy only checks inventory at fixed intervals (e.g., weekly or monthly). Because the continuous system reacts instantly to hitting the reorder point, it is exposed to demand uncertainty for a shorter, more precise duration (only the lead time, L), whereas the periodic system is exposed for the duration of the review interval plus the lead time (r+L). Therefore, the continuous policy is inherently more responsive as it minimizes unnecessary waiting time before replenishment.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Continuous Review vs. Periodic Review Policies",
+      "difficulty": "basic",
+      "ctt": "PR"
+    },
+    {
+      "id": "ch2-mcq-006",
+      "category": "Strategic Trade-Off - Centralization vs. Decentralization",
+      "question": "KLF Electronics, facing competitive pressure, is reviewing its distribution system, which currently uses five regional warehouses. Management notes that Product Beta, a slow-moving, high-margin specialized component, has a high Coefficient of Variation (CV) across the regional demands. KLF is considering replacing the five warehouses with one central facility to serve all markets. Based on the principle of risk pooling, which strategic trade-off is maximized by moving Product Beta to the centralized distribution system, and what is the key consequence of this choice?",
+      "options": [
+        "A. Trading higher inbound transportation costs for a significant reduction in total safety stock due to lower aggregate demand variability.",
+        "B. Trading higher inventory holding costs for shorter customer lead times, thus increasing service level in the local markets.",
+        "C. Trading the flexibility of a Periodic Review Policy for the rigidity of a Continuous Review Policy, reducing fixed ordering costs.",
+        "D. Trading the high profit margin of the product for elimination of demand uncertainty, allowing the firm to use the Economic Lot Size Model (EOQ)."
+      ],
+      "correct_answer": "A",
+      "explanation": "Centralizing inventory enables risk pooling by aggregating demand across the five regional markets. Products with high relative uncertainty (high CV) yield the greatest benefits from centralization because the relative variability of the aggregated demand is significantly lower. This leads to a substantial decrease in the required system-wide safety stock. However, this strategy involves a recognized trade-off: centralization typically increases the average distance to customers, often increasing outbound transportation costs (though potentially decreasing inbound costs, depending on the network design). In this context, the primary strategic trade-off is accepting potentially higher logistics costs (or longer lead times) in exchange for the large inventory savings resulting from pooled demand.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Risk Pooling and Centralization Trade-offs",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch2-mcq-007",
+      "category": "Strategic Trade-Off - Inventory Cost vs. Service Level",
+      "question": "A manager at a fashion company, similar to Sport Obermeyer, uses the Newsvendor Model to decide the production quantity for a seasonal jacket. The jacket's marginal profit is $70 (selling price minus variable cost), and the cost of overstocking (marginal loss, derived from production cost minus salvage value) is $90. The forecasted average demand is 10,000 units. To resolve the inherent profit/risk trade-off, where should the optimal order quantity (Q*) be strategically positioned relative to the average demand, and why?",
+      "options": [
+        "A. Q* must equal 10,000 units, as the Newsvendor Model always targets average demand for maximum average profit.",
+        "B. Q* should be significantly greater than 10,000 units because the fixed production cost is large, justifying an aggressive push strategy.",
+        "C. Q* should be less than 10,000 units because the marginal loss (cost of overstocking, $90) is greater than the marginal profit (cost of understocking, $70), favoring a conservative quantity.",
+        "D. Q* must be determined by the EOQ model, balancing ordering frequency against holding costs, regardless of uncertainty."
+      ],
+      "correct_answer": "C",
+      "explanation": "The Newsvendor Model (Single Period Model) is the appropriate analytical tool for a single, uncertain ordering opportunity. The strategic trade-off is between the risk of lost sales (underage, or marginal profit) and the risk of obsolescence (overage, or marginal loss). Since the marginal cost of having an unsold unit ($90) is greater than the marginal profit of selling an additional unit ($70), the optimal production quantity must be set conservatively below the average forecast demand to minimize the expected losses associated with overstocking.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Newsvendor Model Trade-off Analysis",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch2-mcq-008",
+      "category": "Strategic Trade-Off - Lead Time Reduction",
+      "question": "A high-tech manufacturer currently faces an extremely long and highly variable lead time (L = 25 weeks) for a critical raw material. The demand uncertainty (STD of demand) is high. The firm is exploring strategic options to reduce its substantial investment in safety stock. Which strategic choice best addresses this trade-off between minimizing inventory investment and ensuring responsiveness, based on inventory management principles?",
+      "options": [
+        "A. Implement a Periodic Review Policy (s, S) to reduce monitoring costs, even though this increases inventory exposure time.",
+        "B. Switch from a Continuous Review Policy (Q, R) to a deterministic EOQ model, ignoring the high demand uncertainty to reduce safety stock calculation complexity.",
+        "C. Invest heavily in upstream supply chain integration to reduce the raw material lead time (L) from 25 weeks to 4 weeks, thereby reducing the required safety stock by approximately 60%.",
+        "D. Increase the order quantity (Q) to maximize transportation economies of scale, knowing that this will increase average cycle stock."
+      ],
+      "correct_answer": "C",
+      "explanation": "Safety stock is carried specifically to mitigate demand uncertainty during the lead time (L). Analytically, safety stock is proportional to the square root of the lead time (SS ∝ √L). Reducing the lead time from 25 weeks (√25=5) to 4 weeks (√4=2) reduces the lead time factor by (5-2)/5 = 60%. This reduction dramatically decreases the necessary safety stock buffer, resolving the trade-off by reducing the significant inventory investment while immediately improving the system's ability to respond to demand signals (responsiveness) due to the shorter supply cycle.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Lead Time Reduction Strategy",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch2-mcq-009",
+      "category": "Strategic Trade-Off - EOQ and Cost Parameters",
+      "question": "A wholesale distributor utilizes the Economic Lot Size Model (EOQ) to determine the optimal order quantity (Q*) for a stable product. Due to a long-term contract, the distributor successfully reduces the fixed ordering and transportation cost (K) associated with each order by 50%. What strategic adjustment must the distributor make to the optimal order quantity (Q*) to maintain the lowest total annual cost, and what inventory trade-off does this represent?",
+      "options": [
+        "A. Q* must increase by 50%, trading lower ordering costs for significantly lower cycle stock.",
+        "B. Q* must decrease by 50%, trading higher ordering frequency for higher cycle stock.",
+        "C. Q* should decrease by approximately 29% (the square root of 0.5), trading less frequent orders for slightly higher cycle stock.",
+        "D. Q* should decrease by approximately 29%, trading more frequent orders for lower cycle stock."
+      ],
+      "correct_answer": "D",
+      "explanation": "The EOQ model balances the trade-off between fixed ordering costs (K) and inventory holding costs (h). The optimal order quantity is determined by the formula Q* = √(2 × K × AVG / h). If the fixed ordering cost (K) is reduced by 50% (i.e., multiplied by 0.5), Q* must be reduced by the square root of 0.5, or approximately 70.7% of the original value (a reduction of ~29%). This required reduction in Q* means the distributor must order in smaller batches but more frequently, thereby reducing the average cycle stock (Q/2) held. This trades reduced fixed ordering costs for more frequent ordering activity to minimize the total system cost.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Economic Lot Size Model (EOQ) Sensitivity Analysis",
+      "difficulty": "advanced",
+      "ctt": "QOPT"
+    },
+    {
+      "id": "ch2-mcq-010",
+      "category": "Strategic Trade-Off - Review Policy Risk Exposure",
+      "question": "A local grocery warehouse manages inventory for highly predictable, low-margin products. The warehouse has the technological capability to monitor inventory continuously (a Q, R policy), but management is debating whether to save time by switching to a fixed, weekly inventory check (a s, S policy). The supplier lead time (L) is 2 weeks. What is the primary inventory risk exposure trade-off the manager must evaluate when considering the shift from a Continuous Review (Q, R) policy to a Periodic Review (s, S) policy with a 1-week review interval (r)?",
+      "options": [
+        "A. The Periodic Policy minimizes average cycle stock, but requires a higher fixed ordering cost.",
+        "B. The Continuous Policy requires inventory to cover demand only for the review interval (r).",
+        "C. The Periodic Policy must carry safety stock to cover demand uncertainty during the combined review interval plus lead time (r+L), whereas the Continuous Policy only covers the lead time (L), increasing the overall inventory risk exposure.",
+        "D. The Continuous Policy allows for greater risk pooling across different products, minimizing the coefficient of variation."
+      ],
+      "correct_answer": "C",
+      "explanation": "The trade-off between these two policies centers on inventory risk exposure time. A Continuous Review Policy is classified as more responsive because an order is placed immediately upon hitting the reorder point (R), meaning the firm is exposed to uncertainty only during the lead time (L). A Periodic Review Policy places an order only at fixed intervals (r), meaning the system must cover potential demand fluctuations during both the review interval and the lead time (r+L). Therefore, the periodic policy requires a larger safety stock to achieve the same service level, significantly increasing the overall inventory risk exposure.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Continuous Review vs. Periodic Review Risk Exposure",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch2-mcq-011",
+      "category": "Analytical Model Application - EOQ Sensitivity",
+      "question": "A manufacturing facility, Steel Works, Inc., uses the Economic Lot Size Model (EOQ) to determine the optimal batch size for producing a stable, high-volume product (assuming constant demand and no lead time). Due to a recent supplier increase in raw material certification paperwork, the fixed setup cost (K), incurred every time a production run is started, doubles. Assuming all other parameters (demand rate, holding cost) remain constant, what is the approximate proportional impact of doubling the fixed setup cost (K) on the optimal production quantity (Q*) and the frequency of production runs?",
+      "options": [
+        "A. Q* doubles, and the frequency of production runs is halved.",
+        "B. Q* decreases by 50%, and the frequency of production runs doubles.",
+        "C. Q* increases by approximately 41%, and the frequency of production runs decreases by approximately 29%.",
+        "D. Q* remains unchanged, as the EOQ model is insensitive to cost changes."
+      ],
+      "correct_answer": "C",
+      "explanation": "The optimal order quantity in the Economic Lot Size Model is given by the formula Q*=√(2 × K × AVG / h). This shows that Q* is proportional to the square root of the fixed setup cost, K. If K doubles, Q* changes by a factor of √2 ≈ 1.414. Therefore, Q* increases by approximately 41.4%. Since the average number of orders per year is AVG/Q*, increasing Q* by 41.4% means the ordering frequency (and thus the frequency of production runs) decreases by 1 / 1.414 ≈ 0.707, or approximately 29.3%. The model balances the annual fixed ordering cost and the inventory holding cost.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Economic Lot Size Model Parameter Sensitivity",
+      "difficulty": "advanced",
+      "ctt": "QANA"
+    },
+    {
+      "id": "ch2-mcq-012",
+      "category": "Analytical Model Application - Newsvendor Optimal Quantity",
+      "question": "A retailer is making its sole, large order commitment for a highly volatile seasonal product (like the swimsuits or skiwear referenced in the single-period models). The marginal cost of overstocking (the cost incurred if an additional unit is ordered but unsold) is $60, while the marginal profit (the profit earned if an additional unit is ordered and sold) is $40. The average forecast demand (AVG) for the season is 8,000 units. Analytically, where should the optimal order quantity (Q*) be positioned relative to the average demand (AVG) in the Newsvendor Model, and what is the strategic justification?",
+      "options": [
+        "A. Q* should be greater than AVG, because the risk of lost profit justifies purchasing extra capacity.",
+        "B. Q* should be set exactly equal to AVG, as this maximizes the probability of meeting the mean demand.",
+        "C. Q* should be determined by calculating the reorder point R, independent of the average demand.",
+        "D. Q* should be less than AVG, because the cost of overstocking is greater than the potential marginal profit from a sale, favoring a conservative inventory position."
+      ],
+      "correct_answer": "D",
+      "explanation": "The Newsvendor Model's objective is to maximize expected profit by setting the order quantity where the probability of a sale is balanced against the costs of overage and underage. The model concludes that if the cost of not selling an additional unit (marginal loss, $60) is larger than the profit from selling an additional unit (marginal profit, $40), the optimal quantity (Q*) will generally be less than the average demand. This conservative policy minimizes exposure to the higher penalty associated with having leftover inventory.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Newsvendor Model Optimal Quantity Determination",
+      "difficulty": "advanced",
+      "ctt": "QOPT"
+    },
+    {
+      "id": "ch2-mcq-013",
+      "category": "Analytical Model Application - Risk Pooling Quantification",
+      "question": "ACME is considering consolidating five regional warehouses holding inventory of Product X into one central facility. Product X has regional demand that is highly volatile relative to its mean. Analytically, how is the benefit of risk pooling quantified, and why is this product (with high relative volatility) the ideal candidate for centralization?",
+      "options": [
+        "A. By calculating the new Economic Order Quantity (EOQ), which is always larger in a centralized system, thus reducing ordering costs.",
+        "B. By reducing the absolute variability of the system (Standard Deviation, STD), which decreases proportionally to the square root of the number of warehouses centralized.",
+        "C. By reducing the Coefficient of Variation (CV) of the aggregated demand, which is the key measure of relative uncertainty, leading to a disproportionately large reduction in safety stock.",
+        "D. By eliminating the necessity for a safety factor (z) since aggregate demand is perfectly predictable."
+      ],
+      "correct_answer": "C",
+      "explanation": "Risk pooling suggests that aggregating demand across locations reduces demand variability. The measure of variability relative to average demand is the Coefficient of Variation (CV = STD/AVG). Products with a high CV yield the greatest benefits from centralization because the decrease in the relative uncertainty of the aggregate demand (lower CV) leads to a large, disproportionate decrease in required safety stock. Safety stock reduction is the primary benefit of risk pooling.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Risk Pooling and Coefficient of Variation",
+      "difficulty": "advanced",
+      "ctt": "QANA"
+    },
+    {
+      "id": "ch2-mcq-014",
+      "category": "Analytical Model Application - Policy Selection by Demand Type",
+      "question": "A manager needs to establish inventory policies for two items: Item A, a standardized commodity purchased frequently, where demand is stable and constant over time; and Item B, a component part where demand is random, following a normal distribution, and multiple ordering opportunities exist. Based on Chapter 2 models, which analytical inventory policy is most appropriate for Item A and Item B, respectively?",
+      "options": [
+        "A. Item A: Newsvendor Model; Item B: Periodic Review Policy (s, S).",
+        "B. Item A: Economic Lot Size Model (EOQ); Item B: Continuous Review Policy (Q, R).",
+        "C. Item A: Continuous Review Policy (Q, R); Item B: Economic Lot Size Model (EOQ).",
+        "D. Both items should be managed using the Economic Lot Size Model, adjusted slightly by the standard deviation of demand."
+      ],
+      "correct_answer": "B",
+      "explanation": "Item A, characterized by constant stable demand and balancing ordering and holding costs, is the classic situation for applying the deterministic Economic Lot Size Model (EOQ). Item B involves random demand and multiple order opportunities, which requires a model that accounts for uncertainty, such as the Continuous Review Policy (Q, R). This policy calculates safety stock based on demand variability during lead time to achieve a target service level.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Inventory Policy Selection Framework",
+      "difficulty": "intermediate",
+      "ctt": "QANA"
+    },
+    {
+      "id": "ch2-mcq-015",
+      "category": "Analytical Model Application - Lead Time and Safety Stock",
+      "question": "A distributor manages a high-variability item using a Continuous Review (Q, R) policy. The current replenishment lead time (L) is 9 weeks. Due to a new domestic supplier contract, the distributor is able to reduce the lead time to 1 week. Assuming demand uncertainty (STD) and service level remain constant, how does this lead time reduction analytically impact the amount of safety stock required in the Q, R inventory system? (Note: Safety stock is proportional to the square root of the lead time).",
+      "options": [
+        "A. Safety stock is reduced by 33.3%.",
+        "B. Safety stock is reduced by 50%.",
+        "C. Safety stock is reduced by approximately 66.7%.",
+        "D. Safety stock is reduced by 800%."
+      ],
+      "correct_answer": "C",
+      "explanation": "In inventory models where demand is uncertain and inventory is continuously reviewed, the required safety stock is proportional to the square root of the lead time (SS ∝ √L). Reducing the lead time from L₁ = 9 weeks to L₂ = 1 week means the exposure factor changes from √9 = 3 to √1 = 1. The reduction in safety stock is (3-1)/3 = 2/3, or approximately 66.7%. This demonstrates the significant inventory savings achieved by reducing lead times when managing uncertain demand.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 2: Inventory Management - Continuous Review Policy and Lead Time Impact",
+      "difficulty": "advanced",
+      "ctt": "QOPT"
+    }
+  ],
+  "notes": "Generated via NotebookLM from Chapter 2: Inventory Management and Risk Pooling textbook content. Three prompt categories used: (1) Case Study Diagnosis (5 questions covering ACME centralization, Sport Obermeyer Newsvendor, distributor lead time impact, Steel Works inefficiency, and policy characteristics), (2) Strategic Trade-Off (5 questions covering centralization vs. decentralization, inventory cost vs. service level, lead time investment, EOQ parameter sensitivity, and review policy risk exposure), and (3) Analytical Model Application (5 questions covering EOQ sensitivity, Newsvendor optimal positioning, risk pooling quantification, policy selection by demand type, and lead time/safety stock relationship). Strong quantitative foundation with mathematical relationships: SS ∝ √L, Q* ∝ √K, and CV as primary risk pooling metric. All questions grounded in foundational inventory models (EOQ, Newsvendor, (Q,R), (s,S) policies)."
+}

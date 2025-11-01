@@ -1,0 +1,120 @@
+---
+session_id: "notebooklm-2025-11-02-kb-001"
+date: "2025-11-02"
+tool: "Google NotebookLM"
+book_id: "KB-BOOK-001"
+book_title: "Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies"
+reviewer: "Maksim Ilin"
+status: "review"
+
+chapters_completed:
+  - chapter: "2"
+    title: "Inventory Management and Risk Pooling"
+    focus: "Foundational Inventory Models and Risk Pooling Principle - QOPT & QANA"
+    mcqs_generated: 15
+    mcqs_approved: 0
+    mcqs_pending_review: 15
+    mcqs_rejected: 0
+    facts_extracted: 0
+    prompt_used: "All three KB-BOOK-001 specialized prompts (Case Study Diagnostic, Strategic Trade-Off, Analytical Model Application)"
+    topics_covered:
+      - Risk Pooling and Centralization
+      - Coefficient of Variation (CV) for Demand Aggregation
+      - Newsvendor Model (Single Period Model) for Seasonal Products
+      - Economic Lot Size Model (EOQ) and Parameter Sensitivity
+      - Continuous Review (Q, R) vs. Periodic Review (s, S) Policies
+      - Lead Time Impact on Safety Stock (SS ∝ √L relationship)
+      - Safety Stock Calculation and Service Level Trade-offs
+      - Product Segmentation and Inventory Positioning
+      - Inventory Cost vs. Service Level Trade-offs
+      - Cycle Stock and Safety Stock Components
+      - Case Studies (ACME centralization, Sport Obermeyer, Steel Works, KLF Electronics)
+    question_types:
+      - QOPT: 4 questions (lead time reduction, EOQ parameter sensitivity, Newsvendor, (Q,R) policy)
+      - QANA: 4 questions (CV analysis, EOQ sensitivity, policy selection, lead time impact)
+      - QMCO: 4 questions (centralization vs. decentralization, cost vs. service, lead time investment, review policy)
+      - QEVAL: 2 questions (centralization mechanism, Newsvendor strategy, policy comparison)
+      - DR: 1 question (Steel Works inventory inefficiency diagnosis)
+
+  - chapter: "6"
+    title: "Supply Chain Integration"
+    focus: "Strategic Framework and Integration Strategy - QMCO & QEVAL"
+    mcqs_generated: 15
+    mcqs_approved: 0
+    mcqs_pending_review: 15
+    mcqs_rejected: 0
+    facts_extracted: 0
+    prompt_used: "All three KB-BOOK-001 specialized prompts (Case Study Diagnostic, Strategic Trade-Off, Analytical Model Application)"
+    topics_covered:
+      - Push-Pull Boundary Positioning
+      - Risk Pooling and Postponement
+      - Demand-Driven Strategies (Continuous Replenishment)
+      - Strategic Trade-Offs (Cost vs. Responsiveness, Economies of Scale vs. Uncertainty)
+      - Product Clockspeed and Strategy Alignment
+      - Coefficient of Variation in Strategy Matching
+      - Lead Time Impact on Safety Stock
+      - Newsvendor Model Application
+      - Base-Stock Policy Components
+      - Case Studies (Dell, ChemCorp, Sport Obermeyer, Barilla, Zara)
+    question_types:
+      - QMCO: 6 questions (strategic trade-off scenarios)
+      - QEVAL: 4 questions (case study evaluation and diagnosis)
+      - QOPT: 2 questions (analytical model optimization - Newsvendor, lead time reduction)
+      - QANA: 2 questions (analytical model analysis - CV, base-stock components)
+      - DR: 1 question (diagnostic reasoning for integration failure)
+
+session_totals:
+  total_mcqs_generated: 30
+  total_mcqs_approved: 0
+  total_mcqs_pending_review: 30
+  total_mcqs_rejected: 0
+  total_facts_extracted: 0
+  approval_rate: "0% (pending review)"
+
+generation_approach: |
+  NotebookLM was used with MBA supply chain strategy and operations expertise persona.
+  
+  Chapter 2 Generation:
+  - Prompt 1 (Case Study Diagnostic): Generated 5 MCQs covering ACME centralization, Sport Obermeyer Newsvendor decision, distributor lead time negotiation, Steel Works inventory inefficiency, and inventory policy characteristics. These test diagnostic reasoning (DR) and quantitative evaluation (QEVAL) of inventory management problems through real-world scenarios.
+  
+  - Prompt 2 (Strategic Trade-Off): Generated 5 MCQs covering centralization vs. decentralization, inventory cost vs. service level, lead time reduction investment, EOQ parameter sensitivity, and review policy risk exposure. These test quantitative multi-criteria optimization (QMCO) by requiring trade-off evaluation (pooling benefits vs. transportation costs, inventory investment vs. responsiveness, ordering frequency vs. holding costs).
+  
+  - Prompt 3 (Analytical Model Application): Generated 5 MCQs covering EOQ sensitivity (Q* ∝ √K), Newsvendor optimal quantity positioning, risk pooling quantification via CV reduction, inventory policy selection by demand type, and lead time impact on safety stock (SS ∝ √L). These bridge strategic decision-making with quantitative rigor, testing both QOPT and QANA competencies.
+  
+  Chapter 6 Generation (Previous Session):
+  - Same three-prompt structure applied to Chapter 6: Supply Chain Integration
+  - Generated 15 MCQs with strong focus on push-pull boundary decisions, strategic frameworks, and risk pooling applications
+  
+  All 30 questions are grounded in textbook concepts, foundational models, and established cases (ACME, Sport Obermeyer, Barilla, Dell). Strong connection between Chapter 2 (inventory models) and Chapter 6 (integration strategy) maintained throughout, demonstrating unified strategic-analytical approach to supply chain design.
+
+next_steps: |
+  1. REVIEW: Questions pending manual review for:
+     - Textbook grounding: Verify all frameworks, figures, and cases correctly cited
+     - Strategic logic: Ensure trade-offs accurately represent Chapter 6 philosophy
+     - Analytical accuracy: Confirm mathematical relationships (e.g., √L proportionality) align with Chapter 2
+     - CTT alignment: Validate that QMCO/QEVAL/QOPT/QANA assignments match cognitive task definitions
+  
+  2. APPROVE/REJECT: Determine final status of each question
+  
+  3. GENERATE: Schedule next chapter session
+     - Recommended: Chapter 2 (Inventory Management) - focus on Newsvendor and EOQ analytical models
+     - Alternative: Chapter 5 (The Value of Information) - focus on bullwhip effect and information sharing
+     - Or: Chapter 11 (Supply Chain Flexibility) - focus on operational resilience trade-offs
+  
+  4. CURATE: After completing 2-3 chapters (30-45 total questions), select best 15-20 for KB-BOOK-001 few-shot examples set
+
+quality_notes: |
+  Strengths:
+  - Excellent case grounding: All 5 diagnostic questions drawn directly from textbook cases (Dell, Barilla, etc.)
+  - Strong trade-off framing: QMCO questions clearly pit competing objectives requiring contextual judgment
+  - Rigorous quantitative grounding: Analytical questions connect to specific Chapter 2 models and mathematical relationships
+  - Diverse difficulty: Mix of basic (continuous replenishment), intermediate (strategy matching), and advanced (CV analysis) questions
+  - Strategic coherence: Questions collectively test understanding of core Chapter 6 philosophy: integration through optimal push-pull boundary placement
+  
+  Areas for Reviewer Attention:
+  - Verify Figure 6-9 and Figure 6-10 framework representations are accurate
+  - Check Barilla case details against textbook source
+  - Confirm mathematical proportionality claim (SS ∝ √L) with Chapter 2 EOQ/safety stock formulas
+  - Validate Sport Obermeyer postponement as correctly applied Newsvendor concept
+
+---

@@ -374,6 +374,157 @@ Let's create some questions about system logic. Based *only* on the definitions 
 
 ---
 
+## KB-BOOK-001 Specialized Prompts (Designing and Managing the Supply Chain)
+
+**Target Textbook:** Simchi-Levi, Kaminsky, and Simchi-Levi (2021) - Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies (4th Edition)  
+**Focus:** Strategic thinking, analytical models, and complex trade-offs in supply chain design  
+**Key Topics:** Inventory management, network planning, supply contracts, risk pooling, push-pull boundaries, sustainability  
+**Target CTTs:** QDES (Design), QEVAL (Evaluation), QMCO (Multi-Criteria Optimization), QOPT (Optimization), QANA (Analysis)
+
+### Overview
+
+This textbook is a cornerstone of modern supply chain strategy, blending analytical rigor with high-level strategic concepts. It's the perfect complement to the more tactical, operations-focused *Manufacturing Planning and Control*. The prompts for this book are designed to elicit questions that test strategic thinking, understanding of complex trade-offs, and application of analytical models to business problems.
+
+### Recommended Chapters
+
+**Primary Strategic Chapters:**
+- Chapter 2: "Inventory Management"
+- Chapter 6: "Supply Chain Integration"
+- Chapter 3: "Network Planning"
+
+**Secondary Chapters:**
+- Chapter 5: "The Value of Information" (Bullwhip Effect)
+- Chapter 11: "Supply Chain Flexibility"
+- Chapter 13: "Risk Management"
+
+**Rationale:** These chapters contain a rich mix of analytical concepts, strategic frameworks, case studies, and trade-off scenarios ideal for QDES, QEVAL, and QMCO templates.
+
+---
+
+### Prompt 1: The "Case Study Diagnostic" Prompt (for DR & QEVAL)
+
+**Target CTTs:** Diagnostic Reasoning (DR), Quantitative Evaluation (QEVAL)  
+**Output:** 5 questions per chapter
+
+```
+Act as an MBA professor teaching a supply chain management course. Based *only* on the concepts and case studies in the uploaded textbook, generate **5** case-based, multiple-choice questions from **Chapter [Insert Chapter Name, e.g., The Value of Information]**.
+
+**Each question must:**
+1. Present a short scenario inspired by a classic SCM problem (e.g., the bullwhip effect at Barilla, risk pooling for HP's printers).
+2. Ask the user to either **diagnose the primary cause** of the problem or **evaluate the effectiveness** of a proposed strategy described in the chapter.
+3. The options should represent plausible but distinct strategic choices or analytical conclusions.
+
+**For each question, provide:** the full scenario, four options, the correct answer letter, and a detailed rationale that explains the correct strategic logic based on the textbook's frameworks.
+```
+
+**Design Notes:**
+- Leverages the book's case-based approach for realistic scenarios
+- Tests ability to diagnose root causes using strategic frameworks
+- Evaluates understanding of strategy effectiveness in context
+- Options must represent distinct strategic or analytical conclusions
+- Rationales must cite specific frameworks from the textbook
+
+---
+
+### Prompt 2: The "Strategic Trade-Off" Prompt (for QMCO)
+
+**Target CTT:** Quantitative Multi-Criteria Optimization (QMCO)  
+**Output:** 5 questions per chapter
+
+```
+Now, act as a senior supply chain strategist. Based *only* on the principles in **Chapter [Insert Chapter Name, e.g., Network Planning]**, create **5 scenario-based** multiple-choice questions that test a key strategic trade-off.
+
+**Each scenario should require the user to decide between competing objectives, such as:**
+- Centralizing inventory to benefit from **risk pooling** vs. decentralizing to improve **responsiveness**.
+- Using a **push-based strategy** for economies of scale vs. a **pull-based strategy** for flexibility.
+- Implementing a **revenue-sharing contract** vs. a **buy-back contract** to coordinate the supply chain.
+- Optimizing for **cost efficiency** vs. **resilience** in network design.
+
+**For each question, provide:** the scenario, four options representing different strategic choices, the correct answer letter, and a rationale explaining why the chosen option best resolves the trade-off in that specific context.
+```
+
+**Design Notes:**
+- Tests core strategic trade-offs central to the book's philosophy
+- Scenarios must present genuine competing objectives
+- Options should represent valid but situationally inappropriate strategies
+- Rationales must explain contextual factors that drive the optimal choice
+- Reflects real-world supply chain strategy decisions
+
+---
+
+### Prompt 3: The "Analytical Model Application" Prompt (for QOPT & QANA)
+
+**Target CTTs:** Quantitative Optimization (QOPT), Quantitative Analysis (QANA)  
+**Output:** 5 questions per chapter
+
+```
+Let's create questions that test the application of analytical models. Based *only* on the models and frameworks in **Chapter [Insert Chapter Name, e.g., Inventory Management]**, generate **5** conceptual-quantitative, multiple-choice questions.
+
+**Each question should:**
+1. Describe a business situation (e.g., a retailer selling a seasonal fashion item, a manufacturer ordering a standard component).
+2. Ask the user to identify the **most appropriate analytical model** to use (e.g., Newsvendor Model, EOQ Model) or the **most likely impact** of changing a key parameter (e.g., "What happens to the optimal order quantity if demand variability doubles?").
+3. The options should represent correct and incorrect applications of the models.
+
+**For each question, provide:** the question, four options, the correct answer letter, and a clear rationale based on the model's underlying assumptions and logic.
+```
+
+**Design Notes:**
+- Tests application of quantitative models without requiring full calculations
+- Focuses on model selection and parameter sensitivity understanding
+- Options should include plausible but incorrect model applications
+- Rationales must explain model assumptions and their implications
+- Bridges strategic thinking with analytical rigor
+
+---
+
+### Execution Workflow for KB-BOOK-001
+
+1. **Upload Full Textbook:** Load `designing-managing-sc.md` to NotebookLM
+
+2. **Session 1 - Chapter 6: Supply Chain Integration:**
+   - Run Prompts 1, 2, and 3 on this strategic chapter
+   - Focus: Push-pull boundaries, delayed differentiation, demand-driven strategies
+   - Expected output: ~15 questions (5 DR/QEVAL, 5 QMCO, 5 QOPT/QANA)
+
+3. **Session 2 - Chapter 2: Inventory Management:**
+   - Run Prompts 1, 2, and 3 on this analytical chapter
+   - Focus: EOQ, Newsvendor Model, risk pooling, inventory positioning
+   - Expected output: ~15 questions
+
+4. **Session 3 (Optional) - Chapter 5: The Value of Information:**
+   - Run Prompts 1 and 2 on this concepts chapter
+   - Focus: Bullwhip effect, information sharing benefits, forecasting
+   - Expected output: ~10 questions
+
+5. **Curation:**
+   - Review all ~30-40 questions
+   - Select best 15-20 that demonstrate:
+     - Perfect grounding in textbook concepts
+     - Clear strategic or analytical logic
+     - Realistic business scenarios
+     - MBA/CPIM-appropriate difficulty
+   - Ensure strong representation of QDES, QEVAL, and QMCO templates
+
+6. **Format:** Convert to `mcq-examples.json` schema and store in:
+   ```
+   data/knowledge_base/textbooks/raw_outputs/notebooklm/KB-BOOK-001/
+   ```
+
+### Expected CTT Distribution for KB-BOOK-001
+
+| CTT | Expected Count | Percentage |
+|-----|----------------|------------|
+| QMCO | 5-7 | 30-35% |
+| QEVAL | 3-5 | 20-25% |
+| QDES | 2-3 | 10-15% |
+| QOPT | 2-3 | 10-15% |
+| QANA | 2-3 | 10-15% |
+| DR | 1-2 | 5-10% |
+
+**Rationale:** This distribution emphasizes strategic decision-making (QMCO, QEVAL, QDES) while maintaining coverage of analytical model application (QOPT, QANA). This reflects the book's focus on high-level strategic thinking combined with analytical rigor.
+
+---
+
 ## Related Documentation
 
 - **ADR-003:** [Hybrid Strategy for Generating Textbook-Grounded MCQs](../adr/003-textbook-mcq-generation.md)
@@ -388,6 +539,7 @@ Let's create some questions about system logic. Based *only* on the definitions 
 |------|---------|---------|--------|
 | 2025-11-01 | 1.0 | Initial prompt suite documentation | Maksim Ilin |
 | 2025-11-01 | 1.1 | Added KB-BOOK-002 specialized prompts for MPC textbook | Maksim Ilin |
+| 2025-11-02 | 1.2 | Added KB-BOOK-001 specialized prompts for strategic SCM textbook | Maksim Ilin |
 
 ---
 

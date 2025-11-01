@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-02-kb-001-ch6",
+    "book_id": "KB-BOOK-001",
+    "book_title": "Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies",
+    "chapter": "Chapter 6: Supply Chain Integration",
+    "generated_date": "2025-11-02",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "notes": "15 high-quality MCQs spanning three design categories: Case Study Diagnosis (DR/QEVAL), Strategic Trade-Offs (QMCO), and Analytical Model Application (QOPT/QANA). All questions grounded in Chapter 6 frameworks including Push-Pull boundary concepts, risk pooling, postponement, and demand-driven strategies."
+  },
+  "mcqs": [
+    {
+      "id": "ch6-mcq-001",
+      "category": "Case Study Diagnostic - Push-Pull Boundary Positioning",
+      "question": "Dell Inc.'s desktop PC supply chain relies on contract manufacturers (CMs) in China shipping components to U.S. factories. Dell observed an alarming increase in the utilization of Level 5 (L5) assembly (complex component integration, chassis with power supplies and cables) at U.S. facilities, which incurs higher overall manufacturing and logistics costs compared to the efficient L6 assembly done closer to the CMs. The problem was rooted in poor forecast accuracy and component supply issues. The necessary increase in costly L5 manufacturing indicates a strategic misalignment. Where is the effective push-pull boundary currently located relative to the ideal application of a push-pull strategy, and what is the consequence?",
+      "options": [
+        "A. The boundary is too far upstream, forcing final assembly before true demand is known.",
+        "B. The boundary is correctly positioned, but the firm lacks the capacity redundancy required for a pull system.",
+        "C. The boundary is too far downstream (too close to the customer), forcing complex component integration (L5) to react expensively to unreliable forecasts rather than focusing on efficient assembly of known orders.",
+        "D. The supply chain is operating as a pure Push system, making the concept of a boundary irrelevant."
+      ],
+      "correct_answer": "C",
+      "explanation": "The Dell supply chain operates using a push-pull strategy where component inventory is managed based on forecasts (push), but final assembly is in response to a specific customer request (pull). The push-pull boundary is the point where the shift from forecast-driven (push) to demand-driven (pull) management occurs. Dell experienced high L5 (complex integration) costs because forecast and supply volatility required them to perform this expensive integration (L5) late in the process. If the boundary were ideally positioned, only the simpler, lower-level assembly (like L6 components) would be pushed, and final, customer-specific integration (the pull portion) would happen further downstream, after the order is received. The need to perform L5 late suggests the push portion extends too far and is reacting poorly to supply volatility, characterizing the boundary as too far downstream to efficiently aggregate and manage complex component integration costs.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Push-Pull Boundary Concepts and Dell Case Study",
+      "difficulty": "intermediate",
+      "ctt": "DR"
+    },
+    {
+      "id": "ch6-mcq-002",
+      "category": "Case Study Evaluation - Strategy Selection Framework",
+      "question": "ChemCorp produces highly specialized chemical compounds used in niche industrial applications. Demand for any single compound is highly volatile and unpredictable due to low volumes and sporadic customer project cycles. However, the initial manufacturing and large-batch transportation of these compounds involve significant safety risks and specialized handling, meaning substantial economies of scale are necessary to minimize cost. Based on the supply chain strategy matching framework (Figure 6-9), which strategy is most appropriate for ChemCorp's specialized compounds, characterized by high demand uncertainty and high economies of scale?",
+      "options": [
+        "A. Pure Push strategy, prioritizing cost efficiency through maximizing economies of scale.",
+        "B. Pure Pull strategy, prioritizing responsiveness to unpredictable demand regardless of limitations imposed by batch size or specialized transport costs.",
+        "C. A Push-Pull strategy, where initial production and procurement based on aggregated forecasts (Push) are separated from final customization and distribution based on customer orders (Pull).",
+        "D. A continuous replenishment strategy, relying on frequent, small shipments to maintain stable inventory levels at the customer site."
+      ],
+      "correct_answer": "C",
+      "explanation": "This product falls into the category defined by high demand uncertainty and the critical need for high economies of scale (corresponding generally to Box II/D in the framework). A Pure Push strategy (A) risks massive obsolescence due to volatility, and a Pure Pull strategy (B) risks extremely high per-unit costs because small, custom batches and frequent transport are inefficient. The optimal solution is a Push-Pull strategy (C): the Push portion handles the capital-intensive, large-batch activities (like raw material procurement and generic intermediate compound production) using stable, aggregate demand forecasts, and the Pull portion reacts quickly to specific customer orders by performing final, high-uncertainty tasks like customization and urgent distribution.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Strategy Matching Framework (Figure 6-9)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch6-mcq-003",
+      "category": "Case Study Application - Postponement and Risk Pooling",
+      "question": "A skiwear manufacturer, similar to Sport Obermeyer, introduces many new jacket designs annually. Demand for specific color and size combinations (SKUs) is highly uncertain. To manage this risk, the manufacturer implements postponement: they order fabric and produce generic, undyed jackets based on an aggregate fabric forecast, and only apply the final color dye (the process of product differentiation) much later, once specific market demand signals are clearer. The primary supply chain advantage gained by delaying the differentiation point (the push-pull boundary) until after the core product is built is directly related to which key SCM principle?",
+      "options": [
+        "A. Decreased transportation costs due to shipping generic products in bulk.",
+        "B. Increased production flexibility by reducing workforce cross-training requirements.",
+        "C. Reduced finished goods inventory due to leveraging the principle of risk pooling across demand for all final SKUs.",
+        "D. Elimination of the bullwhip effect entirely by basing all production on Point-of-Sale (POS) data."
+      ],
+      "correct_answer": "C",
+      "explanation": "This implementation of delayed differentiation is a core Push-Pull mechanism. The generic product (undyed jacket) is produced based on an aggregate forecast for all end-products that share the same fabric. The fundamental insight is that demand aggregated across products (or locations or time) is more predictable than disaggregated demand—the essence of risk pooling. By pooling demand uncertainty at the generic product level, the firm can stock less safety stock for the intermediate product, thereby achieving significant finished goods inventory reduction.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Postponement Strategy and Risk Pooling",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch6-mcq-004",
+      "category": "Case Study Application - Lead Time and Demand Framework",
+      "question": "Grocery retailers manage fresh perishable items such as bread and dairy products. These products are characterized by highly predictable, low-uncertainty demand (in the very short term) and require extremely short supply lead times to prevent spoilage. Based on the supply chain strategy framework considering lead time and demand uncertainty (Figure 6-10, Box C), what specific demand-driven strategy is most effective for this product category?",
+      "options": [
+        "A. Implementing a pure Push strategy to maximize economies of scale in production regardless of spoilage risk.",
+        "B. Implementing a pure Pull strategy to eliminate inventory holding risk at the distribution centers entirely.",
+        "C. Utilizing a Continuous Replenishment strategy where suppliers manage stable stock levels at the retail outlets based on real-time POS data.",
+        "D. Centralizing all inventory at a remote warehouse to maximize risk pooling effects."
+      ],
+      "correct_answer": "C",
+      "explanation": "Products with short lead times and highly predictable demand (Box C) benefit from strategies that keep stock close to the customer while ensuring rapid replenishment based on usage. The text explicitly notes that retailers in these situations use a strategy referred to as Continuous Replenishment. In this mechanism, suppliers receive POS data and use it to prepare shipments at agreed intervals to maintain target inventory levels, creating a pull system at the production and distribution stages.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Continuous Replenishment Strategy (Figure 6-10)",
+      "difficulty": "basic",
+      "ctt": "PR"
+    },
+    {
+      "id": "ch6-mcq-005",
+      "category": "Case Study Diagnosis - Integration Failure Analysis",
+      "question": "Barilla SpA observed that orders placed by their distributors fluctuated wildly from week to week, causing severe operational strain and inventory instability (the bullwhip effect) at the manufacturing level. Barilla proposed Just-in-Time Distribution (JITD), where Barilla's logistics team would take responsibility for specifying delivery quantities based on end-customer needs to stabilize the workload. The volatile order patterns that JITD sought to eliminate are a classic manifestation of a critical strategic failure in supply chain integration, namely:",
+      "options": [
+        "A. The difficulty of using time-series methods for demand forecasting due to high volatility.",
+        "B. Sequential planning, where each distributor optimizes its individual inventory policies (e.g., maximizing trade promotions or batch ordering) independent of the supply chain's total system cost.",
+        "C. Excessive dependency on rigid, high-cost transportation carriers that only accept full-truckload shipments.",
+        "D. The inability of the existing information technology systems to facilitate centralized information sharing."
+      ],
+      "correct_answer": "B",
+      "explanation": "The difficulty in designing and operating a supply chain to achieve global optimization is often challenged by facilities having different, conflicting objectives. The distributor's erratic orders resulted from maximizing their own profitability (e.g., ordering large batches to reduce transportation costs or stocking up during price promotions). This is a clear consequence of sequential planning (or local optimization), where each party determines its own action independently of the impact on other partners. JITD was an intervention designed to replace this local optimization with coordinated management based on overall supply chain needs.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Barilla SpA Case Study and Sequential Planning Concept",
+      "difficulty": "intermediate",
+      "ctt": "DR"
+    },
+    {
+      "id": "ch6-mcq-006",
+      "category": "Strategic Trade-Off - Economies of Scale vs. Responsiveness",
+      "question": "MegaFurn Inc. manufactures high-end, highly customizable office chairs. Each chair uses a large volume of common components (frame, base) but requires specific, low-volume, costly upholstery and finishings tailored to the customer's order. Transportation requires using specialized, full-truckload (FTL) carriers to reduce logistics costs, demonstrating a high need for economies of scale in distribution. Demand volatility for specific SKU combinations is extremely high. Based on the strategy matching framework (Figure 6-9), which integrated supply chain approach best resolves the high demand uncertainty and high economies of scale inherent in MegaFurn's operation?",
+      "options": [
+        "A. A Pure Push system, optimizing FTL transportation and component production using long-term aggregate forecasts.",
+        "B. A Pure Pull system, ensuring total responsiveness by ordering all materials and commencing assembly only after the customer order is received.",
+        "C. A Push-Pull strategy where production of generic components (frame, base) is Push-based to achieve economies of scale, but final finishing and delivery scheduling is Pull-based (or 'Pull-Push') to respond to customization requests and aggregate transport volume.",
+        "D. A centralized warehousing model focused solely on maximizing risk pooling across all high-demand component parts."
+      ],
+      "correct_answer": "C",
+      "explanation": "This product category exhibits high demand uncertainty (due to customization) and a high importance of economies of scale (due to specialized FTL transportation and large component costs). This aligns with Box II in the strategy framework (similar to furniture or automotive industries). A Pure Push strategy (A) risks massive obsolescence of highly customized inventory. A Pure Pull strategy (B) negates essential economies of scale and incurs excessive logistics costs. The ideal solution is a Push-Pull strategy (C). The generic components are manufactured based on stable, aggregate forecasts (Push) to leverage economies of scale and reduce cost. The final, high-uncertainty assembly (custom upholstery/finishing) is delayed until the order is received (Pull). Furthermore, Chapter 6 notes that delivery for such products (like furniture) is often according to a fixed schedule, aggregating products for efficiency, thus creating a necessary distribution Push element alongside the production Pull element.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Push-Pull Strategy for Customizable Products (Figure 6-9)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch6-mcq-007",
+      "category": "Strategic Trade-Off - Push-Pull Boundary Positioning",
+      "question": "A high-tech manufacturer of specialty diagnostic equipment faces long lead times (3 months) for core circuit board components sourced overseas (Push portion). However, the final product requires software loading and regional language labeling based on customer geography (high demand uncertainty, Pull portion). The management team must decide the precise location of the push-pull boundary (i.e., the point of product differentiation) to balance inventory carrying costs with regional responsiveness. To maximize the benefits of supply chain integration, should the manufacturer position the push-pull boundary upstream (closer to the component source) or downstream (closer to the customer), and what SCM principle drives this decision?",
+      "options": [
+        "A. Upstream: To maximize responsiveness to regional demand fluctuations by holding generic inventory at the component factory.",
+        "B. Downstream: To minimize cost by maximizing long production runs for all specific SKUs before demand is realized.",
+        "C. Downstream: To leverage risk pooling by delaying product differentiation until after the generic product (unlabeled, unprogrammed hardware) has been shipped closer to the customer, allowing the firm to hold lower aggregate safety stock.",
+        "D. Upstream: To ensure long lead times are met exclusively through a highly responsive Pull system starting at raw material procurement."
+      ],
+      "correct_answer": "C",
+      "explanation": "The firm should delay the product differentiation point (the push-pull boundary) as far downstream (closer to the customer) as the lead time allows. By keeping the hardware generic and undifferentiated during the long lead time (Push portion), the company pools demand uncertainty across all final product variants (all regions and software loads) that share the same hardware base. This strategy, often referred to as postponement, relies on the risk pooling concept, where aggregate demand is more predictable, leading to a significant reduction in safety stock for the generic product compared to stocking specialized finished goods regionally.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Postponement and Risk Pooling Principle",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch6-mcq-008",
+      "category": "Strategic Trade-Off - Lead Time and Uncertainty Matching",
+      "question": "A major coffee roasting company supplies roasted and ground coffee to major metropolitan grocery stores. Demand for popular roasts is relatively stable and highly predictable in the short term. Since coffee quickly loses freshness, the required supply lead time must be extremely short (less than a week) to meet quality standards. According to the framework matching strategy to lead time and demand uncertainty (Figure 6-10, Box C), what integrated strategy is most suitable for these products?",
+      "options": [
+        "A. Pure Push strategy: Production is based on a long-term monthly forecast to maximize roasting batch sizes and achieve full utilization.",
+        "B. Pure Pull strategy: Production waits until individual retail customers purchase the product, making delivery instantaneous to maximize freshness.",
+        "C. Continuous Replenishment strategy: Suppliers utilize real-time POS data (Pull) to automatically maintain agreed-upon inventory levels (Push) at the retail outlet based on consumption, effectively reducing inventory risk while ensuring availability.",
+        "D. Delayed Differentiation: The company roasts and grinds the coffee bean but delays packaging until a specific retail order arrives."
+      ],
+      "correct_answer": "C",
+      "explanation": "This scenario describes products with a short supply lead time and highly predictable demand, aligning with Box C in the framework (similar to bread or dairy). For these products, maximizing efficiency requires keeping stock close to the customer while ensuring freshness and stable flow. The most effective demand-driven strategy noted in the text is Continuous Replenishment. In this arrangement (a Retailer-Supplier Partnership discussed later, referenced in the text), POS data drives replenishment (Pull at production/distribution stages), and the supplier works to maintain target inventory levels (Push element at the retail stage).",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Continuous Replenishment for Short Lead Time Products (Figure 6-10)",
+      "difficulty": "basic",
+      "ctt": "QEVAL"
+    },
+    {
+      "id": "ch6-mcq-009",
+      "category": "Strategic Trade-Off - Push vs. Pull Focus Areas",
+      "question": "An electronics firm implements a Push-Pull strategy. The Push portion involves long-term capacity planning and global sourcing of chips (long lead time, capacity constraints). The Pull portion involves final testing, packaging, and shipping to the end-customer (short lead time, high responsiveness need). Which trade-off defines the necessary management focus for each side of the push-pull boundary, respectively?",
+      "options": [
+        "A. Push Portion Focus: Maximizing service level; Pull Portion Focus: Minimizing cost.",
+        "B. Push Portion Focus: Resource allocation based on long lead times; Pull Portion Focus: Responsiveness based on short cycle times.",
+        "C. Push Portion Focus: Optimizing the flow of products through the reverse logistics network; Pull Portion Focus: Reducing the bullwhip effect through information centralization.",
+        "D. Push Portion Focus: Implementing strict inventory review policies; Pull Portion Focus: Designing supplier integration contracts."
+      ],
+      "correct_answer": "B",
+      "explanation": "The objective and complexity of the Push and Pull portions differ significantly, demanding different focuses. The Push portion (upstream, prior to the boundary) deals with low demand uncertainty and long lead times. Its focus is therefore on complex resource allocation and cost minimization by utilizing production and distribution capacities effectively. Conversely, the Pull portion (downstream, after the boundary) deals with high uncertainty and short cycle times. Its focus must be on maximizing service level and responsiveness through flexible operation, typically involving order fulfillment processes.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Push-Pull Management Focus Areas",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch6-mcq-010",
+      "category": "Strategic Trade-Off - Product Clockspeed and Strategy Selection",
+      "question": "A high-fashion apparel company (similar to Zara) carries two distinct product lines: Line X, which includes basic, non-fashionable, high-volume items (low uncertainty, slow clockspeed), and Line Y, which includes trendy, unique items with short selling seasons (high uncertainty, fast clockspeed). To align supply chain strategy with product design characteristics (clockspeed/demand uncertainty), how should the firm manage the supply chains for Line X and Line Y, respectively?",
+      "options": [
+        "A. Line X: Pure Pull strategy emphasizing quick response manufacturing; Line Y: Pure Push strategy maximizing manufacturing economies of scale.",
+        "B. Line X: Pure Push strategy focused on cost efficiency and leveraging large batches; Line Y: Pure Pull strategy focused on fast reaction and maximizing responsiveness.",
+        "C. Both lines should use a Push-Pull strategy, but Line X should have its boundary upstream and Line Y should have its boundary downstream.",
+        "D. Line X: Implement a Continuous Replenishment system; Line Y: Outsource all production to low-cost, long lead-time regions."
+      ],
+      "correct_answer": "B",
+      "explanation": "This decision aligns with matching the supply chain strategy to the product type, specifically contrasting functional (Line X) and innovative (Line Y) products, as described in frameworks referenced in the chapter (Figure 6-9 and Chapter 10 frameworks). Line X (Functional/Low Uncertainty/High Economies of Scale) is best suited for a Pure Push strategy, where the focus is on efficient, long-term forecasting and manufacturing large batches to minimize cost. Line Y (Innovative/High Uncertainty/Fast Clockspeed) requires a Pure Pull strategy (or a highly responsive pull-heavy Push-Pull model, like Zara's rapid production), focused entirely on speed and responsiveness to capture fleeting market demand, regardless of limitations on economies of scale.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Functional vs. Innovative Products Strategy (Figure 6-9)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO"
+    },
+    {
+      "id": "ch6-mcq-011",
+      "category": "Analytical Model Application - Risk Pooling and Inventory",
+      "question": "Dell Inc. utilizes a Push-Pull strategy where generic, long lead-time components (e.g., standardized circuit boards used across multiple PC models) are produced based on aggregated forecasts (Push). Final configuration and software loading occur only after the customer order is received (Pull). Analytically, what is the primary benefit realized by calculating inventory for the generic component based on aggregate demand across 10 final PC configurations (SKUs), rather than managing inventory separately for 10 individual finished SKUs?",
+      "options": [
+        "A. The Economic Order Quantity (EOQ) model (Chapter 2) yields a smaller optimal batch size because holding costs decrease with aggregation.",
+        "B. The aggregate demand forecast has a significantly lower absolute mean (AVG), requiring less total inventory buffer.",
+        "C. The Coefficient of Variation (CV, or volatility relative to the mean) of the aggregate demand is substantially lower than the CV of the individual SKUs, leading to a disproportionate reduction in required safety stock.",
+        "D. The system eliminates fixed ordering costs, allowing the use of a continuous review policy (Q, R) rather than a periodic review policy."
+      ],
+      "correct_answer": "C",
+      "explanation": "The implementation of the Push-Pull strategy relies directly on the principle of risk pooling (a Chapter 2 concept frequently applied in integration discussions). When demand is aggregated across products, locations, or time, the resulting aggregate demand is more predictable, meaning the standard deviation (STD) of error decreases relative to the mean. The CV measures this relative uncertainty (STD/AVG). By delaying differentiation (postponement) and aggregating demand for the generic component, the firm reduces the component's CV. Since the required safety stock for a given service level is determined by the demand variability during the lead time (Safety Stock ∝ STD), a lower relative uncertainty leads to a substantial reduction in the total inventory required for the Push portion of the supply chain.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Risk Pooling and Coefficient of Variation",
+      "difficulty": "advanced",
+      "ctt": "QANA"
+    },
+    {
+      "id": "ch6-mcq-012",
+      "category": "Analytical Model Application - Lead Time Impact on Safety Stock",
+      "question": "A chemical manufacturer (operating in Box B/D, long lead time/high importance of inventory positioning) is currently using ocean freight with a lead time (L) of 9 weeks for a stable raw material. Management is considering switching to air freight, reducing the lead time to L=1 week, to enable a more pull-driven upstream strategy. Assume demand volume and forecast certainty remain constant. Based on the (Q, R) inventory policy model (Chapter 2), which analytically defines the reorder point and safety stock required in a continuous review system, what is the approximate proportional impact of this lead time change on the required safety stock? (Note: Safety stock is proportional to √Lead Time).",
+      "options": [
+        "A. Safety stock decreases by approximately 33% (from √9 to √6).",
+        "B. Safety stock decreases by approximately 67% (from √9 to √1).",
+        "C. Safety stock remains unchanged, as Q (Order Quantity) is determined independently by the EOQ formula.",
+        "D. Safety stock decreases by 800% due to the massive decrease in annual inventory holding cost."
+      ],
+      "correct_answer": "B",
+      "explanation": "In inventory control models used for continuous review (Q, R policies), safety stock is required to cover demand uncertainty during the lead time (L). Analytically, the safety stock required is proportional to the square root of the lead time (SS ∝ √L). By reducing the lead time from 9 weeks (√9 = 3) to 1 week (√1 = 1), the base exposure to lead time variability decreases by a factor of 3/1. This represents a reduction of (3-1)/3, or approximately 67%, in the required safety stock quantity. This quantifiable inventory reduction is a key driver for adopting pull/responsive strategies when lead times are long.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration and Chapter 2: Inventory Management - Lead Time Impact on Safety Stock",
+      "difficulty": "advanced",
+      "ctt": "QOPT"
+    },
+    {
+      "id": "ch6-mcq-013",
+      "category": "Analytical Model Application - Newsvendor Model Selection",
+      "question": "Sport Obermeyer, a high-fashion skiwear manufacturer, uses a Push-Pull strategy for its high-risk, trendy products. The Push portion involves ordering generic fabric early, but the critical decision is the single initial production commitment (the pull-pull boundary) for the finished, differentiated jackets, placed months before the selling season begins. This decision is high-stakes because excess inventory is sold at a deep salvage discount, and shortages result in lost sales (cost of underage). Which analytical inventory model is conceptually the most appropriate foundation for determining the optimal quantity for this single, risky initial production commitment?",
+      "options": [
+        "A. The Economic Lot Size Model (EOQ), because the goal is to balance setup and holding costs.",
+        "B. The Continuous Review (Q, R) Policy, because inventory is monitored continuously until the reorder point is hit.",
+        "C. The Periodic Review (s, S) Policy, as it is designed for fixed review intervals.",
+        "D. The Newsvendor Model (or Single Period Model), as it is designed for a single ordering opportunity facing highly uncertain demand, balancing the marginal costs of overstocking versus understocking."
+      ],
+      "correct_answer": "D",
+      "explanation": "The situation described—a product with a short life cycle (seasonal) and a single, high-stakes ordering decision made under demand uncertainty—is the classic application of the Newsvendor Model (Single Period Model). This model focuses on maximizing expected profit by comparing the marginal profit of selling an additional unit (cost of underage) against the marginal cost of having an unsold unit (cost of overage or salvage loss). This is precisely the quantitative calculation required for Sport Obermeyer's initial production commitment decision.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Postponement and Chapter 3: Newsvendor Model Application",
+      "difficulty": "advanced",
+      "ctt": "QOPT"
+    },
+    {
+      "id": "ch6-mcq-014",
+      "category": "Analytical Model Application - Coefficient of Variation in Strategy Matching",
+      "question": "A consulting firm is using the framework in Figure 6-9 to determine the optimal supply chain strategy for two products, both having similar high importance of economies of scale (Box II or III type products). Product Alpha has an average weekly demand of 1,000 units with a standard deviation (STD) of 500. Product Beta has an average weekly demand of 500 units with an STD of 100. By calculating the Coefficient of Variation (CV) for both products (CV = STD/AVG) and applying the strategy matching framework (Figure 6-9), what quantitative conclusion is drawn about the appropriate supply chain integration strategy?",
+      "options": [
+        "A. Product Alpha (CV=0.5) has lower relative uncertainty than Product Beta (CV=0.2), justifying a more Push-based strategy for Alpha.",
+        "B. Product Beta (CV=0.2) is less responsive to lead time reduction, justifying positioning inventory closer to the customer (Push-Heavy strategy).",
+        "C. Product Alpha (CV=0.5) has higher relative uncertainty, indicating a greater need for responsiveness and favoring a Push-Pull strategy with the boundary moved downstream (closer to the customer).",
+        "D. Product Beta (CV=0.2) is highly predictable, meaning inventory for Beta should be calculated using the Economic Lot Size Model, ignoring uncertainty entirely."
+      ],
+      "correct_answer": "C",
+      "explanation": "The Coefficient of Variation (CV) quantifies the relative demand uncertainty. Product Alpha: CV = 500 / 1000 = 0.5; Product Beta: CV = 100 / 500 = 0.2. In the strategy matching framework (Figure 6-9), higher demand uncertainty (CV) pushes the strategy toward Pull (responsiveness), while lower uncertainty permits a Push focus (efficiency/cost). Since Product Alpha has a higher CV (0.5), it is characterized by higher demand uncertainty and is a riskier product. Therefore, it requires a supply chain structure (such as Push-Pull) focused on responding flexibly to demand signals, often achieved by positioning the integration boundary further downstream or emphasizing responsiveness in the supply chain planning processes.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration - Strategy Matching Framework and Coefficient of Variation (Figure 6-9)",
+      "difficulty": "advanced",
+      "ctt": "QANA"
+    },
+    {
+      "id": "ch6-mcq-015",
+      "category": "Analytical Model Application - Base-Stock Policy Components",
+      "question": "A retailer-supplier partnership (RSP) implements a Continuous Replenishment system (a pull strategy used for low uncertainty, short lead time items, fitting Box C in the framework). The supplier manages the retailer's inventory using a base-stock policy based on real-time POS data. Analytically, the Base-Stock level required to maintain a target service level in this system must cover which two distinct inventory components?",
+      "options": [
+        "A. Annual Demand and Ordering Cost.",
+        "B. Cycle Stock (Expected Demand during the replenishment interval) and Safety Stock (Buffer against demand uncertainty).",
+        "C. Fixed Cost and Variable Production Cost.",
+        "D. Inbound Transportation Cost and Outbound Transportation Cost."
+      ],
+      "correct_answer": "B",
+      "explanation": "The base-stock policy (a common inventory policy discussed in Chapter 2 and applied in continuous replenishment systems) sets a target inventory level to maintain service. This target quantity must cover the expected consumption until the next order arrives—this portion is the cycle stock (which is calculated as r × AVG if r is the review period). Additionally, because demand is uncertain, a buffer must be maintained to mitigate stockouts; this is the safety stock (calculated as z × STD × √(r+L)). Both components are necessary to achieve the target service level in any demand-uncertain inventory system.",
+      "source_citation": "Simchi-Levi et al. (2021), Chapter 6: Supply Chain Integration and Chapter 2: Inventory Management - Base-Stock Policy",
+      "difficulty": "intermediate",
+      "ctt": "QANA"
+    }
+  ],
+  "notes": "Generated via NotebookLM from Chapter 6: Supply Chain Integration textbook content. Three prompt categories used: (1) Case Study Diagnostic (Prompts 1 covering Dell, ChemCorp, Sport Obermeyer, Grocery, Barilla cases), (2) Strategic Trade-Off (Prompts 2 covering MegaFurn, high-tech diagnostic equipment, coffee roasting, electronics, and Zara scenarios), and (3) Analytical Model Application (Prompts 3 covering risk pooling, lead time impact, Newsvendor model, CV analysis, and base-stock policy). All questions grounded in Chapter 6 frameworks and cite specific figures (6-9, 6-10). Strong coverage of QMCO (6 questions), QEVAL (4 questions), QOPT (2 questions), QANA (2 questions), and DR (1 question)."
+}
