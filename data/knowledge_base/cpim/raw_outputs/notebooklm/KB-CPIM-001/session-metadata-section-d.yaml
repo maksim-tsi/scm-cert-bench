@@ -1,0 +1,194 @@
+{
+  "session_metadata": {
+    "kb_id": "KB-CPIM-001",
+    "session_id": "KB-CPIM-001-SECD-SESSION-001",
+    "section": "D",
+    "section_title": "Material Requirements Planning",
+    "generation_date": "2025-11-02",
+    "generation_method": "NotebookLM",
+    "status": "generated",
+    "total_questions_generated": 20,
+    "output_files": [
+      "section-d-material-requirements-planning-questions.json"
+    ]
+  },
+  "question_statistics": {
+    "by_category": {
+      "conceptual": {
+        "count": 10,
+        "question_ids": [
+          "D-CONCEPT-001",
+          "D-CONCEPT-002",
+          "D-CONCEPT-003",
+          "D-CONCEPT-004",
+          "D-CONCEPT-005",
+          "D-CONCEPT-006",
+          "D-CONCEPT-007",
+          "D-CONCEPT-008",
+          "D-CONCEPT-009",
+          "D-CONCEPT-010"
+        ]
+      },
+      "quantitative": {
+        "count": 10,
+        "question_ids": [
+          "D-QUANT-001",
+          "D-QUANT-002",
+          "D-QUANT-003",
+          "D-QUANT-004",
+          "D-QUANT-005",
+          "D-QUANT-006",
+          "D-QUANT-007",
+          "D-QUANT-008",
+          "D-QUANT-009",
+          "D-QUANT-010"
+        ]
+      }
+    },
+    "by_difficulty": {
+      "foundational": {
+        "count": 7,
+        "question_ids": [
+          "D-CONCEPT-001",
+          "D-CONCEPT-003",
+          "D-CONCEPT-006",
+          "D-CONCEPT-008",
+          "D-QUANT-003"
+        ]
+      },
+      "intermediate": {
+        "count": 9,
+        "question_ids": [
+          "D-CONCEPT-002",
+          "D-CONCEPT-004",
+          "D-CONCEPT-005",
+          "D-CONCEPT-009",
+          "D-QUANT-001",
+          "D-QUANT-002",
+          "D-QUANT-004",
+          "D-QUANT-006",
+          "D-QUANT-008"
+        ]
+      },
+      "advanced": {
+        "count": 4,
+        "question_ids": [
+          "D-CONCEPT-007",
+          "D-CONCEPT-010",
+          "D-QUANT-005",
+          "D-QUANT-007",
+          "D-QUANT-009",
+          "D-QUANT-010"
+        ]
+      }
+    },
+    "by_ctt_type": {
+      "PR": {
+        "count": 4,
+        "label": "Procedural Recall",
+        "question_ids": [
+          "D-CONCEPT-001",
+          "D-CONCEPT-003",
+          "D-CONCEPT-006",
+          "D-CONCEPT-008"
+        ]
+      },
+      "DR": {
+        "count": 2,
+        "label": "Diagnostic Reasoning",
+        "question_ids": [
+          "D-CONCEPT-002",
+          "D-CONCEPT-009"
+        ]
+      },
+      "QOPT": {
+        "count": 3,
+        "label": "Quantitative Optimization",
+        "question_ids": [
+          "D-QUANT-003",
+          "D-QUANT-007",
+          "D-QUANT-010"
+        ]
+      },
+      "QANA": {
+        "count": 6,
+        "label": "Quantitative Analysis",
+        "question_ids": [
+          "D-CONCEPT-005",
+          "D-QUANT-001",
+          "D-QUANT-002",
+          "D-QUANT-004",
+          "D-QUANT-006",
+          "D-QUANT-008",
+          "D-QUANT-009"
+        ]
+      },
+      "QMCO": {
+        "count": 2,
+        "label": "Multi-Criteria Optimization",
+        "question_ids": [
+          "D-CONCEPT-004",
+          "D-CONCEPT-010"
+        ]
+      },
+      "QEVAL": {
+        "count": 1,
+        "label": "Qualitative Evaluation",
+        "question_ids": [
+          "D-CONCEPT-007"
+        ]
+      }
+    }
+  },
+  "curation_notes": {
+    "quality_standards_met": true,
+    "standards_applied": [
+      "Grounded in APICS CPIM ECM terminology",
+      "Certification-level rigor maintained",
+      "Clear calculations with step-by-step work",
+      "Realistic manufacturing and planning scenarios",
+      "Balanced CTT representation",
+      "Comprehensive distractors with plausible logic",
+      "Detailed rationales explaining concepts"
+    ],
+    "topics_covered": [
+      "MRP Primary Inputs (MPS, BOM, Inventory Records)",
+      "Pegging and demand source tracing",
+      "Lead-Time Offset calculations",
+      "Planned Order vs. Scheduled Receipt differentiation",
+      "Net Requirements calculation logic",
+      "MRP Output and execution functions (PAC and Purchasing)",
+      "Closed-Loop MRP and capacity constraints",
+      "Planning Bill of Material for scheduling",
+      "Action Messages and system notifications",
+      "Priority Control and Replanning principles",
+      "Projected Available Balance (PAB) calculations",
+      "BOM Explosion and requirements propagation",
+      "Safety Stock in net requirements",
+      "Fixed Order Quantity (FOQ) lot sizing",
+      "Lot-for-Lot (L4L) lot sizing",
+      "Multi-level BOM explosion",
+      "Sequential MRP period calculations",
+      "Exception Messages and shortage handling",
+      "Firm Planned Orders and freezing",
+      "Time-phased planning and demand translation"
+    ]
+  },
+  "next_steps": [
+    "Review 20 questions for accuracy and appropriateness",
+    "Verify lead-time offset calculations",
+    "Validate BOM explosion methodology",
+    "Select 40-50 best questions from complete KB-CPIM-001 output across all sections",
+    "Evaluate CTT distribution and difficulty balance",
+    "Create few-shot examples JSON for Phase B scaling",
+    "Integrate into benchmark dataset pipeline"
+  ],
+  "revision_history": {
+    "v1.0": {
+      "date": "2025-11-02",
+      "action": "Initial session metadata for Section D: Material Requirements Planning",
+      "questions_generated": 20,
+      "status": "complete"
+    }
+  }
+}
