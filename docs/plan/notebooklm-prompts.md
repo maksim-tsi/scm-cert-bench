@@ -761,4 +761,427 @@ Let's test the logic of procurement frameworks. Based *only* on the definitions 
 
 ---
 
-**Note:** This prompt suite represents the operationalization of ADR-003's Phase A strategy. It is a core methodological asset that ensures reproducibility and quality consistency across all textbook-based MCQ generation efforts.
+## CPIM Certification Content (KB-CPIM-001, KB-CPIM-002, KB-CPIM-003)
+
+### Overview: CPIM ECM as the Gold Standard for Professional Relevance
+
+Generating questions from the official **APICS CPIM Exam Content Manual** is the most direct way to ensure our benchmark tests industry-validated competencies. This document is the absolute core of our benchmark's claim to professional relevance.
+
+Unlike narrative textbooks, the CPIM Exam Content Manual is a structured outline of concepts, definitions, and processes. Our prompts must transform this structured knowledge into **scenario-based, application-focused questions** that characterize the CPIM exam itself.
+
+### Specialized Approach for CPIM Content
+
+**Key Differences from Textbook Prompts:**
+1. **Source Structure:** ECM is outline-based, not narrative
+2. **Target Style:** APICS certification exam format (scenario-driven)
+3. **Terminology:** Must use official APICS Dictionary definitions
+4. **Difficulty:** Professional certification level (practical application)
+5. **Grounding:** Direct mapping to learning objectives and competencies
+
+---
+
+## KB-CPIM-001: CPIM Part 1 - Basics of Supply Chain Management
+
+### Source Document
+
+- **File:** `data/knowledge_base/cpim/cpim-part-1.md`
+- **Metadata:** `data/knowledge_base/cpim/KB-CPIM-001--part-1-bscm.md`
+- **Coverage:** Module 1 (Sections A-J) - Foundational SCM concepts
+- **Certification Level:** CPIM Part 1 (Entry-level)
+
+### Recommended Starting Sections
+
+For pilot sessions, prioritize sections with rich procedural and quantitative content:
+
+1. **Section D: Material Requirements Planning** - Complex logic, calculations, and procedural steps
+2. **Section G: Inventory Management** - Strong mix of formulas, policies, and decision criteria
+3. **Section B: Demand Management** - Forecasting methods, metrics, and analytical techniques
+4. **Section H: Execution and Control** - Theory of Constraints, PAC, scheduling logic
+
+### Prerequisites for NotebookLM Session
+
+1. Upload `cpim-part-1.md` to NotebookLM
+2. Review Section structure from `KB-CPIM-001--part-1-bscm.md`
+3. Note the 10 sections (A-J) and their topic breakdowns
+4. Identify target section for question generation
+
+---
+
+### CPIM Prompt 1: The "APICS-Style Scenario" Prompt (for DR & QMCO)
+
+**Target CTTs:** Diagnostic Reasoning (DR), Multi-Criteria Optimization (QMCO)  
+**Target Sections:** All sections, especially G (Inventory), H (Execution), C (Master Planning)  
+**Output:** 5 questions per section
+
+```
+Act as a certified APICS exam content developer. Based *only* on the principles and terminology outlined in the uploaded **APICS CPIM Exam Content Manual**, generate **5** multiple-choice questions from **Section [Insert Section Letter, e.g., G]: [Section Name]**.
+
+**Each question must be a realistic scenario that requires a candidate to:**
+1. Analyze a common operational situation in a manufacturing or distribution environment.
+2. Apply a specific concept from the ECM (e.g., ABC classification, cycle counting, reorder point logic).
+3. Select the **most appropriate action, best definition, or correct outcome** from four plausible options.
+
+**Critical Requirements:**
+- Use ONLY the terminology and concepts from the uploaded CPIM manual
+- Write scenarios that reflect real-world manufacturing/operations contexts
+- Ensure distractors are plausible but clearly incorrect based on APICS principles
+- Frame questions at professional certification level (not academic/theoretical)
+
+**For each question, provide:**
+1. A concise scenario (2-4 sentences)
+2. Four options (A, B, C, D) that are all contextually plausible
+3. The letter of the correct answer
+4. A clear rationale that references the specific APICS principle or terminology being tested
+
+**Example format:**
+Question: A manufacturing company is experiencing...
+A) [Plausible option based on common practice]
+B) [Correct answer using APICS methodology]
+C) [Plausible option representing misconception]
+D) [Plausible option from alternative approach]
+
+Correct Answer: B
+Rationale: According to APICS CPIM principles on [specific topic], the correct approach is... because...
+```
+
+**Design Notes:**
+- Mimics actual CPIM exam question style
+- Tests application, not just recall
+- Scenarios should be brief but contextually complete
+- All options must be professionally plausible
+
+---
+
+### CPIM Prompt 2: The "Quantitative Application" Prompt (for QOPT & QANA)
+
+**Target CTTs:** Quantitative Optimization (QOPT), Quantitative Analysis (QANA)  
+**Target Sections:** G (Inventory), B (Demand Management), E (Capacity), D (MRP)  
+**Output:** 5 questions per section
+
+```
+Now, focus on the quantitative aspects. Based *only* on the formulas and methods described in **Section [Insert Section Letter, e.g., G]: [Section Name]**, generate **5** quantitative multiple-choice questions.
+
+**Each question should provide a set of parameters and require the user to calculate a key metric, such as:**
+- Economic Order Quantity (EOQ) given holding costs, ordering costs, and annual demand
+- Reorder Point (ROP) given lead time demand and safety stock
+- Safety stock given service level and demand variability
+- Forecast error metrics (MAD, MAPE, tracking signal) from actual vs. forecasted data
+- Capacity utilization or available-to-promise calculations
+- MRP lot sizing (Lot-for-Lot, Fixed Order Quantity, Period Order Quantity)
+
+**Critical Requirements:**
+- Use ONLY formulas and calculation methods from the CPIM manual
+- Provide complete data sets (no missing parameters)
+- Use realistic numbers (not overly simple or complex)
+- All four answer options should be numerically distinct
+- Include appropriate units in answers
+
+**For each question, provide:**
+1. A brief problem statement with all necessary data clearly presented
+2. Four numerical answer options (with units)
+3. The correct answer letter
+4. A detailed rationale showing the step-by-step calculation using APICS formulas
+
+**Example format:**
+Question: A company has annual demand of 10,000 units, ordering cost of $50 per order, and holding cost of $2 per unit per year. What is the Economic Order Quantity (EOQ)?
+A) 500 units
+B) 707 units
+C) 1,000 units
+D) 1,414 units
+
+Correct Answer: B
+Rationale: Using the EOQ formula: EOQ = √(2DS/H) = √(2 × 10,000 × 50 / 2) = √500,000 = 707 units
+```
+
+**Design Notes:**
+- Tests computational proficiency with APICS formulas
+- Numbers should require actual calculation (not mental math)
+- Distractors should represent common calculation errors
+- Always show complete work in rationale
+
+---
+
+### CPIM Prompt 3: The "Terminology and Concepts" Prompt (for PR)
+
+**Target CTT:** Procedural Recall (PR)  
+**Target Sections:** All sections, especially A (Introduction), D (MRP), F (Purchasing)  
+**Output:** 5 questions per section
+
+```
+Let's create questions that test for precise understanding of APICS terminology. Based *only* on the definitions and concepts in **Section [Insert Section Letter, e.g., A]: [Section Name]**, generate **5** multiple-choice questions.
+
+**Each question should test the candidate's ability to:**
+1. Correctly identify official APICS definitions
+2. Differentiate between closely related concepts
+3. Recognize the correct application context for specific terms
+4. Understand relationships between concepts
+
+**Example concept pairs to differentiate:**
+- Make-to-Stock (MTS) vs. Assemble-to-Order (ATO) vs. Make-to-Order (MTO) vs. Engineer-to-Order (ETO)
+- Independent demand vs. dependent demand
+- Safety stock vs. safety time
+- Infinite loading vs. finite loading
+- Job shop vs. batch vs. repetitive vs. continuous process
+- Push system vs. pull system
+- Available-to-promise (ATP) vs. capable-to-promise (CTP)
+
+**Critical Requirements:**
+- Use EXACT APICS Dictionary definitions and terminology
+- Create distractors that are plausible but technically incorrect
+- Focus on definitions that are frequently confused
+- Test understanding, not just memorization
+
+**For each question, provide:**
+1. The question asking for a definition, distinction, or application context
+2. Four options that all sound professional but only one is correct per APICS standards
+3. The correct answer letter
+4. A rationale that explains the correct definition and why distractors are incorrect
+
+**Example format:**
+Question: According to APICS, which manufacturing environment is characterized by producing standardized products in large volumes with dedicated equipment?
+A) Job shop - produces custom products in small batches
+B) Batch manufacturing - produces moderate volumes in scheduled lots
+C) Repetitive manufacturing - produces standardized products continuously [CORRECT]
+D) Continuous process - produces fluids or materials without discrete units
+
+Correct Answer: C
+Rationale: Repetitive manufacturing is defined by APICS as...
+```
+
+**Design Notes:**
+- Tests precise knowledge of APICS terminology
+- Distractors must be definitionally distinct
+- Rationales should reinforce correct definitions
+- Critical for establishing APICS vocabulary baseline
+
+---
+
+### CPIM Prompt 4: The "Process Logic" Prompt (for DR)
+
+**Target CTT:** Diagnostic Reasoning (DR)  
+**Target Sections:** D (MRP), C (Master Planning), H (Execution and Control), E (Capacity)  
+**Output:** 5 questions per section
+
+```
+Create questions that test understanding of operational processes and logic flows. Based *only* on the process descriptions in **Section [Insert Section Letter]: [Section Name]**, generate **5** multiple-choice questions.
+
+**Each question should present a scenario where:**
+1. A process step has produced an output or signal
+2. The candidate must determine the correct next action or interpretation
+3. The answer requires understanding the logic flow, not just memorizing steps
+
+**Example process scenarios:**
+- MRP identifies a planned order release date that is in the past - what action is required?
+- Available-to-promise (ATP) calculation shows negative quantity - what does this indicate?
+- Tracking signal exceeds control limits - what should be done?
+- Input/output control shows a growing queue at a work center - what is the diagnosis?
+- Capacity requirements planning (CRP) shows overload in a period - what are the options?
+
+**Critical Requirements:**
+- Scenarios must reflect realistic operational situations
+- Distractors should represent logical but incorrect process steps
+- Test understanding of cause-effect relationships
+- Focus on decision points and diagnostic situations
+
+**For each question, provide:**
+1. A scenario describing a process state or condition
+2. Four actions or interpretations (one correct per APICS logic)
+3. The correct answer letter
+4. A rationale explaining the correct process logic and why alternatives fail
+
+**Example format:**
+Question: During an MRP run, the system generates a planned order release for next week, but the available inventory already exceeds the gross requirement. What should a planner do?
+A) Release the order immediately to avoid stockouts
+B) Investigate for data errors (e.g., unreported scrap, incorrect on-hand balance) [CORRECT]
+C) Cancel the planned order and ignore the discrepancy
+D) Increase the safety stock to accommodate the discrepancy
+
+Correct Answer: B
+Rationale: MRP logic should not generate a planned order when available inventory exceeds requirements. This indicates a data integrity issue...
+```
+
+**Design Notes:**
+- Tests process understanding and diagnostic thinking
+- Scenarios should be realistic operational problems
+- Distractors represent common misunderstandings of process logic
+- Emphasizes troubleshooting and problem-solving skills
+
+---
+
+### CPIM Prompt 5: The "Trade-off Analysis" Prompt (for QMCO)
+
+**Target CTT:** Multi-Criteria Optimization (QMCO)  
+**Target Sections:** G (Inventory), C (Master Planning), I (Physical Distribution), F (Purchasing)  
+**Output:** 5 questions per section
+
+```
+Create scenario-based questions that require evaluating trade-offs between competing objectives. Based *only* on the principles in **Section [Insert Section Letter]: [Section Name]**, generate **5** multiple-choice questions.
+
+**Each question should present a business scenario where:**
+1. Multiple valid objectives or constraints exist (cost, service, flexibility, quality, speed)
+2. The candidate must select the approach that best balances the trade-offs
+3. The answer requires weighing pros and cons, not applying a simple rule
+
+**Example trade-off scenarios:**
+- Inventory policy: Low inventory (cost savings) vs. high service level (customer satisfaction)
+- Lot sizing: Large lots (economies of scale) vs. small lots (flexibility, lower inventory)
+- Transportation mode: Fast shipping (air freight) vs. low cost (ocean freight)
+- Supplier strategy: Single source (volume leverage) vs. multiple sources (risk mitigation)
+- Production strategy: Level production (stable workforce) vs. chase demand (minimal inventory)
+
+**Critical Requirements:**
+- Scenario must present legitimate competing objectives
+- All options should be valid approaches in different contexts
+- Correct answer should be "most appropriate given the scenario constraints"
+- Rationale must explain the trade-off logic per APICS principles
+
+**For each question, provide:**
+1. A scenario with specific business context and constraints
+2. Four strategies, each representing a different trade-off balance
+3. The correct answer letter (best fit for the scenario)
+4. A rationale explaining why this option best addresses the trade-offs
+
+**Example format:**
+Question: A company faces highly seasonal demand with limited warehouse space and wants to maintain stable employment. Which aggregate planning strategy is most appropriate?
+A) Level production strategy with inventory buildup [CORRECT considering constraints]
+B) Chase demand strategy with hiring/layoffs
+C) Subcontracting during peak periods
+D) Mixed strategy with overtime and minimal inventory
+
+Correct Answer: A
+Rationale: Given the constraints of limited warehouse space BUT desire for stable employment, level production is most appropriate because... The trade-off is... Other options fail because...
+```
+
+**Design Notes:**
+- Tests decision-making under constraints
+- Scenarios must clearly specify constraints and objectives
+- All options should be defensible in some context
+- Rationales must explicitly address the trade-off logic
+
+---
+
+### Execution Workflow for KB-CPIM-001
+
+#### Phase 1: Core Quantitative Sections (2 Sessions)
+
+**Session 1 - Section G: Inventory Management**
+- Run Prompts 1, 2, 3, and 5
+- Expected output: ~20 questions
+- Focus: EOQ, ROP, ABC analysis, cycle counting, inventory trade-offs
+- CTT Distribution: QOPT (5), QANA (3), PR (5), QMCO (4), DR (3)
+
+**Session 2 - Section D: Material Requirements Planning**
+- Run Prompts 1, 2, 3, and 4
+- Expected output: ~20 questions
+- Focus: MRP logic, lot sizing, lead time offsetting, bill of materials
+- CTT Distribution: QOPT (5), DR (5), PR (5), QMCO (3), QANA (2)
+
+#### Phase 2: Operational Sections (2 Sessions)
+
+**Session 3 - Section H: Execution and Control**
+- Run Prompts 1, 3, and 4
+- Expected output: ~15 questions
+- Focus: Theory of Constraints, production activity control, scheduling, input/output control
+- CTT Distribution: DR (6), PR (5), QMCO (4)
+
+**Session 4 - Section B: Demand Management**
+- Run Prompts 1, 2, 3, and 4
+- Expected output: ~20 questions
+- Focus: Forecasting methods, tracking signals, forecast error, demand characteristics
+- CTT Distribution: QOPT (5), QANA (5), PR (5), DR (5)
+
+#### Phase 3: Strategic and Improvement Sections (2 Sessions)
+
+**Session 5 - Section C: Master Planning**
+- Run Prompts 1, 3, 4, and 5
+- Expected output: ~20 questions
+- Focus: S&OP, master scheduling, ATP, time fences, planning hierarchy
+- CTT Distribution: DR (5), QMCO (5), PR (5), QOPT (3), QANA (2)
+
+**Session 6 - Section J: Continuous Improvement**
+- Run Prompts 1, 3, and 5
+- Expected output: ~15 questions
+- Focus: Lean, Six Sigma, PDCA, quality tools, TOC for improvement
+- CTT Distribution: PR (5), QEVAL (5), DR (3), QMCO (2)
+
+#### Curation and Selection
+
+After completing all 6 sessions:
+1. **Total Generated:** ~110 questions across six sections
+2. **Review Criteria:**
+   - Perfect grounding in CPIM manual terminology
+   - Clear APICS-standard definitions and logic
+   - Realistic operational scenarios
+   - Appropriate certification-level difficulty
+   - Balanced CTT representation
+3. **Selection Target:** 40-50 best questions for few-shot examples
+4. **CTT Balance Goal:**
+   - QOPT: 10-12 (20-24%)
+   - PR: 10-12 (20-24%)
+   - DR: 8-10 (16-20%)
+   - QMCO: 8-10 (16-20%)
+   - QANA: 6-8 (12-16%)
+   - QEVAL: 4-6 (8-12%)
+
+#### Output Files
+
+Store session outputs in:
+```
+data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/
+├── section-g-inventory-mgmt-mcq-examples.json
+├── section-d-mrp-mcq-examples.json
+├── section-h-execution-control-mcq-examples.json
+├── section-b-demand-mgmt-mcq-examples.json
+├── section-c-master-planning-mcq-examples.json
+├── section-j-continuous-improvement-mcq-examples.json
+├── KB-CPIM-001-SESSION-SUMMARY.md
+└── session-metadata.yaml
+```
+
+---
+
+### Expected CTT Distribution for KB-CPIM-001 (Part 1) Overall
+
+| CTT | Target Questions | Percentage | Rationale |
+|-----|------------------|------------|-----------|
+| QOPT | 10-12 | 20-24% | Strong quantitative focus (EOQ, ROP, MRP, forecasting) |
+| PR | 10-12 | 20-24% | Foundational terminology and definitions critical for Part 1 |
+| DR | 8-10 | 16-20% | Process logic, problem diagnosis, appropriate method selection |
+| QMCO | 8-10 | 16-20% | Inventory policies, lot sizing, production strategy trade-offs |
+| QANA | 6-8 | 12-16% | Forecast accuracy, capacity metrics, performance measurement |
+| QEVAL | 4-6 | 8-12% | Continuous improvement tool selection, process assessment |
+
+**Rationale for Distribution:**
+- CPIM Part 1 is foundational, emphasizing terminology (PR) and quantitative methods (QOPT)
+- Significant procedural content requires diagnostic reasoning (DR)
+- Trade-off decisions in inventory, capacity, and planning (QMCO)
+- Performance metrics and analysis (QANA)
+- Continuous improvement and quality tool evaluation (QEVAL)
+
+---
+
+### Quality Standards for CPIM Part 1 Questions
+
+1. **APICS Terminology:** Use exact APICS Dictionary definitions
+2. **Professional Context:** Frame questions in manufacturing/operations scenarios
+3. **Certification Level:** Match CPIM Part 1 difficulty (foundational but professional)
+4. **Calculation Clarity:** Provide complete data, show full work, verify units
+5. **Grounding Validation:** Every concept must trace to specific ECM section/topic
+6. **Distractor Quality:** Plausible options representing real operational choices or misconceptions
+7. **Rationale Depth:** Explain not just "what" but "why" according to APICS principles
+
+---
+
+## Revision History
+
+| Date | Version | Changes | Author |
+|------|---------|---------|--------|
+| 2025-11-01 | 1.0 | Initial prompt suite documentation | Maksim Ilin |
+| 2025-11-01 | 1.1 | Added KB-BOOK-002 specialized prompts for MPC textbook | Maksim Ilin |
+| 2025-11-02 | 1.2 | Added KB-BOOK-001 specialized prompts for strategic SCM textbook (Ch. 2, 6) | Maksim Ilin |
+| 2025-11-02 | 1.3 | Added KB-BOOK-001 Chapter 7 & 9 specialized prompts for distribution and procurement strategy | Maksim Ilin |
+| 2025-11-02 | 1.4 | Added KB-CPIM-001 specialized prompts for CPIM Part 1 certification content | Maksim Ilin |
+
+---
+
+**Note:** This prompt suite represents the operationalization of ADR-003's Phase A strategy. It is a core methodological asset that ensures reproducibility and quality consistency across all textbook and certification-based MCQ generation efforts.

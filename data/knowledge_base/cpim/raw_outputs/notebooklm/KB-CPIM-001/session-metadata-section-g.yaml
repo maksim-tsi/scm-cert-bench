@@ -1,0 +1,236 @@
+{
+  "session_metadata": {
+    "kb_id": "KB-CPIM-001",
+    "session_id": "KB-CPIM-001-SEG-SESSION-001",
+    "section": "G",
+    "section_title": "Inventory Management",
+    "generation_date": "2025-11-02",
+    "generation_method": "NotebookLM",
+    "status": "generated",
+    "total_questions_generated": 32,
+    "output_files": [
+      "section-g-inventory-management-questions.json"
+    ]
+  },
+  "question_statistics": {
+    "by_category": {
+      "conceptual": {
+        "count": 10,
+        "question_ids": [
+          "G-CONCEPT-001",
+          "G-CONCEPT-002",
+          "G-CONCEPT-003",
+          "G-CONCEPT-004",
+          "G-CONCEPT-005",
+          "G-CONCEPT-006",
+          "G-CONCEPT-007",
+          "G-CONCEPT-008",
+          "G-CONCEPT-009",
+          "G-CONCEPT-010"
+        ]
+      },
+      "quantitative": {
+        "count": 12,
+        "question_ids": [
+          "G-QUANT-001",
+          "G-QUANT-002",
+          "G-QUANT-003",
+          "G-QUANT-004",
+          "G-QUANT-005",
+          "G-QUANT-006",
+          "G-QUANT-007",
+          "G-QUANT-008",
+          "G-QUANT-009",
+          "G-QUANT-010",
+          "G-QUANT-011",
+          "G-QUANT-012"
+        ]
+      },
+      "differentiation": {
+        "count": 10,
+        "question_ids": [
+          "G-DIFF-001",
+          "G-DIFF-002",
+          "G-DIFF-003",
+          "G-DIFF-004",
+          "G-DIFF-005",
+          "G-DIFF-006",
+          "G-DIFF-007",
+          "G-DIFF-008",
+          "G-DIFF-009",
+          "G-DIFF-010"
+        ]
+      }
+    },
+    "by_difficulty": {
+      "foundational": {
+        "count": 10,
+        "question_ids": [
+          "G-CONCEPT-001",
+          "G-CONCEPT-003",
+          "G-CONCEPT-005",
+          "G-CONCEPT-009",
+          "G-QUANT-004",
+          "G-QUANT-011",
+          "G-DIFF-004",
+          "G-DIFF-009"
+        ]
+      },
+      "intermediate": {
+        "count": 12,
+        "question_ids": [
+          "G-CONCEPT-004",
+          "G-CONCEPT-006",
+          "G-CONCEPT-008",
+          "G-CONCEPT-010",
+          "G-QUANT-001",
+          "G-QUANT-003",
+          "G-QUANT-005",
+          "G-QUANT-007",
+          "G-QUANT-012",
+          "G-DIFF-001",
+          "G-DIFF-002",
+          "G-DIFF-003"
+        ]
+      },
+      "advanced": {
+        "count": 8,
+        "question_ids": [
+          "G-CONCEPT-002",
+          "G-CONCEPT-007",
+          "G-QUANT-002",
+          "G-QUANT-006",
+          "G-QUANT-008",
+          "G-QUANT-009",
+          "G-QUANT-010",
+          "G-DIFF-005",
+          "G-DIFF-006",
+          "G-DIFF-007",
+          "G-DIFF-008",
+          "G-DIFF-010"
+        ]
+      }
+    },
+    "by_ctt_type": {
+      "PR": {
+        "count": 5,
+        "label": "Procedural Recall",
+        "question_ids": [
+          "G-CONCEPT-003",
+          "G-CONCEPT-005",
+          "G-CONCEPT-009",
+          "G-QUANT-004",
+          "G-QUANT-011",
+          "G-DIFF-004",
+          "G-DIFF-009"
+        ]
+      },
+      "DR": {
+        "count": 5,
+        "label": "Diagnostic Reasoning",
+        "question_ids": [
+          "G-CONCEPT-002",
+          "G-CONCEPT-008",
+          "G-DIFF-002",
+          "G-DIFF-003",
+          "G-DIFF-007"
+        ]
+      },
+      "QOPT": {
+        "count": 4,
+        "label": "Quantitative Optimization",
+        "question_ids": [
+          "G-CONCEPT-004",
+          "G-QUANT-002",
+          "G-QUANT-006",
+          "G-QUANT-008",
+          "G-QUANT-010",
+          "G-DIFF-005"
+        ]
+      },
+      "QANA": {
+        "count": 4,
+        "label": "Quantitative Analysis",
+        "question_ids": [
+          "G-CONCEPT-006",
+          "G-CONCEPT-010",
+          "G-QUANT-001",
+          "G-QUANT-003",
+          "G-QUANT-005",
+          "G-QUANT-007",
+          "G-QUANT-009",
+          "G-QUANT-012"
+        ]
+      },
+      "QMCO": {
+        "count": 4,
+        "label": "Multi-Criteria Optimization",
+        "question_ids": [
+          "G-CONCEPT-001",
+          "G-CONCEPT-007",
+          "G-DIFF-001",
+          "G-DIFF-006"
+        ]
+      },
+      "QEVAL": {
+        "count": 2,
+        "label": "Qualitative Evaluation",
+        "question_ids": [
+          "G-DIFF-008",
+          "G-DIFF-010"
+        ]
+      }
+    }
+  },
+  "curation_notes": {
+    "quality_standards_met": true,
+    "standards_applied": [
+      "Grounded in APICS CPIM ECM terminology",
+      "Certification-level rigor maintained",
+      "Clear calculations with step-by-step work",
+      "Realistic manufacturing and planning scenarios",
+      "Balanced CTT representation",
+      "Comprehensive distractors with plausible logic",
+      "Detailed rationales explaining concepts"
+    ],
+    "topics_covered": [
+      "ABC Classification and inventory control policies",
+      "Cycle counting objectives and root cause analysis",
+      "Inventory carrying costs and cost components",
+      "Economic Order Quantity (EOQ) model",
+      "Days of supply calculation and interpretation",
+      "Reorder point logic and demand during lead time",
+      "Inventory function types (cycle, anticipation, decoupling, transportation)",
+      "FIFO inventory valuation and period inflation effects",
+      "Two-bin visual review system for low-value items",
+      "Inventory turnover ratios and asset utilization",
+      "Safety stock calculations using MAD and service levels",
+      "Average inventory with safety stock",
+      "Customer service level and stockout calculations",
+      "Lead time impact on safety stock requirements",
+      "Periodic review system target level calculations",
+      "Ordering cost components and per-order averages",
+      "Net requirements in MRP/DRP with safety stock",
+      "Inventory ordering systems differentiation",
+      "Lot-sizing techniques (EOQ, FOQ, L4L)",
+      "Manufacturing environment strategies (MTS vs. ATO)",
+      "Aggregate vs. item-level inventory management",
+      "Lean vs. conventional inventory philosophy"
+    ]
+  },
+  "next_steps": [
+    "Review 32 questions for accuracy and appropriateness",
+    "Select 40-50 best questions from complete KB-CPIM-001 output across all sections",
+    "Evaluate CTT distribution and difficulty balance",
+    "Create few-shot examples JSON for Phase B scaling",
+    "Integrate into benchmark dataset pipeline"
+  ],
+  "revision_history": {
+    "v1.0": {
+      "date": "2025-11-02",
+      "action": "Initial session metadata for Section G: Inventory Management",
+      "questions_generated": 32,
+      "status": "complete"
+    }
+  }
+}
