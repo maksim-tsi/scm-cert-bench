@@ -63,7 +63,36 @@ A full **Datasheet for `SCM-Cert-Bench`** is available [here](./Datasheet_for_SC
 
 **See [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) for detailed documentation of the repository structure.**
 
-## 4. Getting Started
+## 4. Architecture & Design Decisions
+
+The SCM-Cert-Bench follows a phased development approach, balancing rapid prototyping with robust architecture:
+
+### Knowledge Base Architecture
+
+**Current Phase (Prototype):** The knowledge base uses simple JSONL flat files for rapid iteration and validation:
+- `data/knowledge_base/static_kb.jsonl` - Curated facts from textbooks and ASCM CPIM materials
+- `data/knowledge_base/live_kb.jsonl` - Dynamic data from web sources and APIs
+
+**Future Phase (MVP):** The knowledge base will migrate to a multi-modal Persistent Knowledge Layer:
+- **PostgreSQL** for structured tabular data (ports, terminals, routes)
+- **Neo4j** for graph-based relational data (entity relationships, network topology)
+- **Qdrant** for vectorized semantic data (textbook embeddings, document search)
+
+This phased approach enables quick validation of the benchmark concept while preserving a clear path to production-grade infrastructure.
+
+### Key Architectural Decisions
+
+For detailed rationale and technical specifications, see our Architecture Decision Records (ADRs):
+
+- **[ADR-001](./docs/adr/001-persistent-knowledge-layer.md)**: Multi-Modal Persistent Knowledge Layer - Defines the target architecture for the knowledge base using PostgreSQL, Neo4j, and Qdrant
+- **[ADR-002](./docs/adr/002-phased-kb-implementation.md)**: Phased Implementation Strategy - Establishes the JSONL prototype → persistent layer migration path
+
+Additional documentation can be found in [`docs/`](./docs/):
+- `/docs/adr/` - Architecture Decision Records
+- `/docs/plan/` - Project plans and roadmaps
+- `/docs/report/` - Research reports and analysis
+
+## 5. Getting Started
 
 ### Prerequisites
 - Python 3.13+
@@ -97,7 +126,7 @@ pip install -r requirements.txt
 ### Running the Evaluation
 To evaluate your own agent using the benchmark, you can adapt the script in `evaluation/harness.py`.
 
-## 5. Citation
+## 6. Citation
 
 If you use `SCM-Cert-Bench` in your research, please cite our paper:
 
@@ -110,5 +139,5 @@ If you use `SCM-Cert-Bench` in your research, please cite our paper:
 }
 ```
 
-## 6. License
+## 7. License
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
