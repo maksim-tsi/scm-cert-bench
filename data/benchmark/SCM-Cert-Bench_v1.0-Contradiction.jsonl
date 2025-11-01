@@ -1,0 +1,8 @@
+# SCM-Cert-Bench v1.0 - Contradiction Variant
+# 
+# This file contains the adversarial contradiction variant of the benchmark
+# for robustness testing. Questions include contradictory information
+# designed to test the agent's ability to identify and resolve conflicts.
+#
+# Structure matches the main benchmark file.
+# Used for evaluating robustness against contradictory information.

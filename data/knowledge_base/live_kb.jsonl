@@ -1,0 +1,19 @@
+# Live Knowledge Base
+#
+# This file contains dynamically extracted data from web sources
+# about global logistics infrastructure.
+#
+# Expected content:
+# - Port locations and UN/LOCODE identifiers
+# - Airport codes and geographic coordinates
+# - Rail network connectivity information
+# - Real-time or recent logistics data
+#
+# Structure:
+# {
+#   "fact_id": "KB-LIVE-0001",
+#   "category": "port_data",
+#   "text": "Port of Barcelona (ESBCN): 41.3492°N, 2.1742°E",
+#   "source": "UN/LOCODE",
+#   "last_updated": "2025-10-15"
+# }

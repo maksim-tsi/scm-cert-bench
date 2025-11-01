@@ -1,0 +1,61 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix scm: <http://example.org/scm-cert-bench/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# SHACL Shape for validating SCM-Cert-Bench questions
+#
+# This shape ensures that generated questions conform to the required schema:
+# - question_id is present and follows format
+# - question_text is non-empty string
+# - cognitive_template is valid
+# - grounding_facts is an array with proper structure
+# - ground_truth_answer and reasoning are present
+
+scm:QuestionShape
+    a sh:NodeShape ;
+    sh:targetClass scm:BenchmarkQuestion ;
+    
+    # Validate question_id
+    sh:property [
+        sh:path scm:question_id ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:pattern "^Q[A-Z]{3,4}-[0-9]{3}$" ;
+    ] ;
+    
+    # Validate question_text
+    sh:property [
+        sh:path scm:question_text ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:minLength 50 ;
+    ] ;
+    
+    # Validate cognitive_template
+    sh:property [
+        sh:path scm:cognitive_template ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:in ("QMCO" "QOPT" "QANA" "QDES" "QEVAL") ;
+    ] ;
+    
+    # Validate grounding_facts
+    sh:property [
+        sh:path scm:grounding_facts ;
+        sh:minCount 1 ;
+    ] ;
+    
+    # Validate ground_truth_answer
+    sh:property [
+        sh:path scm:ground_truth_answer ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+    ] ;
+    
+    # Validate ground_truth_reasoning
+    sh:property [
+        sh:path scm:ground_truth_reasoning ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+    ] .

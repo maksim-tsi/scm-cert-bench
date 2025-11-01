@@ -56,8 +56,12 @@ A full **Datasheet for `SCM-Cert-Bench`** is available [here](./Datasheet_for_SC
 ├── evaluation/
 │   ├── harness.py            # The script to run evaluation experiments
 │   └── llm_as_judge/         # Prompts and calibration data for the LLM judge
+├── tests/                    # Unit tests
+├── scripts/                  # Utility scripts
 └── README.md                 # This file
 ```
+
+**See [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) for detailed documentation of the repository structure.**
 
 ## 4. Getting Started
 

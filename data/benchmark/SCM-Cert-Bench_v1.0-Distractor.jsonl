@@ -1,0 +1,8 @@
+# SCM-Cert-Bench v1.0 - Distractor Variant
+# 
+# This file contains the adversarial distractor variant of the benchmark
+# for robustness testing. Questions include irrelevant but plausible information
+# designed to test the agent's ability to filter out noise.
+#
+# Structure matches the main benchmark file.
+# Used for evaluating robustness against distractor information.

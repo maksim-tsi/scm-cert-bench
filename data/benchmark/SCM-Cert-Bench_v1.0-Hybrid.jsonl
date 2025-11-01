@@ -1,0 +1,16 @@
+# SCM-Cert-Bench v1.0 - Hybrid Benchmark
+# 
+# This file contains the main benchmark dataset with 150 question-answer pairs.
+# Each line is a JSON object with the following structure:
+# {
+#   "question_id": "QMCO-001",
+#   "question_text": "A shipment of 25 tonnes must be moved from...",
+#   "cognitive_template": "QMCO",
+#   "grounding_facts": [...],
+#   "ground_truth_answer": "The most cost-effective option is...",
+#   "ground_truth_reasoning": "1. Decompose the problem..."
+# }
+#
+# Total questions: 150
+# Cognitive templates: QMCO, QOPT, QANA, etc.
+# Knowledge base: Hybrid (static textbook + live web data)

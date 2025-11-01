@@ -1,0 +1,18 @@
+# Static Knowledge Base
+#
+# This file contains the static knowledge base extracted from textbooks
+# and the ASCM CPIM body of knowledge.
+#
+# Expected format:
+# - Facts about logistics costs, transportation methods
+# - Standard SCM formulas and calculations
+# - Industry best practices and definitions
+# - Reference data from certification materials
+#
+# Structure:
+# {
+#   "fact_id": "KB-0001",
+#   "category": "transportation_costs",
+#   "text": "Rail transport base cost: €1500 + €0.85/km",
+#   "source": "CPIM Part 2, Chapter 5"
+# }
