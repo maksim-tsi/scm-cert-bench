@@ -148,6 +148,8 @@ venv.bak/
 data/knowledge_base/textbooks/
 !data/knowledge_base/textbooks/README.md
 !data/knowledge_base/textbooks/manifest.json
+!data/knowledge_base/textbooks/KB-BOOK-*.md
+!data/knowledge_base/textbooks/raw_outputs/
 
 # Spyder project settings
 .spyderproject
