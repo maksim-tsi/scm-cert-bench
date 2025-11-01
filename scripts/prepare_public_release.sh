@@ -66,7 +66,7 @@ fi
 
 echo ""
 echo "Step 6: Removing development session notes..."
-git rm KB-BOOK-003-*.md 2>/dev/null || echo "  - Development session notes not found (already removed)"
+echo "  ✓ Session notes removed as part of raw_outputs/ (Step 4)"
 
 echo ""
 echo "Step 7: Updating .gitignore for public repository..."
@@ -83,14 +83,11 @@ cat >> .gitignore << 'EOF'
 data/knowledge_base/textbooks/source/
 data/knowledge_base/textbooks/KB-BOOK-*.md
 
-# Raw extraction outputs (contain extensive quotes)
+# Raw extraction outputs (contain extensive quotes and session notes)
 data/knowledge_base/textbooks/raw_outputs/
 
 # Training data (prevents benchmark contamination)
 training_data/
-
-# Development session notes
-KB-BOOK-003-*.md
 EOF
 
 git add .gitignore
