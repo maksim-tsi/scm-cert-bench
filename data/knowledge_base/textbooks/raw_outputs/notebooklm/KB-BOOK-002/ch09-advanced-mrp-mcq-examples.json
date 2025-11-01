@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-01-kb-002-adv-mrp",
+    "book_id": "KB-BOOK-002",
+    "book_title": "Manufacturing Planning and Control for Supply Chain Management",
+    "chapter": "Chapter 9: Advanced MRP",
+    "generated_date": "2025-11-01",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "generation_notes": "Generated using Prompt 2 (Trade-Off Scenario) - QMCO focus. Ten scenario-based questions covering lot sizing, buffering strategies, system nervousness, and managerial decision-making.",
+    "prompt_used": "Prompt 2: The Trade-Off Scenario Prompt (QMCO)",
+    "mcqs_generated": 10,
+    "mcqs_approved": 0,
+    "focus_areas": [
+      "Lot sizing trade-offs (EOQ vs. discrete methods)",
+      "Buffering strategies (safety stock vs. safety lead time)",
+      "Supply timing vs. quantity uncertainty",
+      "System nervousness and schedule stability",
+      "Firm Planned Orders (FPO) for schedule control",
+      "Part Period Balancing (PPB) optimization",
+      "Computational complexity vs. marginal cost savings",
+      "Service level vs. inventory investment trade-offs",
+      "MRP system nervousness reduction",
+      "Process improvement vs. buffering strategy"
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch09-adv-mcq-001",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "The MRP system indicates highly variable ('lumpy') net requirements for Component K, a medium-cost manufactured subassembly. The material planner currently uses the Economic Order Quantity (EOQ) method, which assumes constant, uniform demand. This results in frequent orders that often carry significant excess inventory far past the required date, leading to high carrying costs. What is the most appropriate action for the planner to take to optimize the total costs associated with this component?",
+      "scenario": "Lumpy demand on a mid-cost component; EOQ method creating excess inventory and high carrying costs",
+      "options": [
+        "A. Maintain the EOQ, as it minimizes the annual ordering cost.",
+        "B. Switch to a discrete lot-sizing technique, such as Part Period Balancing (PPB) or Wagner-Whitin, to match order quantities precisely to requirements.",
+        "C. Increase the Economic Time Between Orders (TBO) to intentionally create large anticipation stock.",
+        "D. Implement a Lot-for-Lot (L4L) policy to minimize carrying costs, ignoring ordering costs."
+      ],
+      "correct_answer": "B",
+      "explanation": "The primary consideration for lot-sizing procedures in MRP systems is the nature of the net requirements data. Since MRP generates discrete and lumpy requirements, the constant uniform demand assumption of EOQ is violated, leading to excess inventory and inflated costs. Switching to a dynamic lot-sizing technique like PPB or Wagner-Whitin allows the planner to match the ordering costs (Cp) with the inventory carrying costs (CH) specifically for the sequence of requirements in the lumpy environment. This evaluates the trade-off by seeking the low-cost plan for converting lumpy requirements into replenishment orders.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Lot Sizing Procedures for Lumpy Demand",
+      "tradeoff": "Optimization accuracy (discrete lot-sizing) vs. simplicity (EOQ)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-002",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "The primary supplier for a critical raw material (Part Z) has highly variable delivery performance, fluctuating between 3 and 7 weeks, even though the standard planned lead time is 4 weeks. This variation constitutes supply timing uncertainty. Due to the long production lead time of the final product, the manufacturing team needs to ensure an extremely high probability that Part Z is available when needed. Based on advanced MRP buffering principles, which strategy offers the best defense against this specific type of uncertainty?",
+      "scenario": "Supplier with variable lead time (3-7 weeks vs. planned 4 weeks); need for high service level on critical material",
+      "options": [
+        "A. Increase the order quantity (Lot Size) to ensure higher average inventory levels.",
+        "B. Add safety stock equal to the maximum deviation observed in lead time.",
+        "C. Incorporate safety lead time into the MRP record calculation.",
+        "D. Implement a Firm Planned Order (FPO) for all planned order releases."
+      ],
+      "correct_answer": "C",
+      "explanation": "Safety stock and safety lead time are the two basic ways to buffer uncertainty in an MRP system. Research indicates that safety lead time performs better when the uncertainty is predominantly of the timing category (like variable vendor lead times). By scheduling orders to be received earlier than the required due date (due date = real need date – safety lead time), the system protects against lead time variability. The trade-off is between lower average inventory investment and higher achieved customer service/due date performance, compared to using safety stock for timing issues.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Buffering Strategies for Supply Timing Uncertainty",
+      "tradeoff": "Inventory investment vs. service level achievement (timing uncertainty)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-003",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "Component G is used in final product assembly (dependent demand) but is also frequently pulled directly from inventory for field service repairs (independent/random demand). The demand for service parts introduces demand quantity uncertainty. The planner must guarantee a 99% fill rate for service requests without unnecessarily inflating inventory. Which buffering technique is most appropriate for managing this uncertainty profile?",
+      "scenario": "Component with both dependent demand and independent service parts demand; mixed demand pattern creating quantity uncertainty",
+      "options": [
+        "A. Implement a short safety lead time equal to one day.",
+        "B. Require the use of Firm Planned Orders (FPOs) for all service part requests.",
+        "C. Apply safety stock specifically to Component G.",
+        "D. Adopt a Periodic Order Quantity (POQ) approach to synchronize replenishment."
+      ],
+      "correct_answer": "C",
+      "explanation": "For uncertainties related to the amount of requirement variation, defined as quantity uncertainty, experimental results strongly support using safety stock. Demand quantity uncertainty arises particularly for parts subject to service part demand. The safety stock quantity is determined by balancing the cost of holding inventory (safety stock investment) against the cost of stockouts/poor customer service (service level achieved). Safety stock is the appropriate buffer for addressing unpredictability in the amount of demand rather than its timing.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Buffering Strategies for Demand Quantity Uncertainty",
+      "tradeoff": "Inventory investment vs. service level achievement (quantity uncertainty)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-004",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "The Master Production Schedule (MPS) for a high-level assembly was slightly reduced in Week 5 due to a revised forecast. When the MRP regeneration run executes, this minor change cascades through five lower levels of the Bill of Materials, causing the planned order release date for a critical, long lead-time casting (Part L) to shift from Week 2 to Week 3, triggering a system exception. The cost associated with canceling and reissuing external supplier orders is high. To prevent such cascading instability from minor changes, what is the best managerial action for the planner regarding the critical external orders?",
+      "scenario": "System nervousness: minor MPS change cascading through BOM levels, causing order rescheduling for long lead-time items with high transaction costs",
+      "options": [
+        "A. Increase the lot size for Part L to smooth the requirements across more periods.",
+        "B. Implement a safety lead time of one week for Part L to buffer the timing change.",
+        "C. Convert the planned order release for Part L into a Firm Planned Order (FPO).",
+        "D. Switch the MRP system from regenerative to net change processing."
+      ],
+      "correct_answer": "C",
+      "explanation": "MRP system nervousness is defined as significant changes in plans resulting from minor changes in higher-level records. This instability is particularly damaging for long lead-time items or when high transaction costs are incurred. A Firm Planned Order (FPO) provides a means for temporarily overriding the system logic, preventing the MRP system from automatically changing the quantity or timing of the critical order. The trade-off is accepting temporary manual override and reduced system flexibility in exchange for enhanced schedule stability and reduced administrative/transaction costs.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Controlling System Nervousness",
+      "tradeoff": "System flexibility and responsiveness vs. schedule stability and transaction cost control",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-005",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "A planner is utilizing the Part Period Balancing (PPB) method to determine the optimal order quantity for a component. The ordering cost (Cp) is fixed at $500 per order, and the carrying cost (CH) is $2 per unit per week. The planner is deciding between ordering enough to cover 3 weeks (Inventory Carrying Cost: $450) or 4 weeks (Inventory Carrying Cost: $550). Based on the PPB principle, which order quantity should the planner choose?",
+      "scenario": "Part Period Balancing decision: choosing between 3-week order ($450 carrying cost) or 4-week order ($550 carrying cost) with $500 ordering cost",
+      "options": [
+        "A. The 3-week quantity, as the carrying cost ($450) is closer to the ordering cost ($500).",
+        "B. The 4-week quantity, as the carrying cost ($550) is closer to the ordering cost ($500).",
+        "C. The 3-week quantity, as it minimizes inventory.",
+        "D. The 4-week quantity, as it minimizes the number of orders."
+      ],
+      "correct_answer": "B",
+      "explanation": "The PPB procedure determines the order lot size by attempting to equate the total cost of placing orders (Cp) and carrying inventory (CH). Since the Ordering Cost is $500, the ideal lot size is the one where the Inventory Carrying Cost most nearly approximates $500. In this case, $550 (4 weeks) is closer to $500 than $450 (3 weeks). The choice evaluates the immediate inventory carrying cost (short-term cost) against the ordering or setup cost (transaction cost). This discrete lot-sizing approach balances these competing objectives.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Part Period Balancing (PPB) Procedure",
+      "tradeoff": "Ordering costs vs. inventory carrying costs (optimization through discrete lot-sizing)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-006",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "A manager notices consistently high Inventory Carrying Costs resulting from large levels of safety stock carried on internally manufactured parts. The safety stock was originally implemented to buffer against the inherent uncertainty and variability of long, complex manufacturing lead times. Management now proposes a project to dramatically reduce the physical setup and queue times (i.e., reduce lead time uncertainty). What is the most likely long-term consequence for the MPC system if the lead time reduction project is successful?",
+      "scenario": "Lead time reduction initiative (JIT-style): reducing setup and queue times to decrease manufacturing lead time variability",
+      "options": [
+        "A. The optimal lot size (EOQ) will increase due to improved production efficiency.",
+        "B. The MRP system will become more nervous due to increased transaction volume.",
+        "C. The need for safety stock will decrease significantly, lowering average inventory.",
+        "D. The system will need to switch from time-phased planning to rate-based planning."
+      ],
+      "correct_answer": "C",
+      "explanation": "An effective strategy for dealing with uncertainty is to reduce the amount of uncertainty itself, rather than merely buffering against it. By reducing lead time variability through operational improvements (reducing queue and setup times), the timing and quantity uncertainties transmitted to the MRP system decrease. This allows the planner to safely reduce safety stock levels, achieving a trade-off between the investment cost of process improvement/JIT techniques (reducing lead time) and the ongoing cost of carrying inventory (safety stock). Process improvement directly enables inventory reduction.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Lead Time Reduction Strategy",
+      "tradeoff": "Process improvement investment vs. inventory carrying cost reduction",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-007",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "A component uses the Periodic Order Quantity (POQ) lot-sizing method, setting the order quantity to cover exactly 5 periods of average net requirements. The MRP plans exhibit severe nervousness at this component level, causing frequent rescheduling signals for lower-level parts. Simulation experiments show that POQ procedures, when used in multi-level structures, tend to amplify system nervousness. To stabilize the system and reduce complexity, the planner should adopt which countermeasure?",
+      "scenario": "Multi-level BOM with POQ lot-sizing; system nervousness amplified due to lot size periodicity causing cascading changes",
+      "options": [
+        "A. Shift to a lot-for-lot (L4L) policy to eliminate excess inventory and reduce holding costs.",
+        "B. Implement a Firm Planned Order (FPO) for the component to prevent automated rescheduling.",
+        "C. Change the POQ period calculation to include 10 periods instead of 5.",
+        "D. Convert all Planned Order Releases for this component to Scheduled Receipts immediately upon creation."
+      ],
+      "correct_answer": "B",
+      "explanation": "The POQ method can amplify system nervousness, creating significant instability in the plans for components below it. Since the high frequency of changes creates high costs (administrative overhead, expediting), the planner must stabilize the schedule. Using an FPO prevents the system from automatically changing the order based on minor inputs. This represents the trade-off between MRP system flexibility and responsiveness (allowing automated changes) and system stability and lower execution costs (using FPO to lock the schedule). The FPO provides a direct mechanism for controlling cascading nervousness.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - System Nervousness and POQ Amplification",
+      "tradeoff": "System flexibility and responsiveness vs. stability and execution cost control",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-008",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "A production planner is considering implementing the Wagner-Whitin algorithm for optimizing lot sizes for 500 different low-cost fasteners used in multiple assemblies. The anticipated savings per part compared to using lot-for-lot (L4L) is only 2-3%. Based on advanced MRP concepts, which of the following trade-offs should the planner prioritize?",
+      "scenario": "Wagner-Whitin algorithm implementation for 500 low-cost fasteners; marginal 2-3% savings vs. high computational complexity",
+      "options": [
+        "A. Prioritize inventory reduction by implementing Wagner-Whitin regardless of the computational time.",
+        "B. Reject Wagner-Whitin because the complexity and increased computational effort required outweigh the marginal cost reduction for low-value items.",
+        "C. Implement the algorithm only if the fasteners are categorized as high-value 'A' items.",
+        "D. Use the Economic Order Quantity (EOQ) method, as it requires the least computation."
+      ],
+      "correct_answer": "B",
+      "explanation": "The Wagner-Whitin algorithm is a mathematically complex procedure designed to find the optimal lot size sequence by considering the ordering cost and carrying cost for the entire planning horizon. While it minimizes the total costs (often performing better than PPB or EOQ), the increased complexity requires much larger computational effort. For low-value parts with marginal savings, the planner must evaluate the trade-off between the gain from optimization (marginal cost savings) versus the cost of computational resources and system complexity required for the advanced technique. The ABC principle suggests reserving complex optimization for high-value items.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Lot Sizing Complexity vs. Marginal Benefit",
+      "tradeoff": "Optimization accuracy and marginal cost savings vs. computational complexity and resource utilization",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-009",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "A manufacturing operation experiences frequent interruptions due to both variations in vendor lead times (Supply Timing Uncertainty) and sporadic quality failures resulting in component scrap (Supply Quantity Uncertainty). Management runs a simulation to determine the optimal buffering strategy. According to experimental findings cited in the source material regarding simultaneous use of safety stock and safety lead time, which conclusion is correct when trying to achieve a target service level?",
+      "scenario": "Mixed supply uncertainty (timing + quantity); simulation comparing safety stock vs. safety lead time effectiveness for achieving service level",
+      "options": [
+        "A. Safety stock is generally more effective than safety lead time for buffering supply timing uncertainty.",
+        "B. Safety lead time requires less average inventory than safety stock to achieve the same service level when buffering supply timing uncertainty.",
+        "C. Safety stock requires less average inventory than safety lead time to achieve the same service level when buffering supply quantity uncertainty.",
+        "D. Both buffers perform identically regardless of the source of uncertainty."
+      ],
+      "correct_answer": "B",
+      "explanation": "The source material presents experimental results comparing buffers. These experiments show that for supply timing uncertainty, safety lead time requires less average inventory to achieve the same service level compared to safety stock. This highlights the ongoing managerial trade-off between inventory investment (average inventory level) and risk management (service level achieved). The choice of buffering mechanism should match the source of uncertainty for maximum efficiency.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Comparative Effectiveness of Buffering Strategies",
+      "tradeoff": "Inventory investment vs. service level achievement (buffer type selection)",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    },
+    {
+      "id": "ch09-adv-mcq-010",
+      "chapter": "9",
+      "title": "Advanced MRP",
+      "question": "The MRP Planner receives frequent change requests for gross requirements due to unplanned demands, such as large spare parts orders and demonstration unit needs. These unplanned transactions destabilize the MRP run, leading to unexpected planned order release changes (nervousness). To reduce system nervousness related to these unplanned demands, the planner should advocate for which policy change in the front-end planning process?",
+      "scenario": "MRP instability caused by unplanned demands (spare parts, demos); need to reduce system nervousness through input control",
+      "options": [
+        "A. Increase the planned lead time for all components by 50% to absorb fluctuation.",
+        "B. Incorporate forecasts for spare parts and demonstration units directly into the MRP gross requirements row.",
+        "C. Adopt the Wagner-Whitin algorithm to minimize lot sizes, increasing system flexibility.",
+        "D. Change the MPS time fence from 8 weeks to 4 weeks."
+      ],
+      "correct_answer": "B",
+      "explanation": "A key strategy for reducing MRP system nervousness is to reduce the causes of changes to the MRP plan. Unplanned demand (e.g., spare parts or engineering requirements) is a major source of nervousness. By incorporating forecasts for these non-MPS demands (service parts, demonstration units) directly into the gross requirements row, they become planned demands rather than unexpected interruptions. This action converts formerly disruptive transactions into routine inputs, achieving a trade-off where the cost of slightly inflating the initial forecast/plan is exchanged for greater stability and reduced chaos in execution.",
+      "source_citation": "Jacobs et al. (2011), Chapter 9: Advanced MRP - Controlling System Nervousness through Input Planning",
+      "tradeoff": "Forecast accuracy and initial plan conservatism vs. system stability and execution predictability",
+      "difficulty": "intermediate",
+      "ctt": "QMCO",
+      "batch": "adv-mrp-set-1"
+    }
+  ]
+}

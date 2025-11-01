@@ -1,0 +1,110 @@
+---
+session_id: "notebooklm-2025-11-01-kb-002"
+date: "2025-11-01"
+tool: "Google NotebookLM"
+book_id: "KB-BOOK-002"
+book_title: "Jacobs et al. (2011): Manufacturing Planning and Control for Supply Chain Management"
+reviewer: "Maksim Ilin"
+status: "review"
+
+chapters_completed:
+  - chapter: "8-9"
+    title: "Material Requirements Planning (MRP)"
+    focus: "Procedural Calculation - QOPT & QANA"
+    mcqs_generated: 5
+    mcqs_approved: 0
+    mcqs_pending_review: 5
+    mcqs_rejected: 0
+    facts_extracted: 8
+    prompt_used: "Prompt 1: The Procedural Calculation Prompt"
+    topics_covered:
+      - Projected Available Balance (PAB) calculation
+      - Planned Order Release (POR) timing and quantity
+      - Time Between Orders (TBO) calculation
+      - Gross-to-Net explosion and dependent demand
+      - Safety Stock integration in MRP logic
+    question_types:
+      - QOPT: 3 questions (POR timing, dependent demand, safety stock logic)
+      - QANA: 2 questions (PAB calculation, TBO/EOQ analysis)
+
+  - chapter: "9"
+    title: "Advanced MRP"
+    focus: "Trade-Off Scenario - QMCO"
+    mcqs_generated: 10
+    mcqs_approved: 0
+    mcqs_pending_review: 10
+    mcqs_rejected: 0
+    facts_extracted: 15
+    prompt_used: "Prompt 2: The Trade-Off Scenario Prompt"
+    topics_covered:
+      - Lot sizing trade-offs (EOQ vs. discrete methods)
+      - Buffering strategies (safety stock vs. safety lead time)
+      - Supply timing vs. quantity uncertainty
+      - System nervousness and schedule stability
+      - Firm Planned Orders (FPO) for schedule control
+      - Part Period Balancing (PPB) optimization
+      - Computational complexity vs. marginal savings
+      - Process improvement vs. buffering strategy
+      - MRP system nervousness reduction
+    question_types:
+      - QMCO: 10 questions (all scenario-based trade-off analysis)
+
+  - chapter: "10"
+    title: "Capacity Planning and Management"
+    focus: "System Logic - DR & PR"
+    mcqs_generated: 5
+    mcqs_approved: 0
+    mcqs_pending_review: 5
+    mcqs_rejected: 0
+    facts_extracted: 8
+    prompt_used: "Prompt 3: The System Logic Prompt"
+    topics_covered:
+      - Capacity Requirements Planning (CRP) vs. rough-cut techniques
+      - Capacity Bills and Resource Profiles procedures
+      - Resource Planning and SOP integration
+      - MPC hierarchy of capacity planning
+      - Input/Output (I/O) Control for execution monitoring
+      - Finite loading and Advanced Production Scheduling (APS)
+      - Time-phased capacity projections
+      - Capacity feasibility and constraint management
+    question_types:
+      - DR: 3 questions (CRP vs. rough-cut, I/O control, finite loading)
+      - PR: 2 questions (Resource Planning hierarchy, Resource Profiles)
+
+session_totals:
+  total_mcqs_generated: 20
+  total_mcqs_approved: 0
+  total_mcqs_pending_review: 20
+  total_mcqs_rejected: 0
+  total_facts_extracted: 31
+  approval_rate: "0% (pending review)"
+
+generation_approach: |
+  NotebookLM was used with expert APICS CPIM exam developer persona.
+  
+  MRP Chapter Generation (Chapters 8-9):
+  - Focus: Quantitative procedural calculations essential to MRP system logic
+  - Five MCQs generated covering:
+    * MRP grid calculations with Lot Sizing and Lead Time offsets
+    * Time Between Orders (TBO) derivation from EOQ
+    * Dependent demand explosion through Bill of Materials
+    * Safety Stock integration in PAB maintenance
+  
+  All questions include detailed problem setups with tabular MRP data, step-by-step calculation rationales, 
+  and textbook source citations. Questions are designed to test intermediate-level mastery of 
+  quantitative MRP procedures appropriate for CPIM certification.
+
+next_steps: |
+  1. REVIEW: Questions pending manual review for textbook grounding and calculation accuracy
+  2. APPROVE/REJECT: Determine final status of each question
+  3. GENERATE: Prepare next chapter session (MPS - Master Production Scheduling)
+  4. CURATE: After 2-3 chapters complete, select best 15-20 questions for few_shot_examples.json
+
+notes: |
+  - All questions include detailed tabular problem setups (MRP grids, BOMs)
+  - Calculation steps are shown in full for transparency and validation
+  - Questions emphasize trade-offs and realistic manufacturing scenarios
+  - CTT distribution weighted toward QOPT/QANA (70% of MRP questions), with DR/PR coverage planned for MPS chapter
+  - Strong emphasis on proper lead time offset calculations and safety stock logic
+
+version: "1.0"

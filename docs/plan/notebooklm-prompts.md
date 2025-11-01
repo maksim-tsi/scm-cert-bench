@@ -236,6 +236,144 @@ Phase B scripts will use these examples to maintain the same quality level while
 
 ---
 
+## KB-BOOK-002 Specialized Prompts (Manufacturing Planning and Control)
+
+**Target Textbook:** Jacobs et al. (2011) - Manufacturing Planning and Control for Supply Chain Management  
+**Focus:** Quantitative and procedural aspects of MPC systems  
+**Key Topics:** MRP, MPS, Capacity Planning, BOM structures  
+**Target CTTs:** QOPT, QANA, QMCO (heavy quantitative focus)
+
+### Overview
+
+This textbook is the bedrock of traditional MPC systems and central to the CPIM certification. These prompts are tailored to extract calculation-based questions essential for testing quantitative optimization and analysis competencies.
+
+### Recommended Chapters
+
+**Primary Chapters:**
+- Material Requirements Planning (MRP)
+- Master Production Scheduling (MPS)
+- Capacity Planning
+
+**Rationale:** These chapters are rich in calculations, procedures, and trade-off decisions that align with QOPT, QANA, and QMCO templates.
+
+---
+
+### Prompt 1: The "Procedural Calculation" Prompt (for QOPT & QANA)
+
+**Target CTTs:** Quantitative Optimization (QOPT), Quantitative Analysis (QANA)  
+**Output:** 5 questions per chapter
+
+```
+Act as an APICS CPIM exam developer. Based *only* on the formulas and procedures in the uploaded textbook, generate **5** quantitative, multiple-choice questions from the chapter on **[Insert Chapter Name, e.g., Material Requirements Planning]**.
+
+**Each question must:**
+1. Provide a clear data table, such as an MRP grid, a Bill of Materials (BOM), or an inventory status file with parameters like 'On-hand balance', 'Lead Time', and 'Lot Size'.
+2. Ask the user to calculate a specific value (e.g., 'Planned Order Release quantity and timing', 'Projected Available Balance for period 3', 'Available-to-Promise (ATP) for period 2').
+3. Provide four plausible numerical options, with only one being correct.
+
+**For each question, provide:** the full problem setup, four options, the correct answer letter, and a detailed rationale showing the step-by-step calculation using the MRP logic.
+```
+
+**Design Notes:**
+- Tests computational competency with MPC-specific calculations
+- Requires tabular data presentation (MRP grids, BOMs)
+- Step-by-step rationale validates correct calculation methodology
+- Numerical distractors should represent common calculation errors
+
+---
+
+### Prompt 2: The "Trade-Off Scenario" Prompt (for QMCO)
+
+**Target CTT:** Quantitative Multi-Criteria Optimization (QMCO)  
+**Output:** 5 questions per chapter
+
+```
+Now, act as a senior production planner creating a training module. Based *only* on the principles in the chapter on **[Insert Chapter Name, e.g., Master Production Scheduling]**, create **5 scenario-based** multiple-choice questions.
+
+**Each scenario should:**
+1. Describe a common manufacturing challenge (e.g., a sudden increase in demand for a key product, a capacity constraint at a work center, a change in a customer order inside the planning time fence).
+2. Ask the user to identify the **most appropriate action** or the **most likely impact** on the production plan, based on the MPC framework.
+3. The correct answer should require evaluating a trade-off (e.g., overtime cost vs. customer service, inventory holding cost vs. production stability).
+
+**For each question, provide:** the scenario, four plausible options, the correct answer letter, and a rationale explaining the trade-off.
+```
+
+**Design Notes:**
+- Tests decision-making under MPC constraints
+- Scenarios must reflect realistic manufacturing situations
+- Trade-offs should be explicit (cost vs. service, stability vs. flexibility)
+- Options must be contextually plausible but distinctly different outcomes
+
+---
+
+### Prompt 3: The "System Logic" Prompt (for DR & PR)
+
+**Target CTTs:** Diagnostic Reasoning (DR), Procedural Recall (PR)  
+**Output:** 5 questions per chapter
+
+```
+Let's create some questions about system logic. Based *only* on the definitions and concepts in the chapter on **[Insert Chapter Name, e.g., Capacity Planning]**, generate **5** multiple-choice questions.
+
+**Each question should test the understanding of a key MPC concept, such as:**
+- The difference between 'Rough-Cut Capacity Planning (RCCP)' and 'Capacity Requirements Planning (CRP)'.
+- The role of a 'planning time fence' in stabilizing the MPS.
+- The purpose of 'safety stock' vs. 'safety lead time'.
+
+**For each question, provide:** the question, four distinct options, the correct answer letter, and a clear rationale based on the textbook's definitions.
+```
+
+**Design Notes:**
+- Tests understanding of MPC terminology and system architecture
+- Focuses on definitional clarity and conceptual distinctions
+- Distractors should represent common conceptual confusions
+- Rationales must cite specific textbook definitions
+
+---
+
+### Execution Workflow for KB-BOOK-002
+
+1. **Upload Full Textbook:** Load `manufacturing-planning.md` to NotebookLM
+
+2. **Session 1 - MRP Chapter:**
+   - Run Prompts 1, 2, and 3 on the MRP chapter
+   - Expected output: ~15 questions (5 QOPT/QANA, 5 QMCO, 5 DR/PR)
+
+3. **Session 2 - MPS Chapter:**
+   - Run Prompts 1, 2, and 3 on the MPS chapter
+   - Expected output: ~15 questions
+
+4. **Session 3 (Optional) - Capacity Planning:**
+   - Run Prompts 1, 2, and 3 on Capacity Planning chapter
+   - Expected output: ~15 questions
+
+5. **Curation:**
+   - Review all ~30-45 questions
+   - Select best 15-20 that demonstrate:
+     - Perfect calculation accuracy
+     - Clear tabular data presentation
+     - Realistic manufacturing scenarios
+     - CPIM-appropriate difficulty
+   - Ensure heavy representation of QOPT, QANA, and QMCO templates
+
+6. **Format:** Convert to `mcq-examples.json` schema and store in:
+   ```
+   data/knowledge_base/textbooks/raw_outputs/notebooklm/KB-BOOK-002/
+   ```
+
+### Expected CTT Distribution for KB-BOOK-002
+
+| CTT | Expected Count | Percentage |
+|-----|----------------|------------|
+| QOPT | 4-6 | 25-30% |
+| QANA | 3-5 | 15-25% |
+| QMCO | 4-6 | 25-30% |
+| DR | 2-3 | 10-15% |
+| PR | 2-3 | 10-15% |
+
+**Rationale:** This distribution reflects the quantitative nature of MPC systems while maintaining coverage of conceptual/diagnostic competencies.
+
+---
+
 ## Related Documentation
 
 - **ADR-003:** [Hybrid Strategy for Generating Textbook-Grounded MCQs](../adr/003-textbook-mcq-generation.md)
@@ -249,6 +387,7 @@ Phase B scripts will use these examples to maintain the same quality level while
 | Date | Version | Changes | Author |
 |------|---------|---------|--------|
 | 2025-11-01 | 1.0 | Initial prompt suite documentation | Maksim Ilin |
+| 2025-11-01 | 1.1 | Added KB-BOOK-002 specialized prompts for MPC textbook | Maksim Ilin |
 
 ---
 

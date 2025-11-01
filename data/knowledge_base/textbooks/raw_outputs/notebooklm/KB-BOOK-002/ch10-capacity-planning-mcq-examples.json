@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-01-kb-002-cap-plan",
+    "book_id": "KB-BOOK-002",
+    "book_title": "Manufacturing Planning and Control for Supply Chain Management",
+    "chapter": "Chapter 10: Capacity Planning and Management",
+    "generated_date": "2025-11-01",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "generation_notes": "Generated using Prompt 3 (System Logic) - DR & PR focus. Five conceptual questions covering capacity planning definitions, hierarchies, and distinctions between planning techniques.",
+    "prompt_used": "Prompt 3: The System Logic Prompt (DR & PR)",
+    "mcqs_generated": 5,
+    "mcqs_approved": 0,
+    "focus_areas": [
+      "Capacity Requirements Planning (CRP) vs. rough-cut techniques",
+      "Capacity Bills, Resource Profiles, and CPOF procedures",
+      "MPC hierarchy: Resource Planning, RCCP, CRP",
+      "Resource Planning and SOP integration",
+      "Input/Output (I/O) Control for capacity monitoring",
+      "Finite loading vs. infinite capacity scheduling",
+      "Advanced Production Scheduling (APS) systems",
+      "Time-phased capacity projections",
+      "WIP inventory and capacity relationships",
+      "Capacity constraint management"
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch10-mcq-001",
+      "chapter": "10",
+      "title": "Capacity Planning and Management",
+      "question": "Which key difference distinguishes Capacity Requirements Planning (CRP) from Rough-Cut Capacity Planning techniques, such as Capacity Bills or Resource Profiles?",
+      "scenario": "Comparing CRP with rough-cut capacity planning methods",
+      "options": [
+        "A. CRP utilizes only aggregated, long-range forecasts, whereas Rough-Cut techniques rely on the detailed Master Production Schedule (MPS).",
+        "B. CRP explicitly accounts for actual order lot sizes, scheduled receipts, and the current status of work-in-process (WIP) inventory, which rough-cut techniques generally ignore.",
+        "C. CRP is used for long-range planning (months or years), while rough-cut techniques are limited to the immediate execution phase (days).",
+        "D. CRP focuses exclusively on bottleneck resources identified by the Theory of Constraints (TOC), while rough-cut techniques analyze all work centers."
+      ],
+      "correct_answer": "B",
+      "explanation": "Capacity Requirements Planning (CRP) is distinguished from rough-cut planning procedures because it utilizes the time-phased material plan information produced by the MRP system. This includes the consideration of actual lot sizes, lead times for open shop orders (scheduled receipts), and planned orders. Furthermore, CRP accounts for the capacity already stored in finished and work-in-process inventories, meaning it only calculates the capacity needed to complete the remaining work. Rough-cut techniques (like Capacity Bills or Resource Profiles) rely primarily on translating the MPS into capacity requirements, often based on historical ratios or product mix, but without incorporating the detailed status of MRP records or current WIP inventory.",
+      "source_citation": "Jacobs et al. (2011), Chapter 10: Capacity Planning and Management - CRP vs. Rough-Cut Techniques",
+      "key_concept": "CRP uses detailed MRP information; rough-cut techniques use aggregated MPS data",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "batch": "cap-plan-set-1"
+    },
+    {
+      "id": "ch10-mcq-002",
+      "chapter": "10",
+      "title": "Capacity Planning and Management",
+      "question": "A planner needs to estimate the time-phased capacity demands for individual work centers over the medium range (next six months) and wants to incorporate the effect of production lead times into the projection. Which capacity planning technique is the most appropriate rough-cut method to satisfy these requirements?",
+      "scenario": "Medium-range capacity planning with lead time considerations for individual work centers",
+      "options": [
+        "A. Capacity Planning Using Overall Factors (CPOF)",
+        "B. Resource Planning",
+        "C. Resource Profiles",
+        "D. Capacity Requirements Planning (CRP)"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Resource Profiles procedure provides a sophisticated approach to rough-cut capacity planning by taking production lead time data into account to produce time-phased projections of capacity requirements for individual production facilities. This distinguishes it from Capacity Bills, which link end products to work centers but disregard the specific timing imposed by lead times. CPOF is the simplest rough-cut method, relying only on historical ratios, thereby ignoring specific product mix and timing. Resource Planning is considered a long-range technique linked to SOP and deals with highly aggregated resources like facilities and gross labor-hours.",
+      "source_citation": "Jacobs et al. (2011), Chapter 10: Capacity Planning and Management - Resource Profiles Procedure",
+      "key_concept": "Resource Profiles account for production lead times in time-phased capacity projections",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "batch": "cap-plan-set-1"
+    },
+    {
+      "id": "ch10-mcq-003",
+      "chapter": "10",
+      "title": "Capacity Planning and Management",
+      "question": "In the hierarchy of capacity planning decisions within the Manufacturing Planning and Control (MPC) system, Resource Planning performs which primary role?",
+      "scenario": "Understanding the position of Resource Planning in the MPC hierarchy",
+      "options": [
+        "A. Providing a detailed schedule of required labor and machine hours derived from the Capacity Requirements Planning (CRP) output.",
+        "B. Monitoring the actual flow of work against planned flow rates in the execution phase, linked to shop-floor systems.",
+        "C. Converting long-range, aggregated monthly or quarterly data from the Sales and Operations Plan (SOP) into capacity needs, such as floor space and capital equipment requirements.",
+        "D. Evaluating the feasibility of a detailed Master Production Schedule (MPS) by analyzing potential bottlenecks using product routing and standard time data."
+      ],
+      "correct_answer": "C",
+      "explanation": "Resource Planning is the most highly aggregated and longest-range capacity planning decision. It is directly linked to the Sales and Operations Planning (SOP) module. This activity typically involves converting monthly, quarterly, or annual data from the SOP into aggregate resources, such as gross labor-hours, floor space, or machine-hours, and requires a time horizon of months or years to accommodate new capital expansion or facility planning. This establishes Resource Planning at the highest level of the MPC hierarchy.",
+      "source_citation": "Jacobs et al. (2011), Chapter 10: Capacity Planning and Management - MPC Hierarchy",
+      "key_concept": "Resource Planning operates at the SOP level, converting aggregated demand into facility/labor needs",
+      "difficulty": "intermediate",
+      "ctt": "PR",
+      "batch": "cap-plan-set-1"
+    },
+    {
+      "id": "ch10-mcq-004",
+      "chapter": "10",
+      "title": "Capacity Planning and Management",
+      "question": "What is the fundamental managerial purpose of implementing Input/Output (I/O) Control?",
+      "scenario": "Using I/O Control to monitor capacity consumption during execution",
+      "options": [
+        "A. To calculate the required capacity (Planned Output) necessary to meet the Master Production Schedule (MPS) by using detailed MRP records.",
+        "B. To create a definitive, finite schedule by prioritizing all jobs through bottleneck resources to ensure maximum throughput.",
+        "C. To provide a method for monitoring the actual consumption of capacity during the execution of detailed material planning.",
+        "D. To determine whether capacity changes (such as hiring/layoffs) or material plan changes (such as alternate routing) are necessary when a mismatch is detected in the medium term."
+      ],
+      "correct_answer": "C",
+      "explanation": "Input/Output analysis provides a method for monitoring the actual consumption of capacity during the execution of detailed material planning. It is necessarily linked to the shop-floor execution systems. I/O Control compares planned inputs and outputs to actual values to indicate the need to update capacity plans if actual shop performance deviates from plans. The backlog (or 'water' in the work center 'bathtub' analogy) is also monitored by I/O analysis to track the status of work in progress through individual work centers.",
+      "source_citation": "Jacobs et al. (2011), Chapter 10: Capacity Planning and Management - Input/Output Control",
+      "key_concept": "I/O Control monitors actual vs. planned capacity consumption for execution control",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "batch": "cap-plan-set-1"
+    },
+    {
+      "id": "ch10-mcq-005",
+      "chapter": "10",
+      "title": "Capacity Planning and Management",
+      "question": "The fundamental difference between finite loading techniques (such as Advanced Production Scheduling, APS) and Capacity Requirements Planning (CRP) is that finite loading:",
+      "scenario": "Contrasting finite scheduling with infinite capacity planning",
+      "options": [
+        "A. Calculates only the required capacity, whereas CRP calculates the available capacity.",
+        "B. Schedules work only up to a specified capacity limit, whereas CRP calculates required capacity without adjusting for infeasibility or capacity constraints.",
+        "C. Uses horizontal scheduling, whereas CRP uses vertical scheduling.",
+        "D. Is utilized for long-term strategic planning, while CRP is strictly for short-term daily scheduling."
+      ],
+      "correct_answer": "B",
+      "explanation": "The fundamental difference between CRP and finite loading is that CRP calculates only capacity needs—it makes no adjustments for infeasibility. Finite loading (or APS systems), conversely, starts with a specified capacity and schedules work through work centers only to the extent that capacity is available to do so. Finite scheduling, therefore, explicitly establishes a detailed, doable schedule for each job through each work center based on capacity constraints. This means finite scheduling produces a feasible schedule by design, whereas CRP may reveal overloads that require either capacity increases or plan modifications.",
+      "source_citation": "Jacobs et al. (2011), Chapter 10: Capacity Planning and Management - Finite Loading vs. CRP",
+      "key_concept": "Finite loading respects capacity constraints; CRP calculates needs without feasibility adjustment",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "batch": "cap-plan-set-1"
+    }
+  ]
+}

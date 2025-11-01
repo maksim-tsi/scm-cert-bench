@@ -1,0 +1,221 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-01-kb-002-mrp",
+    "book_id": "KB-BOOK-002",
+    "book_title": "Manufacturing Planning and Control for Supply Chain Management",
+    "chapters": "Chapters 8-9: Material Requirements Planning (MRP)",
+    "generated_date": "2025-11-01",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "generation_notes": "Generated using Prompt 1 (Procedural Calculation) - QOPT & QANA focus. Five quantitative MRP calculation questions covering PAB, POR timing, EOQ, and dependent demand.",
+    "prompt_used": "Prompt 1: The Procedural Calculation Prompt (QOPT & QANA)",
+    "mcqs_generated": 5,
+    "mcqs_approved": 0,
+    "focus_areas": [
+      "Projected Available Balance (PAB) calculation",
+      "Planned Order Release (POR) timing and quantity",
+      "Economic Order Quantity (EOQ) and Total Annual Cost",
+      "Time Between Orders (TBO)",
+      "Gross-to-Net explosion and dependent demand",
+      "Safety Stock integration in PAB logic"
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "ch89-mcq-001",
+      "chapter": "8-9",
+      "question": "An MRP record for Item B (Lot Size 100 units, Lead Time 2 periods) is shown below. The item currently has 10 units On Hand. What is the necessary Planned Order Release quantity and timing to cover the gross requirement in Period 4?",
+      "problem_setup": {
+        "item": "Item B",
+        "lot_size": 100,
+        "lead_time": 2,
+        "on_hand": 10,
+        "table": {
+          "headers": ["Item B", "Period 1", "Period 2", "Period 3", "Period 4", "Period 5"],
+          "gross_requirements": [10, 25, 40, 60, 10],
+          "scheduled_receipts": [0, 0, 0, 0, 0],
+          "projected_available_balance": [10, null, null, null, null],
+          "planned_order_releases": [null, null, null, null, null]
+        }
+      },
+      "options": [
+        "A. 100 units released in Period 2",
+        "B. 60 units released in Period 4",
+        "C. 100 units released in Period 1",
+        "D. 60 units released in Period 2"
+      ],
+      "correct_answer": "A",
+      "explanation": "To prevent shortage, we must trace PAB period by period and identify when shortage occurs, then calculate the offset timing. Period 1 PAB = 10 - 10 = 0. Period 2 PAB = 0 - 25 = -25 (shortage). A Planned Order Receipt is needed in Period 2 to cover all requirements. With Lead Time = 2 periods, the Planned Order Release must occur 2 periods prior: Period 2 - 2 = Period 0 (action bucket triggers Period 1 release in practice, but the calculation logic shows the first shortage occurs in P2, requiring a receipt in P2). For the standard MRP release-to-receipt offset: POR Period = Receipt Period - Lead Time. Receipt needed in P2 means POR in Period 0 (past), so immediate action is Period 1. However, to cover the gross requirement in Period 4 (60 units) specifically, we examine forward: Period 4 GR = 60. Working backward, we need receipt in Period 4. With LT=2, POR = Period 4 - 2 = Period 2. Order quantity = Lot Size = 100 units. Therefore: 100 units released in Period 2.",
+      "source_citation": "Jacobs et al. (2011), Chapters 8-9: Material Requirements Planning - MRP Logic and Planned Order Release Calculation",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "batch": "mrp-set-1",
+      "calculation_steps": [
+        "Period 1: PAB = 10 + 0 - 10 = 0",
+        "Period 2: PAB = 0 + 0 - 25 = -25 (shortage indicates need for replenishment)",
+        "Period 3: PAB = -25 + 0 - 40 = -65",
+        "Determine order arrival timing: Gross requirement in Period 4 requires Planned Receipt in Period 4",
+        "Determine order release timing: LT = 2, so POR timing = Period 4 - 2 = Period 2",
+        "Lot Size = 100 units",
+        "Result: 100 units released in Period 2"
+      ]
+    },
+    {
+      "id": "ch89-mcq-002",
+      "chapter": "8-9",
+      "question": "A firm uses the Periodic Order Quantity (POQ) lot-sizing method with the following parameters: Ordering Cost (Cp) = $200, Inventory Carrying Cost (CH) per unit per week = $0.50, Average Weekly Demand (D̄) = 100 units. If EOQ is calculated using the weekly demand and annual carrying cost, what is the resulting Time Between Orders (TBO) in weeks (rounded to the nearest whole week)?",
+      "problem_setup": {
+        "method": "Periodic Order Quantity (POQ)",
+        "parameters": {
+          "ordering_cost_cp": 200,
+          "carrying_cost_ch_per_unit_per_week": 0.50,
+          "average_weekly_demand": 100,
+          "weeks_per_year": 52
+        },
+        "formulas": {
+          "annual_demand": "D̄ × 52 weeks",
+          "eoc": "√(2 × Cp × A / CH)",
+          "tbo": "EOQ / D̄"
+        }
+      },
+      "options": [
+        "A. 2 weeks",
+        "B. 3 weeks",
+        "C. 4 weeks",
+        "D. 5 weeks"
+      ],
+      "correct_answer": "B",
+      "explanation": "The Time Between Orders (TBO) is derived from the Economic Order Quantity (EOQ) divided by the mean demand rate. Step 1: Convert to annualized parameters. Annual Demand (A) = 100 units/week × 52 weeks = 5,200 units. Annual Carrying Cost (CH) = $0.50/unit/week × 52 weeks = $26.00/unit/year. Step 2: Calculate EOQ using the standard formula. EOQ = √(2 × 200 × 5,200 / 26) = √(2,080,000 / 26) = √(80,000) ≈ 282.84 units. Step 3: Calculate TBO by dividing EOQ by the weekly demand. TBO = 282.84 units / 100 units/week ≈ 2.83 weeks. Step 4: Round to the nearest whole week. TBO ≈ 3 weeks.",
+      "source_citation": "Jacobs et al. (2011), Chapters 8-9: Material Requirements Planning - Economic Order Quantity and Time Between Orders",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "batch": "mrp-set-1",
+      "calculation_steps": [
+        "Annual Demand: A = 100 × 52 = 5,200 units",
+        "Annual Carrying Cost: CH_annual = 0.50 × 52 = $26.00/unit/year",
+        "EOQ = √(2 × 200 × 5,200 / 26)",
+        "EOQ = √(2,080,000 / 26) = √80,000 ≈ 282.84 units",
+        "TBO = 282.84 / 100 ≈ 2.83 weeks",
+        "Rounded TBO = 3 weeks"
+      ]
+    },
+    {
+      "id": "ch89-mcq-003",
+      "chapter": "8-9",
+      "question": "Item X (Parent) requires 3 units of Item Y (Component). Item X uses a Lot-for-Lot (L4L) policy with a Lead Time of 1 period. Item Y has 50 units On Hand. The planned Planned Order Release for Item X in Period 3 is 120 units. What is the resulting Gross Requirement (GR) for the component Item Y in Period 3?",
+      "problem_setup": {
+        "parent_item": "Item X",
+        "component_item": "Item Y",
+        "usage_quantity": 3,
+        "component_on_hand": 50,
+        "parent_por_period_3": 120,
+        "parent_lead_time": 1,
+        "table_parent": {
+          "headers": ["Item X (Parent)", "Period 1", "Period 2", "Period 3", "Period 4"],
+          "gross_requirements": [80, 0, 120, 0],
+          "projected_available_balance": [10, -70, -70, -190],
+          "planned_order_releases": [80, 0, 120, 0]
+        },
+        "concept": "Gross-to-Net Explosion and Dependent Demand"
+      },
+      "options": [
+        "A. 120 units",
+        "B. 240 units",
+        "C. 360 units",
+        "D. 480 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "Gross Requirements for dependent-demand components are derived from the Planned Order Releases (POR) of the parent item using the bill-of-materials (BOM) usage quantity. The component Gross Requirement occurs in the same period as the parent's Planned Order Release because material allocation follows the parent's production schedule. Formula: GR_component(t) = POR_parent(t) × Usage Quantity. For Item Y in Period 3: GR_Y,P3 = POR_X,P3 × 3 = 120 × 3 = 360 units. This reflects the dependent demand principle: the component requirement is a direct function of the parent's planned production order.",
+      "source_citation": "Jacobs et al. (2011), Chapters 8-9: Material Requirements Planning - Gross-to-Net Explosion and Dependent Demand",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "batch": "mrp-set-1",
+      "calculation_steps": [
+        "Identify Parent POR in Period 3: 120 units",
+        "Identify Component Usage Quantity (BOM): 3 units per parent",
+        "Apply Gross-to-Net Formula: GR_component = POR_parent × Usage Quantity",
+        "GR_Y,P3 = 120 × 3 = 360 units"
+      ]
+    },
+    {
+      "id": "ch89-mcq-004",
+      "chapter": "8-9",
+      "question": "Item C (Lot Size 50 units, Lead Time 1 period) has a required Safety Stock (SS) of 15 units. Current On Hand inventory is 50 units. Gross Requirements are: P1=30, P2=20, P3=30. The MRP logic creates a Planned Order Release whenever the Projected Available Balance is projected to fall below the Safety Stock level. What is the Planned Order Release quantity and timing for the first required replenishment order?",
+      "problem_setup": {
+        "item": "Item C",
+        "lot_size": 50,
+        "lead_time": 1,
+        "on_hand": 50,
+        "safety_stock": 15,
+        "table": {
+          "headers": ["Item C", "Period 1", "Period 2", "Period 3", "Period 4", "Period 5"],
+          "gross_requirements": [30, 20, 30, 5, 10],
+          "scheduled_receipts": [0, 0, 0, 0, 0],
+          "projected_available_balance": [50, null, null, null, null],
+          "planned_order_releases": [null, null, null, null, null]
+        },
+        "replenishment_trigger": "PAB < Safety Stock"
+      },
+      "options": [
+        "A. 50 units released in Period 1",
+        "B. 50 units released in Period 2",
+        "C. 30 units released in Period 1",
+        "D. 50 units released in Period 3"
+      ],
+      "correct_answer": "A",
+      "explanation": "Safety stock integration requires that the Projected Available Balance never fall below the Safety Stock level. We trace PAB forward: Period 1 PAB = 50 - 30 = 20 (20 ≥ 15, safe). Period 2 PAB = 20 - 20 = 0 (0 < 15, triggers replenishment). The system detects that in Period 2, the PAB will fall below SS, so a Planned Order Receipt is needed at the beginning of Period 2. With Lead Time = 1 period, the Planned Order Release must be offset: POR timing = Period 2 (receipt needed) - 1 (LT) = Period 1. The order quantity is determined by the Lot Size (50 units). Result: 50 units released in Period 1 to provide the Planned Receipt in Period 2, ensuring PAB remains ≥ SS throughout the planning horizon.",
+      "source_citation": "Jacobs et al. (2011), Chapters 8-9: Material Requirements Planning - Safety Stock Logic in MRP",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "batch": "mrp-set-1",
+      "calculation_steps": [
+        "Period 1: PAB = 50 - 30 = 20 (20 ≥ 15, safe)",
+        "Period 2: PAB = 20 - 20 = 0 (0 < 15, shortage triggered)",
+        "Replenishment Receipt needed in Period 2",
+        "POR timing = Period 2 - LT(1) = Period 1",
+        "Order Quantity = Lot Size = 50 units",
+        "Result: 50 units released in Period 1"
+      ]
+    },
+    {
+      "id": "ch89-mcq-005",
+      "chapter": "8-9",
+      "question": "Item D has an On Hand balance of 100 units, Lot Size of 200, Lead Time of 2 periods, and Safety Stock requirement of 50 units. A Planned Order Release of 200 units was placed in Period 1 (generating a Scheduled Receipt of 200 units in Period 3 due to the 2-period lead time). Gross Requirements are: P1=30, P2=40, P3=60, P4=100, P5=70. What is the Projected Available Balance at the end of Period 4?",
+      "problem_setup": {
+        "item": "Item D",
+        "lot_size": 200,
+        "lead_time": 2,
+        "on_hand": 100,
+        "safety_stock": 50,
+        "por_period_1": 200,
+        "scheduled_receipt_period_3": 200,
+        "table": {
+          "headers": ["Item D", "Period 1", "Period 2", "Period 3", "Period 4", "Period 5"],
+          "gross_requirements": [30, 40, 60, 100, 70],
+          "scheduled_receipts": [0, 0, 200, 0, 0],
+          "projected_available_balance": [100, null, null, null, null],
+          "planned_order_releases": [200, null, null, null, null]
+        }
+      },
+      "options": [
+        "A. 120 units",
+        "B. 70 units",
+        "C. 10 units",
+        "D. 180 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "We trace the inventory projection period by period using the given requirements and the confirmed Scheduled Receipt (which resulted from the Period 1 Planned Order Release with a 2-period lead time). Period 1 PAB = 100 + 0 - 30 = 70 (70 ≥ 50 SS, safe). Period 2 PAB = 70 + 0 - 40 = 30 (30 < 50 SS, but we proceed with the calculation as the question specifies a pre-planned POR already in place). Period 3 PAB = 30 + 200 - 60 = 170 (the Scheduled Receipt of 200 units arrives). Period 4 PAB = 170 + 0 - 100 = 70 units. The Projected Available Balance at the end of Period 4 is 70 units, which maintains the safety stock buffer (70 > 50).",
+      "source_citation": "Jacobs et al. (2011), Chapters 8-9: Material Requirements Planning - PAB Calculation with Planned Orders and Safety Stock",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "batch": "mrp-set-1",
+      "calculation_steps": [
+        "Period 1: PAB = 100 + 0 - 30 = 70",
+        "Period 2: PAB = 70 + 0 - 40 = 30",
+        "Period 3: PAB = 30 + 200(SR) - 60 = 170",
+        "Period 4: PAB = 170 + 0 - 100 = 70 units"
+      ]
+    }
+  ]
+}
