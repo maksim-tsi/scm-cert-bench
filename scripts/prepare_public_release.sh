@@ -47,7 +47,17 @@ echo "Step 3: Removing processed textbook chapters..."
 git rm data/knowledge_base/textbooks/KB-BOOK-*.md 2>/dev/null || echo "  - KB-BOOK-*.md files not found (already removed)"
 
 echo ""
-echo "Step 4: Removing raw extraction outputs..."
+echo "Step 4: Removing CPIM Exam Content Manuals..."
+if [ -d "data/knowledge_base/cpim" ]; then
+    # Keep README but remove the actual CPIM files
+    git rm data/knowledge_base/cpim/cpim-*.md 2>/dev/null || echo "  - CPIM files not found (already removed)"
+    echo "  ✓ Removed CPIM source materials"
+else
+    echo "  - cpim/ directory not found (skipping)"
+fi
+
+echo ""
+echo "Step 5: Removing raw extraction outputs..."
 if [ -d "data/knowledge_base/textbooks/raw_outputs" ]; then
     git rm -r data/knowledge_base/textbooks/raw_outputs/
     echo "  ✓ Removed textbooks/raw_outputs/"
@@ -56,7 +66,7 @@ else
 fi
 
 echo ""
-echo "Step 5: Removing training data (if exists)..."
+echo "Step 6: Removing training data (if exists)..."
 if [ -d "training_data" ]; then
     git rm -r training_data/
     echo "  ✓ Removed training_data/"
@@ -65,11 +75,11 @@ else
 fi
 
 echo ""
-echo "Step 6: Removing development session notes..."
-echo "  ✓ Session notes removed as part of raw_outputs/ (Step 4)"
+echo "Step 7: Removing development session notes..."
+echo "  ✓ Session notes removed as part of raw_outputs/ (Step 5)"
 
 echo ""
-echo "Step 7: Updating .gitignore for public repository..."
+echo "Step 8: Updating .gitignore for public repository..."
 cat >> .gitignore << 'EOF'
 
 # ================================================
@@ -83,6 +93,9 @@ cat >> .gitignore << 'EOF'
 data/knowledge_base/textbooks/source/
 data/knowledge_base/textbooks/KB-BOOK-*.md
 
+# CPIM Exam Content Manuals (copyrighted)
+data/knowledge_base/cpim/cpim-*.md
+
 # Raw extraction outputs (contain extensive quotes and session notes)
 data/knowledge_base/textbooks/raw_outputs/
 
@@ -94,11 +107,12 @@ git add .gitignore
 echo "  ✓ Updated .gitignore"
 
 echo ""
-echo "Step 8: Creating commit..."
+echo "Step 9: Creating commit..."
 git commit -m "Prepare public release: Remove copyrighted materials and training data
 
 - Remove textbook source files (copyrighted materials)
 - Remove processed textbook chapters (KB-BOOK-*.md)
+- Remove CPIM Exam Content Manuals (copyrighted)
 - Remove raw extraction outputs (extensive quotes)
 - Remove training data to prevent benchmark contamination
 - Update .gitignore for public repository

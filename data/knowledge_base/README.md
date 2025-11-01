@@ -11,16 +11,17 @@ As documented in **[ADR-002](../../docs/adr/002-phased-kb-implementation.md)**, 
 **Files:**
 - `static_kb.jsonl` - Static facts from textbooks and ASCM CPIM materials
 - `live_kb.jsonl` - Dynamically extracted data about logistics infrastructure
-- `textbooks/` - Textbook metadata and source references
+- `textbooks/` - Academic textbook sources and metadata
+- `cpim/` - ASCM CPIM Exam Content Manuals (professional certification standards)
 
 **Purpose:** Rapid prototyping and validation of benchmark generation pipeline with 20-30 initial questions.
 
 **Sources:**
-- ASCM CPIM Body of Knowledge
-- SCM textbooks (see `textbooks/manifest.json`)
-- UN/LOCODE database
-- OpenStreetMap and geographic data sources
-- Web APIs for live logistics data
+- **ASCM CPIM Exam Content Manuals** (see `cpim/README.md`) - Professional competencies and certification standards
+- **SCM Textbooks** (see `textbooks/manifest.json`) - Academic domain knowledge
+- **UN/LOCODE Database** - Standardized location codes for logistics
+- **OpenStreetMap** - Geographic data for route calculations
+- **Web APIs** - Live logistics data (port operations, shipping routes)
 
 ### Phase 2: Persistent Knowledge Layer (Planned for MVP)
 
