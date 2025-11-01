@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-YYYY-MM-DD-kb-003",
+    "book_id": "KB-BOOK-003",
+    "book_title": "Managing Quality: Integrating the Supply Chain",
+    "chapter": "Chapter X: [Chapter Title]",
+    "generated_date": "YYYY-MM-DD",
+    "tool": "Google NotebookLM",
+    "reviewer": "[Your Name]",
+    "status": "draft"
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "[Question text]",
+      "options": [
+        "A) [Option A]",
+        "B) [Option B]",
+        "C) [Option C]",
+        "D) [Option D]"
+      ],
+      "correct_answer": "A",
+      "explanation": "[Why this answer is correct, with reasoning]",
+      "source_citation": "Foster (2017), Chapter X, pp. XXX-XXX",
+      "difficulty": "basic",
+      "ctt": "PR"
+    }
+  ],
+  "notes": "[Add any session notes here]"
+}

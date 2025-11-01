@@ -80,12 +80,33 @@ The SCM-Cert-Bench follows a phased development approach, balancing rapid protot
 
 This phased approach enables quick validation of the benchmark concept while preserving a clear path to production-grade infrastructure.
 
+### Development vs. Public Release
+
+⚠️ **Important Note for Repository Users:**
+
+This is the **development repository** used during research and contains copyrighted textbook materials in `data/knowledge_base/textbooks/`. These materials are included temporarily to enable:
+- Team collaboration and knowledge extraction validation
+- Reproducibility of the research process
+- Quality assurance of generated benchmark questions
+
+**Before academic publication**, a sanitized version of this repository will be released that:
+- ✅ Contains the full benchmark dataset (`data/benchmark/`)
+- ✅ Includes the generation pipeline and evaluation harness
+- ✅ Preserves extracted knowledge base facts (derivative work)
+- ❌ Excludes copyrighted textbook source materials
+- ❌ Excludes raw outputs from knowledge extraction
+- ❌ Excludes any training data that could contaminate the benchmark
+
+This approach ensures **academic integrity** (preventing benchmark hacking) and **copyright compliance** while maintaining **research reproducibility** during development. See **[ADR-004](./docs/adr/004-textbook-version-control-strategy.md)** for full details.
+
 ### Key Architectural Decisions
 
 For detailed rationale and technical specifications, see our Architecture Decision Records (ADRs):
 
 - **[ADR-001](./docs/adr/001-persistent-knowledge-layer.md)**: Multi-Modal Persistent Knowledge Layer - Defines the target architecture for the knowledge base using PostgreSQL, Neo4j, and Qdrant
 - **[ADR-002](./docs/adr/002-phased-kb-implementation.md)**: Phased Implementation Strategy - Establishes the JSONL prototype → persistent layer migration path
+- **[ADR-003](./docs/adr/003-textbook-mcq-generation.md)**: Hybrid Strategy for Generating Textbook-Grounded MCQs - Documents the two-phase approach for Stage 1 knowledge extraction
+- **[ADR-004](./docs/adr/004-textbook-version-control-strategy.md)**: Textbook Version Control and Pre-Publication Data Sanitization Strategy - Explains the two-repository strategy for development vs. publication
 
 Additional documentation can be found in [`docs/`](./docs/):
 - `/docs/adr/` - Architecture Decision Records

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "KB-BOOK-001",
+    "filename": "KB-BOOK-001--designing-managing-sc.md",
+    "title": "Designing and Managing the Supply Chain: Concepts, Strategies, and Case Studies",
+    "subtitle": "Fourth Edition",
+    "authors": [
+      "David Simchi-Levi",
+      "Philip Kaminsky",
+      "Edith Simchi-Levi"
+    ],
+    "year": 2021,
+    "publisher": "McGraw-Hill Education",
+    "isbn": "9781307747270",
+    "topics": [
+      "supply chain management",
+      "logistics",
+      "inventory management",
+      "network planning",
+      "supply contracts",
+      "distribution strategies",
+      "risk management",
+      "sustainability",
+      "pricing",
+      "technology standards",
+      "blockchain",
+      "IoT"
+    ],
+    "source_file": "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/designing-managing-sc.md"
+  },
+  {
+    "id": "KB-BOOK-002",
+    "filename": "KB-BOOK-002--manufacturing-planning.md",
+    "title": "Manufacturing Planning and Control for Supply Chain Management",
+    "subtitle": "APICS/CPIM Certification Edition",
+    "authors": [
+      "F. Robert Jacobs",
+      "William L. Berry",
+      "D. Clay Whybark",
+      "Thomas E. Vollmann"
+    ],
+    "year": 2011,
+    "publisher": "McGraw-Hill Education",
+    "isbn": "978-0-07-175032-5",
+    "topics": [
+      "manufacturing",
+      "planning",
+      "supply chain management",
+      "APICS",
+      "CPIM",
+      "MRP",
+      "production planning"
+    ],
+    "source_file": "/Users/max/Documents/My Study/PhD/MDPI'25 SCM LLM Bench/source/books/manufacturing-planning.md"
+  },
+  {
+    "id": "KB-BOOK-003",
+    "filename": "KB-BOOK-003--managing-quality-scm.md",
+    "title": "Managing Quality: Integrating the Supply Chain",
+    "subtitle": "Sixth Edition, Global Edition",
+    "authors": [
+      "S. Thomas Foster"
+    ],
+    "year": 2017,
+    "publisher": "Pearson Education Limited",
+    "isbn": "978-1-292-15421-3",
+    "topics": [
+      "quality management",
+      "supply chain management",
+      "quality theory",
+      "Six Sigma",
+      "lean production",
+      "ISO 9000",
+      "Baldrige criteria",
+      "service quality",
+      "statistical quality control",
+      "supplier quality"
+    ],
+    "source_file": "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/managing-quality-integrating-scm.md"
+  }
+]

@@ -1,0 +1,179 @@
+---
+session_id: "notebooklm-2025-11-01-kb-003"
+date: "2025-11-01"
+tool: "Google NotebookLM"
+book_id: "KB-BOOK-003"
+book_title: "Foster (2017): Managing Quality - Integrating the Supply Chain"
+reviewer: "Maksim Ilin"
+status: "approved"
+
+chapters_completed:
+  - chapter: 3
+    title: "Global Supply Chain Quality and International Quality Standards"
+    mcqs_generated: 15
+    mcqs_approved: 15
+    mcqs_rejected: 0
+    facts_extracted: 20
+    
+  - chapter: 9
+    title: "Managing Supplier Quality in the Supply Chain"
+    mcqs_generated: 15
+    mcqs_approved: 15
+    mcqs_rejected: 0
+    facts_extracted: 20
+
+  - chapter: 11
+    title: "Statistically Based Quality Improvement for Variables"
+    mcqs_generated: 10
+    mcqs_approved: 10
+    mcqs_rejected: 0
+    facts_extracted: 15
+    focus: "Quantitative - control charts, process capability formulas"
+
+  - chapter: 12
+    title: "Statistically Based Quality Improvement for Attributes"
+    mcqs_generated: 5
+    mcqs_approved: 5
+    mcqs_rejected: 0
+    facts_extracted: 10
+    focus: "Quantitative - p/np charts, reliability analysis, MTTF, system availability"
+
+session_totals:
+  total_mcqs_generated: 45
+  total_mcqs_approved: 45
+  total_mcqs_rejected: 0
+  total_facts_extracted: 65
+  approval_rate: "100%"
+generation_approach: |
+  NotebookLM was used with expert exam designer persona (ASCM CPIM certification focus).
+  
+  Chapter 3 Generation:
+  - Generated three sets of MCQs with increasing complexity
+  - Set 1: Direct textbook knowledge recall and comparison (5 questions)
+  - Set 2: Application and scenario-based reasoning (5 questions)
+  - Set 3: Common misconceptions and critical thinking (5 questions)
+  
+  Chapter 9 Generation:
+  - Generated three functional categories of questions
+  - Application/Systems questions: ISO/TS 16949, supplier development, SCQM
+  - Trade-off/Strategy questions: Supplier development, single sourcing, acceptance sampling
+  - Misconception/Philosophy questions: Testing correct understanding vs. common errors
+  
+  Chapter 11 Generation:
+  - Generated 10 quantitative calculation-based questions
+  - Focus: Control charts (x-bar/R, x-bar/s, X/MR, median), process capability indices
+  - All questions require step-by-step formula application with control limit factors
+  - Includes both sample capability (Cp, Cpk) and population capability (Pp, Ppk)
+  - Difficulty progression: 6 intermediate, 4 advanced (no basic questions)
+
+  Chapter 12 Generation:
+  - Generated 5 quantitative questions on attributes and reliability
+  - p chart and np chart control limit calculations
+  - Series system reliability and component multiplication
+  - Mean Time to Failure (MTTF) calculation from failure rate
+  - System Availability (SA) using MTBF and MTTR
+  - All questions intermediate difficulty, 100% QOPT CTT focus
+  
+quality_assessment: |
+  Chapter 3 Quality (100% approved):
+  - Strong coverage of Baldrige, ISO 9000, Lean, Deming principles
+  - Excellent variety of CTT types and difficulty levels
+  - Clear source citations and pedagogically sound distractors
+  - Appropriate for CPIM certification preparation
+  
+  Chapter 9 Quality (100% approved):
+  - Sophisticated question design with proper misconception handling
+  - Advanced difficulty appropriate for senior supply chain professionals
+  - Strong alignment with quality philosophy principles (Deming, continual improvement)
+  - Excellent pedagogical structure for identifying conceptual misunderstandings
+  - Balanced coverage of supplier development lifecycle, statistical concepts, sourcing strategy
+
+  Chapter 11 Quality (100% approved):
+  - All 10 questions require precise formula application and calculation
+  - Excellent coverage of control chart families (x-bar/R, x-bar/s, X/MR, median)
+  - Includes complete capability analysis spectrum (Cp, Cpk, Pp, Ppk)
+  - Incorporates tabled control factors (A₂, D₄, d₂, B₄, E₂, Ã₂)
+  - Strong foundational material for advanced statistical quality control topics
+  - Questions appropriately balance computational skill with conceptual understanding
+
+  Chapter 12 Quality (100% approved):
+  - All 5 questions 100% quantitative with clear calculation pathways
+  - Attributes control charts (p chart, np chart) with proper UCL/LCL formulas
+  - Reliability analysis includes series configurations and system availability
+  - Strong integration of MTTF calculation and operational metrics
+  - Balanced coverage of control limits theory and system reliability framework
+  - Excellent foundation for reliability engineering and maintenance planning topics
+  
+ctt_distribution: |
+  Chapter 3:
+  - PR (Procedural Recall): 1 question
+  - DR (Diagnostic Reasoning): 5 questions
+  - QOPT (Quantitative Optimization): 3 questions
+  - QDES (Qualitative Design): 2 questions
+  - QMCO (Multi-Criteria Optimization): 3 questions
+  - QEVAL (Qualitative Evaluation): 1 question
+  
+  Chapter 9:
+  - PR (Procedural Recall): 1 question
+  - DR (Diagnostic Reasoning): 5 questions
+  - QOPT (Quantitative Optimization): 4 questions
+  - QDES (Qualitative Design): 1 question
+  - QMCO (Multi-Criteria Optimization): 3 questions
+  - QEVAL (Qualitative Evaluation): 1 question
+
+  Chapter 11:
+  - PR (Procedural Recall): 0 questions
+  - DR (Diagnostic Reasoning): 0 questions
+  - QOPT (Quantitative Optimization): 6 questions (formula application)
+  - QDES (Qualitative Design): 0 questions
+  - QMCO (Multi-Criteria Optimization): 3 questions (complex analysis)
+  - QEVAL (Qualitative Evaluation): 1 question (factor interpretation)
+
+  Chapter 12:
+  - PR (Procedural Recall): 0 questions
+  - DR (Diagnostic Reasoning): 0 questions
+  - QOPT (Quantitative Optimization): 5 questions (formula application)
+  - QDES (Qualitative Design): 0 questions
+  - QMCO (Multi-Criteria Optimization): 0 questions
+  - QEVAL (Qualitative Evaluation): 0 questions
+  
+  Combined Totals: 2 PR, 10 DR, 18 QOPT (40%), 3 QDES, 9 QMCO, 3 QEVAL
+  
+difficulty_distribution: |
+  Chapter 3: 1 Basic, 6 Intermediate, 8 Advanced
+  Chapter 9: 0 Basic, 10 Intermediate, 5 Advanced
+  Chapter 11: 0 Basic, 6 Intermediate, 4 Advanced
+  Chapter 12: 0 Basic, 5 Intermediate, 0 Advanced
+  
+  Combined Totals: 1 Basic (2.2%), 27 Intermediate (60%), 17 Advanced (37.8%)
+  
+next_steps: |
+  1. ✅ Chapters 3, 9, 11 MCQs as comprehensive reference set for Phase B custom script
+  2. ✅ Extract structured facts from Chapters 3, 9, 11 for static_kb.jsonl (55 facts total)
+  3. → Continue with remaining chapters using Phase B custom script
+  4. → Consolidate extracted facts into comprehensive static_kb.jsonl
+  5. → Use MCQ examples as few-shot training data for custom script
+  
+recommended_phase_b_approach: |
+  The 30 MCQs from Chapters 3 and 9 provide an excellent reference set for developing Phase B custom script.
+  Chapter 3 demonstrates foundational knowledge assessment across international quality standards.
+  Chapter 9 demonstrates advanced question design with sophisticated misconception questions.
+  
+  Suggested Phase B strategy:
+  - Use Chapter 3 MCQs as examples of intermediate-difficulty knowledge assessment
+  - Use Chapter 9 MCQs (especially misconception questions) as examples of advanced difficulty
+  - Train custom script to replicate the three-category question design from Chapter 9
+  - Maintain the CTT distribution pattern from combined Chapters 3 and 9
+  2. ✅ Extract structured facts from Chapter 3 for static_kb.jsonl
+  3. ✅ Use as reference for generating additional questions via custom script
+  4. → Create extracted-facts.jsonl with key definitions and frameworks
+  5. → Proceed to other chapters using similar methodology
+
+recommendations: |
+  - These MCQs are ideal for few-shot prompting in Phase B
+  - Strong pedagogical structure (building from recall to complex reasoning)
+  - Well-balanced coverage of assessment frameworks (Baldrige vs. ISO vs. Deming)
+  - Good mix of Western and Japanese quality philosophy perspectives
+  - Suitable for ASCM CPIM certification-level assessment
+  
+---

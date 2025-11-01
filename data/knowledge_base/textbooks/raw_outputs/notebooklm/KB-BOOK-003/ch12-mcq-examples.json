@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-01-kb-003-ch12",
+    "book_id": "KB-BOOK-003",
+    "chapter": "Chapter 12: Statistically Based Quality Improvement for Attributes",
+    "generated_date": "2025-11-01",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "notes": "5 quantitative MCQs focused on attributes control charts and reliability analysis",
+    "content_focus": "p chart and np chart control limits, series reliability, MTTF, system availability calculations"
+  },
+  "mcqs": [
+    {
+      "id": "ch12-mcq-001",
+      "category": "p Chart Control Limits",
+      "question": "A logistics company monitors the proportion of incorrectly fulfilled orders. Over the last 20 weeks, samples of 100 orders were taken each week. The total number of nonconforming (defective) orders across all 20 samples was 180. The process average proportion defective (p̄) is 0.09. Calculate the Upper Control Limit (UCL_p) for the p chart, assuming a constant sample size of n=100.",
+      "options": [
+        "A. 0.0049",
+        "B. 0.1758",
+        "C. 0.2700",
+        "D. 0.0900"
+      ],
+      "correct_answer": "B",
+      "explanation": "The formula for the control limits for a p chart is CL_p = p̄ ± 3√[p̄(1-p̄)/n]. Calculate the standard error: √[0.09(1-0.09)/100] = √[0.09 × 0.91 / 100] = √0.000819 ≈ 0.0286. Calculate the Upper Control Limit (UCL_p): UCL_p = 0.09 + 3(0.028635) ≈ 0.09 + 0.0859 = 0.1759 ≈ 0.1758.",
+      "source_citation": "Foster (2017), Chapter 12: p Chart Control Limits for Proportion Defective",
+      "formula": "UCL_p = p̄ + 3√[p̄(1-p̄)/n]",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify p̄ = 0.09 (process average proportion defective)",
+        "Identify n = 100 (sample size)",
+        "Calculate 1 - p̄: 1 - 0.09 = 0.91",
+        "Calculate p̄(1 - p̄): 0.09 × 0.91 = 0.0819",
+        "Calculate standard error: √(0.0819/100) = √0.000819 ≈ 0.0286",
+        "Calculate 3 × SE: 3 × 0.0286 ≈ 0.0859",
+        "Calculate UCL_p: 0.09 + 0.0859 = 0.1759 ≈ 0.1758"
+      ]
+    },
+    {
+      "id": "ch12-mcq-002",
+      "category": "np Chart Control Limits",
+      "question": "A document processing center tracks the number of policies containing rating errors using an np chart. For 25 subgroups, a constant sample size (n) of 80 policies was reviewed each week. The total number of policies with rating errors across all samples was 240. Calculate the Lower Control Limit (LCL_np) for the np chart.",
+      "options": [
+        "A. 9.60",
+        "B. 18.32",
+        "C. 0.88",
+        "D. 2.91"
+      ],
+      "correct_answer": "C",
+      "explanation": "The formula for the control limits on an np chart is CL_np = np̄ ± 3√[np̄(1-p̄)]. Calculate the average proportion defective (p̄): p̄ = Total Defectives / Total Sampled = 240 / (25 × 80) = 240 / 2000 = 0.12. Calculate the center line (np̄): CL_np = 80 × 0.12 = 9.6. Calculate the standard deviation term: √[80 × 0.12 × 0.88] = √8.448 ≈ 2.9065. Calculate the Lower Control Limit (LCL_np): LCL_np = 9.6 - 3(2.9065) ≈ 9.6 - 8.7195 = 0.8805 ≈ 0.88.",
+      "source_citation": "Foster (2017), Chapter 12: np Chart Control Limits for Number Defective",
+      "formula": "LCL_np = np̄ - 3√[np̄(1-p̄)]",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Calculate average proportion defective: p̄ = 240 / (25 × 80) = 0.12",
+        "Calculate center line: np̄ = 80 × 0.12 = 9.6",
+        "Calculate 1 - p̄: 1 - 0.12 = 0.88",
+        "Calculate np̄(1 - p̄): 9.6 × 0.88 = 8.448",
+        "Calculate standard deviation: √8.448 ≈ 2.9065",
+        "Calculate 3 × SD: 3 × 2.9065 ≈ 8.7195",
+        "Calculate LCL_np: 9.6 - 8.7195 = 0.8805 ≈ 0.88"
+      ]
+    },
+    {
+      "id": "ch12-mcq-003",
+      "category": "Series Reliability",
+      "question": "A critical assembly is composed of four components (A, B, C, and D) wired in series. The failure of any one component causes the entire system to fail. The reliability of each component over a five-year lifespan is: R_A = 0.995, R_B = 0.99, R_C = 0.98, and R_D = 0.998. What is the overall reliability (R_s) of the assembly over the five-year lifespan?",
+      "options": [
+        "A. 0.998",
+        "B. 0.990",
+        "C. 0.963",
+        "D. 0.037"
+      ],
+      "correct_answer": "C",
+      "explanation": "For components wired in series, the overall system reliability (R_s) is the product of the individual reliabilities, assuming independence between failure events. R_s = R_A × R_B × R_C × R_D = 0.995 × 0.99 × 0.98 × 0.998 ≈ 0.9634 ≈ 0.963.",
+      "source_citation": "Foster (2017), Chapter 12: Series System Reliability - Product of Component Reliabilities",
+      "formula": "R_s = R_A × R_B × R_C × R_D",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify R_A = 0.995, R_B = 0.99, R_C = 0.98, R_D = 0.998",
+        "Apply series reliability formula: R_s = product of all reliabilities",
+        "Calculate: 0.995 × 0.99 = 0.98505",
+        "Calculate: 0.98505 × 0.98 = 0.9653",
+        "Calculate: 0.9653 × 0.998 = 0.9634",
+        "Round to three decimal places: 0.963",
+        "Note: Series reliability is always less than the weakest component (0.98)"
+      ]
+    },
+    {
+      "id": "ch12-mcq-004",
+      "category": "Mean Time to Failure",
+      "question": "A manufacturer tests a batch of 50 new motors under continuous use conditions. The test runs for 200 hours per motor. During the test, 5 motors experienced a failure. Calculate the Mean Time to Failure (MTTF) for this motor, based on the testing data.",
+      "options": [
+        "A. 1,000 hours",
+        "B. 400 hours",
+        "C. 5,000 hours",
+        "D. 2,000 hours"
+      ],
+      "correct_answer": "D",
+      "explanation": "MTTF is calculated as 1/λ, where λ is the failure rate. Calculate the total operating hours: 50 units × 200 hours/unit = 10,000 hours. Calculate the failure rate (λ): λ = number of failures / (units tested × hours tested) = 5 / 10,000 = 0.0005 failures per operating hour. Calculate MTTF: MTTF = 1/λ = 1 / 0.0005 = 2,000 hours.",
+      "source_citation": "Foster (2017), Chapter 12: Mean Time to Failure - Inverse of Failure Rate",
+      "formula": "MTTF = 1/λ, where λ = failures / total operating hours",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Calculate total operating hours: 50 motors × 200 hours = 10,000 hours",
+        "Calculate failure rate: λ = 5 failures / 10,000 hours = 0.0005 per hour",
+        "Calculate MTTF: MTTF = 1 / 0.0005 = 2,000 hours",
+        "Interpretation: On average, a motor is expected to operate 2,000 hours before failure"
+      ]
+    },
+    {
+      "id": "ch12-mcq-005",
+      "category": "System Availability",
+      "question": "A firm relies on a mission-critical machine that frequently requires maintenance. Maintenance records indicate that the Mean Time Between Failures (MTBF) is 150 hours, and the Mean Time To Repair (MTTR) is 5 hours. Calculate the System Availability (SA) for this machine.",
+      "options": [
+        "A. 0.9375",
+        "B. 0.9737",
+        "C. 0.9677",
+        "D. 0.9524"
+      ],
+      "correct_answer": "C",
+      "explanation": "System Availability (SA) is calculated by considering both the time the product operates and the time it is down for repair: SA = MTBF / (MTBF + MTTR) = 150 / (150 + 5) = 150 / 155 ≈ 0.9677.",
+      "source_citation": "Foster (2017), Chapter 12: System Availability - Ratio of MTBF to Total Time",
+      "formula": "SA = MTBF / (MTBF + MTTR)",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify MTBF = 150 hours (Mean Time Between Failures)",
+        "Identify MTTR = 5 hours (Mean Time To Repair)",
+        "Calculate total cycle time: MTBF + MTTR = 150 + 5 = 155 hours",
+        "Calculate availability: SA = 150 / 155 = 0.9677",
+        "Interpretation: The machine is available 96.77% of the time"
+      ]
+    }
+  ],
+  "summary": {
+    "total_mcqs": 5,
+    "by_difficulty": {
+      "basic": 0,
+      "intermediate": 5,
+      "advanced": 0
+    },
+    "by_ctt": {
+      "PR": 0,
+      "DR": 0,
+      "QOPT": 5,
+      "QDES": 0,
+      "QMCO": 0,
+      "QEVAL": 0
+    },
+    "by_category": {
+      "p Chart Control Limits": 1,
+      "np Chart Control Limits": 1,
+      "Series Reliability": 1,
+      "Mean Time to Failure": 1,
+      "System Availability": 1
+    },
+    "content_domains": {
+      "attributes_charts": 2,
+      "reliability_analysis": 3
+    },
+    "statistical_formulas": [
+      "UCL_p = p̄ + 3√[p̄(1-p̄)/n]",
+      "LCL_np = np̄ - 3√[np̄(1-p̄)]",
+      "R_s = R_A × R_B × R_C × R_D (series)",
+      "MTTF = 1/λ",
+      "SA = MTBF / (MTBF + MTTR)"
+    ],
+    "design_approach": "Quantitative focus on control charts for attributes and reliability metrics with calculation-based questions"
+  }
+}

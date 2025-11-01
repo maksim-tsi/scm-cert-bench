@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-01-kb-003-ch11",
+    "book_id": "KB-BOOK-003",
+    "chapter": "Chapter 11: Statistically Based Quality Improvement for Variables",
+    "generated_date": "2025-11-01",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "review",
+    "notes": "10 quantitative MCQs focused on statistical formulas, control charts, and process capability calculations",
+    "content_focus": "Variables control charts (x-bar/R, x-bar/s, X/MR, median), process capability indices (Cp, Cpk, Pp, Ppk), Z-score calculations, control limit factors"
+  },
+  "mcqs": [
+    {
+      "id": "ch11-mcq-001",
+      "category": "x-bar and R Chart",
+      "question": "A production process monitors the diameter of a milled shaft using x̄ and R charts. Based on 25 subgroups of size n=4, the grand average (x̄̄) is computed as 15.0 mm, and the average range (R̄) is 4.0 mm. Using the appropriate control limit factors for n=4, calculate the Upper Control Limit (UCL_x̄) for the x̄ chart.",
+      "options": [
+        "A. 17.000 mm",
+        "B. 15.000 mm",
+        "C. 17.916 mm",
+        "D. 12.084 mm"
+      ],
+      "correct_answer": "C",
+      "explanation": "The formula for the Upper Control Limit for the x̄ chart is UCL_x̄ = x̄̄ + A₂R̄. From the Factor for Control Limits table for n=4, the factor A₂ = 0.729. Calculation: UCL_x̄ = 15.0 + (0.729 × 4.0) = 15.0 + 2.916 = 17.916 mm.",
+      "source_citation": "Foster (2017), Chapter 11: Control Limit Factors for x̄ and R Charts",
+      "formula": "UCL_x̄ = x̄̄ + A₂R̄",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify x̄̄ = 15.0 mm",
+        "Identify R̄ = 4.0 mm",
+        "Identify n = 4, so A₂ = 0.729",
+        "Apply formula: UCL_x̄ = 15.0 + (0.729 × 4.0)",
+        "Calculate: 0.729 × 4.0 = 2.916",
+        "Calculate: 15.0 + 2.916 = 17.916 mm"
+      ]
+    },
+    {
+      "id": "ch11-mcq-002",
+      "category": "R Chart Control Limits",
+      "question": "A process quality team is setting up an R chart for viscosity measurements using subgroups of size n=5. The historical average range (R̄) is determined to be 6.5 units. Using the appropriate control limit factors for n=5, calculate the Upper Control Limit (UCL_R) for the R chart.",
+      "options": [
+        "A. 13.741 units",
+        "B. 6.500 units",
+        "C. 0.000 units",
+        "D. 10.570 units"
+      ],
+      "correct_answer": "A",
+      "explanation": "The formula for the Upper Control Limit for the R chart is UCL_R = D₄R̄. From the Factor for Control Limits table for n=5, the factor D₄ = 2.114. Calculation: UCL_R = 2.114 × 6.5 = 13.741 units. (Note: Since n=5 ≤ 6, the LCL_R = 0).",
+      "source_citation": "Foster (2017), Chapter 11: R Chart Control Limits and D₄ Factors",
+      "formula": "UCL_R = D₄R̄",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify R̄ = 6.5 units",
+        "Identify n = 5, so D₄ = 2.114",
+        "Apply formula: UCL_R = 2.114 × 6.5",
+        "Calculate: 2.114 × 6.5 = 13.741 units",
+        "Note: LCL_R = 0 since n ≤ 6"
+      ]
+    },
+    {
+      "id": "ch11-mcq-003",
+      "category": "Process Capability Index",
+      "question": "A stable process for bottling pharmaceutical liquid has specification limits of USL = 55.0 ml and LSL = 45.0 ml. The process mean (μ) is 51.0 ml, and the estimated process standard deviation (sₙ) is 1.5 ml. Calculate the Process Capability Index (Cpk) for this process.",
+      "options": [
+        "A. 1.33",
+        "B. 0.89",
+        "C. 1.00",
+        "D. 1.50"
+      ],
+      "correct_answer": "B",
+      "explanation": "The process capability index Cpk = min{Cpu, Cpl}. Calculate Cpu: Cpu = (USL - μ) / 3sₙ = (55.0 - 51.0) / (3 × 1.5) = 4.0 / 4.5 ≈ 0.888. Calculate Cpl: Cpl = (μ - LSL) / 3sₙ = (51.0 - 45.0) / (3 × 1.5) = 6.0 / 4.5 ≈ 1.333. Determine Cpk: Cpk = min{0.888, 1.333} ≈ 0.89.",
+      "source_citation": "Foster (2017), Chapter 11: Process Capability Cpk - One-Sided Index",
+      "formula": "Cpk = min{(USL - μ)/3sₙ, (μ - LSL)/3sₙ}",
+      "difficulty": "advanced",
+      "ctt": "QMCO",
+      "calculation_steps": [
+        "Identify USL = 55.0 ml, LSL = 45.0 ml, μ = 51.0 ml, sₙ = 1.5 ml",
+        "Calculate Cpu: (55.0 - 51.0) / (3 × 1.5) = 4.0 / 4.5 = 0.888",
+        "Calculate Cpl: (51.0 - 45.0) / (3 × 1.5) = 6.0 / 4.5 = 1.333",
+        "Select minimum: Cpk = min{0.888, 1.333} = 0.89",
+        "Interpretation: Process is off-center, upper spec is limiting factor"
+      ]
+    },
+    {
+      "id": "ch11-mcq-004",
+      "category": "Estimated Process Standard Deviation",
+      "question": "A continuous process uses subgroups of size n=6. After running x̄ and R charts and establishing stability, the average range (R̄) is found to be 3.6 units. Calculate the Estimated Process Standard Deviation (sₙ) used in process capability studies.",
+      "options": [
+        "A. 1.056 units",
+        "B. 0.701 units",
+        "C. 1.420 units",
+        "D. 2.534 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "The estimated process standard deviation is calculated using the average range and the factor d₂: sₙ = R̄ / d₂. From the Factor for Control Limits table for n=6, the factor d₂ = 2.534. Calculation: sₙ = 3.6 / 2.534 ≈ 1.420 units.",
+      "source_citation": "Foster (2017), Chapter 11: Estimating Process Standard Deviation from Range",
+      "formula": "sₙ = R̄ / d₂",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify R̄ = 3.6 units",
+        "Identify n = 6, so d₂ = 2.534",
+        "Apply formula: sₙ = 3.6 / 2.534",
+        "Calculate: 3.6 / 2.534 = 1.420 units",
+        "This sₙ is used for Cp/Cpk calculations"
+      ]
+    },
+    {
+      "id": "ch11-mcq-005",
+      "category": "X and Moving Range Chart",
+      "question": "A manufacturing process monitors a critical quality characteristic using individual observations (X chart) because production is very slow. The grand average (x̄̄) is 100.0, and the average moving range (M̄R) is 5.0. Calculate the Upper Control Limit (or natural limit) for the X chart.",
+      "options": [
+        "A. 105.0",
+        "B. 113.3",
+        "C. 108.3",
+        "D. 116.3"
+      ],
+      "correct_answer": "B",
+      "explanation": "The formula for the Upper Control Limit for the X chart is UCL_X = x̄̄ + E₂(M̄R). For X and MR charts, the factor E₂ is used for n=2 (since the moving range connects two points). From the Factor for Control Limits table for n=2, the factor E₂ = 2.66. Calculation: UCL_X = 100.0 + (2.66 × 5.0) = 100.0 + 13.3 = 113.3.",
+      "source_citation": "Foster (2017), Chapter 11: X and Moving Range (MR) Charts for Individual Observations",
+      "formula": "UCL_X = x̄̄ + E₂(M̄R)",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify x̄̄ = 100.0",
+        "Identify M̄R = 5.0",
+        "For individual observations, use E₂ factor for n=2: E₂ = 2.66",
+        "Apply formula: UCL_X = 100.0 + (2.66 × 5.0)",
+        "Calculate: 2.66 × 5.0 = 13.3",
+        "Calculate: 100.0 + 13.3 = 113.3"
+      ]
+    },
+    {
+      "id": "ch11-mcq-006",
+      "category": "Moving Range Chart",
+      "question": "A process monitoring individual data points has an average moving range (M̄R) of 8.0 units. Calculate the Upper Control Limit (UCL_MR) for the Moving Range chart.",
+      "options": [
+        "A. 16.00 units",
+        "B. 8.00 units",
+        "C. 26.16 units",
+        "D. 21.24 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "The formula for the Upper Control Limit for the MR chart is UCL_MR = D₄M̄R (using D₄ for n=2). From the Factor for Control Limits table for n=2, the factor D₄ = 3.27 (or 3.268). Calculation: UCL_MR = 3.27 × 8.0 = 26.16 units.",
+      "source_citation": "Foster (2017), Chapter 11: Moving Range Chart Control Limits",
+      "formula": "UCL_MR = D₄M̄R (for n=2)",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify M̄R = 8.0 units",
+        "For moving range (n=2), use D₄ = 3.27",
+        "Apply formula: UCL_MR = 3.27 × 8.0",
+        "Calculate: 3.27 × 8.0 = 26.16 units",
+        "Note: LCL_MR = 0 for moving range"
+      ]
+    },
+    {
+      "id": "ch11-mcq-007",
+      "category": "Proportion Nonconforming",
+      "question": "A population distribution of product weights is normally distributed with a mean (μ) of 20.0 grams and a standard deviation (σₙ) of 1.5 grams. The Lower Specification Limit (LSL) is 18.0 grams. Calculate the proportion of product expected to fall below the LSL.",
+      "options": [
+        "A. 0.0456",
+        "B. 0.1271",
+        "C. 0.0918",
+        "D. 0.0228"
+      ],
+      "correct_answer": "C",
+      "explanation": "We use the Z-score formula Z = (x - μ) / σₙ to find the proportion outside the limit. Calculate Z-score: Z = (18.0 - 20.0) / 1.5 = -2.0 / 1.5 ≈ -1.33. Use Z-table (Table A-2) to find the area between the mean and Z=1.33. The area is 0.40824. The proportion falling below the LSL is 0.5 - 0.40824 = 0.09176. Proportion nonconforming ≈ 0.0918.",
+      "source_citation": "Foster (2017), Chapter 11: Normal Distribution and Z-Scores for Process Performance",
+      "formula": "Z = (x - μ) / σₙ; Proportion = 0.5 - P(Z)",
+      "difficulty": "advanced",
+      "ctt": "QMCO",
+      "calculation_steps": [
+        "Identify μ = 20.0 grams, σₙ = 1.5 grams, LSL = 18.0 grams",
+        "Calculate Z-score: Z = (18.0 - 20.0) / 1.5 = -1.33",
+        "Use Z-table: P(Z = 1.33) = 0.40824",
+        "Calculate proportion below LSL: 0.5 - 0.40824 = 0.09176 ≈ 0.0918",
+        "This represents 9.18% nonconforming product"
+      ]
+    },
+    {
+      "id": "ch11-mcq-008",
+      "category": "Median Chart",
+      "question": "A manager uses a median chart (x̃) with an odd sample size of n=5. The calculated mean of the medians (x̄̃) is 75.0, and the average range (R̄) is 10.0. Using the appropriate factors, calculate the Upper Control Limit (UCL_x̃) for the median chart.",
+      "options": [
+        "A. 78.50",
+        "B. 75.00",
+        "C. 81.91",
+        "D. 68.09"
+      ],
+      "correct_answer": "C",
+      "explanation": "The formula for the Upper Control Limit for the median chart is UCL_x̃ = x̄̃ + Ã₂R̄. From the Factors for Median Charts (Table A-4) for n=5, the factor Ã₂ = 0.691. Calculation: UCL_x̃ = 75.0 + (0.691 × 10.0) = 75.0 + 6.91 = 81.91.",
+      "source_citation": "Foster (2017), Chapter 11: Median Charts with Range - Alternative to x̄ Chart",
+      "formula": "UCL_x̃ = x̄̃ + Ã₂R̄",
+      "difficulty": "advanced",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify x̄̃ = 75.0 (mean of medians)",
+        "Identify R̄ = 10.0",
+        "Identify n = 5, so Ã₂ = 0.691",
+        "Apply formula: UCL_x̃ = 75.0 + (0.691 × 10.0)",
+        "Calculate: 0.691 × 10.0 = 6.91",
+        "Calculate: 75.0 + 6.91 = 81.91"
+      ]
+    },
+    {
+      "id": "ch11-mcq-009",
+      "category": "Population Capability Index",
+      "question": "A newly started process is being assessed for capability using population data, which is stable but currently off-center. The specification limits are USL = 82.0 and LSL = 78.0. The population mean (μ) is 81.0, and the population standard deviation (σ) is 0.5. Calculate the Population Capability Index (Ppk) for this process.",
+      "options": [
+        "A. 2.00",
+        "B. 0.67",
+        "C. 1.33",
+        "D. 1.00"
+      ],
+      "correct_answer": "B",
+      "explanation": "The population capability index Ppk = min{Ppu, Ppl}. Calculate Ppu: Ppu = (USL - μ) / 3σ = (82.0 - 81.0) / (3 × 0.5) = 1.0 / 1.5 ≈ 0.667. Calculate Ppl: Ppl = (μ - LSL) / 3σ = (81.0 - 78.0) / (3 × 0.5) = 3.0 / 1.5 = 2.000. Determine Ppk: Ppk = min{0.667, 2.000} ≈ 0.67.",
+      "source_citation": "Foster (2017), Chapter 11: Population vs. Sample Capability Indices (Pp/Ppk vs. Cp/Cpk)",
+      "formula": "Ppk = min{(USL - μ)/3σ, (μ - LSL)/3σ}",
+      "difficulty": "advanced",
+      "ctt": "QMCO",
+      "calculation_steps": [
+        "Identify USL = 82.0, LSL = 78.0, μ = 81.0, σ = 0.5",
+        "Calculate Ppu: (82.0 - 81.0) / (3 × 0.5) = 1.0 / 1.5 = 0.667",
+        "Calculate Ppl: (81.0 - 78.0) / (3 × 0.5) = 3.0 / 1.5 = 2.000",
+        "Select minimum: Ppk = min{0.667, 2.000} = 0.67",
+        "Interpretation: Process is off-center; upper spec is limiting (Ppk < 1.0 indicates inadequate capability)"
+      ]
+    },
+    {
+      "id": "ch11-mcq-010",
+      "category": "s Chart Control Limits",
+      "question": "A process engineer chooses to use an x̄ and s chart for a high-precision manufacturing operation using subgroups of size n=7. The average standard deviation (s̄) calculated from 20 subgroups is 0.150 units. Using the appropriate control limit factors, calculate the Upper Control Limit (UCL_s) for the s chart.",
+      "options": [
+        "A. 0.150 units",
+        "B. 0.282 units",
+        "C. 0.100 units",
+        "D. 0.231 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "The formula for the Upper Control Limit for the s chart is UCL_s = B₄s̄. From the Factors for x̄ and s Charts (Table A-3) for n=7, the factor B₄ = 1.88. Calculation: UCL_s = 1.88 × 0.150 = 0.282 units.",
+      "source_citation": "Foster (2017), Chapter 11: x̄ and s Chart Control Limits - Alternative to x̄ and R Charts",
+      "formula": "UCL_s = B₄s̄",
+      "difficulty": "intermediate",
+      "ctt": "QOPT",
+      "calculation_steps": [
+        "Identify s̄ = 0.150 units",
+        "Identify n = 7, so B₄ = 1.88",
+        "Apply formula: UCL_s = 1.88 × 0.150",
+        "Calculate: 1.88 × 0.150 = 0.282 units",
+        "Note: s chart is used when sample variance varies significantly"
+      ]
+    }
+  ],
+  "summary": {
+    "total_mcqs": 10,
+    "by_difficulty": {
+      "basic": 0,
+      "intermediate": 6,
+      "advanced": 4
+    },
+    "by_ctt": {
+      "PR": 0,
+      "DR": 0,
+      "QOPT": 6,
+      "QDES": 0,
+      "QMCO": 3,
+      "QEVAL": 1
+    },
+    "by_category": {
+      "x-bar and R Chart": 1,
+      "R Chart Control Limits": 1,
+      "Process Capability Index": 1,
+      "Estimated Process Standard Deviation": 1,
+      "X and Moving Range Chart": 1,
+      "Moving Range Chart": 1,
+      "Proportion Nonconforming": 1,
+      "Median Chart": 1,
+      "Population Capability Index": 1,
+      "s Chart Control Limits": 1
+    },
+    "content_domains": {
+      "control_charts": 6,
+      "capability_analysis": 3,
+      "distribution_analysis": 1
+    },
+    "statistical_formulas": [
+      "UCL_x̄ = x̄̄ + A₂R̄",
+      "UCL_R = D₄R̄",
+      "Cpk = min{(USL - μ)/3sₙ, (μ - LSL)/3sₙ}",
+      "sₙ = R̄ / d₂",
+      "UCL_X = x̄̄ + E₂(M̄R)",
+      "UCL_MR = D₄M̄R",
+      "Z = (x - μ) / σₙ",
+      "UCL_x̃ = x̄̃ + Ã₂R̄",
+      "Ppk = min{(USL - μ)/3σ, (μ - LSL)/3σ}",
+      "UCL_s = B₄s̄"
+    ],
+    "design_approach": "Quantitative focus on calculation-based questions with step-by-step formula application"
+  }
+}
