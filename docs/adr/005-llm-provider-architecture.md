@@ -1,9 +1,11 @@
 # **ADR-005: Adopting AgentRouter as Unified LLM Provider for Benchmark Generation and Evaluation**
 
-*   **Status:** Accepted
+*   **Status:** Deprecated (AgentRouter integration validated then abandoned)
 *   **Date:** 2025-11-02
 *   **Deciders:** Maksim Ilin, Dmitry Pavlyuk
 *   **Last Updated:** 2025-11-02
+
+> DEPRECATION NOTE: During validation (2025-11-02) AgentRouter connectivity could not be relied upon in our environment despite a valid console token and available credits. As a result, AgentRouter is no longer considered an available/provider option for SCM-Cert-Bench and this ADR is deprecated. Keep this document for auditability; migrate to direct provider APIs (OpenAI, Anthropic, Google, DeepSeek) instead.
 
 ---
 ## **1. Context**

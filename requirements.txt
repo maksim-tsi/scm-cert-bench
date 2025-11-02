@@ -15,7 +15,7 @@ rdflib>=7.0.0
 requests>=2.31.0
 httpx>=0.26.0
 
-# LLM Provider (AgentRouter via OpenAI SDK) - See ADR-005
+# LLM Provider SDKs
 openai>=1.6.0
 
 # Environment variables

@@ -4,6 +4,8 @@ Configuration settings for SCM-Cert-Bench
 Central configuration for the benchmark generation and evaluation.
 """
 
+import os
+
 # Benchmark metadata
 BENCHMARK_VERSION = "1.0"
 BENCHMARK_NAME = "SCM-Cert-Bench"
@@ -31,10 +33,11 @@ TEMPLATE_DISTRIBUTION = {
 # Knowledge base settings
 KB_REFRESH_DAYS = 90  # Refresh live KB every 90 days
 
-# LLM Provider Settings (ADR-005)
-# See docs/adr/005-llm-provider-architecture.md for details
-LLM_PROVIDER = "agentrouter"
-LLM_BASE_URL = "https://agentrouter.org/v1"
+# LLM Provider Settings
+# ADR-005 (AgentRouter) was deprecated; prefer direct provider APIs.
+# Set LLM_PROVIDER to one of: 'openai', 'anthropic', 'google', 'deepseek', or 'custom'.
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai")
+LLM_BASE_URL = os.getenv("LLM_BASE_URL", "")  # Optional: provider custom base URL
 
 # Model selection by task (ADR-005)
 LLM_MODELS = {
@@ -52,11 +55,12 @@ EVALUATION_METRICS = ["correctness", "reasoning_quality", "tool_usage"]
 
 # API settings (load from environment variables)
 import os
-AGENTROUTER_API_KEY = os.getenv("AGENTROUTER_API_KEY", "")
-MAPS_API_KEY = os.getenv("MAPS_API_KEY", "")
-
-# Legacy - kept for backward compatibility
+# Use direct provider API keys. Example: OPENAI_API_KEY for OpenAI.
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
+DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "")
+MAPS_API_KEY = os.getenv("MAPS_API_KEY", "")
 
 # Cost tracking
 TRACK_COSTS = True  # Enable token usage and cost tracking

@@ -10,6 +10,8 @@ last_updated: "2025-11-02"
 
 # AgentRouter LLM Provider Integration Guide
 
+> DEPRECATION NOTICE: AgentRouter integration has been attempted and subsequently deprecated for SCM-Cert-Bench due to inaccessible/inconsistent connectivity in our environment. This document is retained for reference only. For current implementation, prefer direct provider integrations (OpenAI, Anthropic, Google, DeepSeek). See `docs/adr/005-llm-provider-architecture.md` for details.
+
 ## Purpose
 
 This document provides technical implementation details for integrating AgentRouter as the unified LLM provider for SCM-Cert-Bench, as specified in **ADR-005**.
