@@ -33,31 +33,72 @@ TEMPLATE_DISTRIBUTION = {
 # Knowledge base settings
 KB_REFRESH_DAYS = 90  # Refresh live KB every 90 days
 
-# LLM Provider Settings
-# ADR-005 (AgentRouter) was deprecated; prefer direct provider APIs.
-# Set LLM_PROVIDER to one of: 'openai', 'anthropic', 'google', 'deepseek', or 'custom'.
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai")
-LLM_BASE_URL = os.getenv("LLM_BASE_URL", "")  # Optional: provider custom base URL
+# LLM Provider Settings (ADR-006: Free-Tier Multi-Provider Strategy)
+# Multi-provider architecture with automatic fallbacks and rate limit management
+# Primary providers: Google Gemini, Mistral, Groq
 
-# Model selection by task (ADR-005)
+# Provider priority by task (ADR-006)
+LLM_TASK_PROVIDERS = {
+    "knowledge_extraction": ["gemini", "mistral"],
+    "mcq_generation": ["gemini", "mistral", "groq"],
+    "complex_generation": ["gemini", "mistral"],
+    "judge": ["groq", "gemini", "mistral"],
+    "development": ["groq", "gemini", "mistral"],
+}
+
+# Model identifiers per provider
 LLM_MODELS = {
-    "knowledge_extraction": "gemini-2.0-flash-exp",        # Gemini 2.5 Flash
-    "mcq_generation": "deepseek-chat",                      # DeepSeek-V3
-    "complex_generation": "claude-3-5-sonnet-20241022",     # Claude 3.5 Sonnet
-    "judge": "gpt-4o",                                      # GPT-5
-    "development": "claude-3-5-haiku-20241022",             # Claude 3.5 Haiku
+    "gemini": {
+        "knowledge_extraction": "gemini-2.5-flash",
+        "mcq_generation": "gemini-2.5-flash",
+        "complex_generation": "gemini-2.5-flash",
+        "judge": "gemini-2.5-flash",
+        "development": "gemini-2.5-flash",
+    },
+    "mistral": {
+        "knowledge_extraction": "mistral-small-latest",
+        "mcq_generation": "mistral-small-latest",
+        "complex_generation": "mistral-small-latest",
+        "judge": "mistral-small-latest",
+        "development": "mistral-small-latest",
+    },
+    "groq": {
+        "mcq_generation": "llama-3.1-8b-instant",
+        "judge": "llama-3.1-8b-instant",  # Fast inference for evaluation
+        "development": "llama-3.1-8b-instant",
+    },
+}
+
+# Rate limit configuration (ADR-006)
+RATE_LIMITS = {
+    "gemini": {
+        "rpm": 1000,
+        "rpd": 10000,
+        "tpm": 1000000,
+        "tpd": None,  # No daily limit
+    },
+    "mistral": {
+        "rps": 1,
+        "rpm": 60,
+        "tpm": 500000,
+        "tpd": None,
+    },
+    "groq": {
+        "rpm": 60,
+        "rpd": 1000,
+        "tpm": 10000,
+        "tpd": 300000,  # Critical daily limit
+    },
 }
 
 # Evaluation settings
-LLM_JUDGE_MODEL = LLM_MODELS["judge"]  # GPT-5
 JUDGE_TEMPERATURE = 0.0
 EVALUATION_METRICS = ["correctness", "reasoning_quality", "tool_usage"]
 
-# API settings (load from environment variables)
-import os
-# Use direct provider API keys. Example: OPENAI_API_KEY for OpenAI.
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
-ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+# API Keys (load from environment variables)
+GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
+MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY", "")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "")
 MAPS_API_KEY = os.getenv("MAPS_API_KEY", "")
