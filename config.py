@@ -31,15 +31,35 @@ TEMPLATE_DISTRIBUTION = {
 # Knowledge base settings
 KB_REFRESH_DAYS = 90  # Refresh live KB every 90 days
 
+# LLM Provider Settings (ADR-005)
+# See docs/adr/005-llm-provider-architecture.md for details
+LLM_PROVIDER = "agentrouter"
+LLM_BASE_URL = "https://agentrouter.org/v1"
+
+# Model selection by task (ADR-005)
+LLM_MODELS = {
+    "knowledge_extraction": "gemini-2.0-flash-exp",        # Gemini 2.5 Flash
+    "mcq_generation": "deepseek-chat",                      # DeepSeek-V3
+    "complex_generation": "claude-3-5-sonnet-20241022",     # Claude 3.5 Sonnet
+    "judge": "gpt-4o",                                      # GPT-5
+    "development": "claude-3-5-haiku-20241022",             # Claude 3.5 Haiku
+}
+
 # Evaluation settings
-LLM_JUDGE_MODEL = "gpt-4"
+LLM_JUDGE_MODEL = LLM_MODELS["judge"]  # GPT-5
 JUDGE_TEMPERATURE = 0.0
 EVALUATION_METRICS = ["correctness", "reasoning_quality", "tool_usage"]
 
 # API settings (load from environment variables)
 import os
+AGENTROUTER_API_KEY = os.getenv("AGENTROUTER_API_KEY", "")
 MAPS_API_KEY = os.getenv("MAPS_API_KEY", "")
+
+# Legacy - kept for backward compatibility
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+
+# Cost tracking
+TRACK_COSTS = True  # Enable token usage and cost tracking
 
 # Logging
 LOG_LEVEL = "INFO"
