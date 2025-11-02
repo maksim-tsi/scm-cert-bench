@@ -76,10 +76,13 @@ scm-cert-bench/
 ### Immediate (To Start Development)
 1. **Copy environment template**: `cp .env.example .env`
 2. **Add API keys** to `.env` file:
-   - `MAPS_API_KEY` (for route calculations)
-   - `OPENAI_API_KEY` (for LLM-as-judge)
+   - `GOOGLE_API_KEY` (for Gemini - primary generation)
+   - `GROQ_API_KEY` (for Groq/Llama - fast evaluation)
+   - `MISTRAL_API_KEY` (for Mistral - fallback)
+   - `MAPS_API_KEY` (for route calculations - optional)
 3. **Install dependencies**: `pip install -r requirements.txt`
-4. **Run quickstart check**: `python scripts/quickstart.py`
+4. **Test LLM connectivity**: `python scripts/test_all_providers.py`
+5. **Run quickstart check**: `python scripts/quickstart.py`
 
 ### Development Phase
 1. **Populate knowledge base**:

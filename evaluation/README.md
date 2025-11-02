@@ -58,3 +58,12 @@ python harness.py \
 ## LLM-as-Judge
 
 The LLM-as-judge module provides automated evaluation using a prompted LLM to assess agent responses. The judge is calibrated using human-labeled examples in `llm_as_judge/calibration_data.jsonl`.
+
+### Multi-Provider Support
+
+Evaluation automatically uses the fastest available provider:
+- **Primary**: Groq with Llama-3.1-8b (~3-10x faster than Gemini, perfect for high-volume evaluation)
+- **Fallback**: Google Gemini 2.5 Flash (if Groq rate limits exceeded)
+- **Secondary Fallback**: Mistral AI
+
+The multi-provider client in `generation/llm_client.py` handles automatic routing and rate limit management. See [ADR-006](../docs/adr/006-free-tier-llm-strategy.md) for details.

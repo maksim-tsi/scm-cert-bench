@@ -107,6 +107,8 @@ For detailed rationale and technical specifications, see our Architecture Decisi
 - **[ADR-002](./docs/adr/002-phased-kb-implementation.md)**: Phased Implementation Strategy - Establishes the JSONL prototype → persistent layer migration path
 - **[ADR-003](./docs/adr/003-textbook-mcq-generation.md)**: Hybrid Strategy for Generating Textbook-Grounded MCQs - Documents the two-phase approach for Stage 1 knowledge extraction
 - **[ADR-004](./docs/adr/004-textbook-version-control-strategy.md)**: Textbook Version Control and Pre-Publication Data Sanitization Strategy - Explains the two-repository strategy for development vs. publication
+- **[ADR-005](./docs/adr/005-llm-provider-architecture.md)**: LLM Provider Architecture (DEPRECATED) - Historical record of AgentRouter evaluation and deprecation
+- **[ADR-006](./docs/adr/006-free-tier-llm-strategy.md)**: Free-Tier Multi-Provider LLM Strategy - Documents the production strategy using Gemini, Groq, and Mistral with intelligent routing and rate limit handling
 
 Additional documentation can be found in [`docs/`](./docs/):
 - `/docs/adr/` - Architecture Decision Records
@@ -117,7 +119,22 @@ Additional documentation can be found in [`docs/`](./docs/):
 
 ### Prerequisites
 - Python 3.13+
-- [List any key libraries like pandas, pyshadck, etc.]
+- API keys for LLM providers (see Configuration section)
+- Key libraries: google-genai, mistralai, groq, pytest, python-dotenv
+
+### Configuration
+
+The project uses multiple free-tier LLM providers for cost-effective operation:
+- **Google Gemini 2.5 Flash** (primary) - For question generation and knowledge extraction
+- **Groq** (Llama-3.1-8b) - For fast evaluation and development
+- **Mistral AI** (fallback) - For additional capacity
+
+You'll need to obtain free API keys from:
+1. [Google AI Studio](https://ai.google.dev/) - Gemini API key
+2. [Groq Console](https://console.groq.com/) - Groq API key
+3. [Mistral Console](https://console.mistral.ai/) - Mistral API key
+
+See **[ADR-006](./docs/adr/006-free-tier-llm-strategy.md)** for the complete multi-provider strategy and rate limit handling.
 
 ### Installation
 
@@ -142,6 +159,26 @@ source venv/bin/activate
 3. Install dependencies:
 ```bash
 pip install -r requirements.txt
+```
+
+4. Configure API keys:
+```bash
+# Copy the environment template
+cp .env.example .env
+
+# Edit .env and add your API keys:
+# GOOGLE_API_KEY=your_gemini_key_here
+# GROQ_API_KEY=your_groq_key_here
+# MISTRAL_API_KEY=your_mistral_key_here
+```
+
+5. Test your setup:
+```bash
+# Run provider connectivity tests
+python scripts/test_all_providers.py
+
+# Run LLM client tests
+python scripts/test_llm_client.py
 ```
 
 ### Running the Evaluation
