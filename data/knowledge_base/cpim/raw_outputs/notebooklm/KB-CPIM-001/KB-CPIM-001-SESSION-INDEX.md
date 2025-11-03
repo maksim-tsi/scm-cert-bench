@@ -7,11 +7,77 @@
 | **KB ID** | KB-CPIM-001 |
 | **Source** | CPIM Part 1: Basics of Supply Chain Management |
 | **Generation Method** | NotebookLM (Phase A) |
-| **Generation Date** | November 2, 2025 |
-| **Status** | ✅ 2 Sections Complete - Ready for Curation |
-| **Total Questions Generated** | **52 questions** |
+| **Generation Date** | November 2-3, 2025 |
+| **Status** | ✅ 3 Sections Complete (Section C Expanded) - Ready for Curation |
+| **Total Questions Generated** | **62 questions** |
 
 ## Generated Output Files
+
+### Section C: Master Planning (10 questions) - EXPANDED
+
+**Primary Output Files:**
+- `section-c-master-planning-questions.json` (402 lines, 17 KB)
+  - 5 Quantitative questions (C1 prompt set: QOPT & QANA)
+  
+- `section-c-complete-mcq-set.json` (461 lines, 22 KB) ✨ NEW
+  - Complete set combining C1 and C2 prompt sets
+  - 5 Quantitative questions (C1: PAB & ATP calculations)
+  - 5 Strategic questions (C2: S&OP trade-off resolution)
+  - 3 QOPT + 2 QANA + 3 QMCO + 1 DR + 1 QEVAL
+
+**Supporting Files:**
+- `session-metadata-section-c.yaml` (230 lines, 8.2 KB) ✨ UPDATED
+- `SECTION-C-GENERATION-SUMMARY.md` (360 lines, 14 KB)
+
+**Section C Focus Areas:**
+
+*C1: Quantitative Master Planning (5 questions)*
+- Master Production Schedule (MPS) grid calculations
+- Projected Available Balance (PAB) calculation formulas
+- Available-to-Promise (ATP) discrete method
+- Demand Time Fence (DTF) logic and impact
+- Multi-period PAB rollforward calculations
+
+*C2: S&OP Strategic Trade-Offs (5 questions)* ✨ NEW
+- Production strategy selection (Level, Chase, Hybrid)
+- Sales & Operations Planning conflict resolution
+- MPS feasibility diagnosis and escalation
+- Time fence policy and planning horizons
+- Forecasting strategy for complex product mixes
+
+**Strategic Importance:**
+Section C is the **"engine" of the MPC system**, driving demand at the aggregate level. These questions validate understanding of both quantitative MPS logic and strategic S&OP trade-off decision-making that cascades into MRP (Section D) and determines capacity requirements (Section E).
+
+---
+
+### Section D: Material Requirements Planning (20 questions)
+
+## Generated Output Files
+
+### Section C: Master Planning (5 questions) - NEW
+
+**Primary Output File:**
+- `section-c-master-planning-questions.json` (35 KB)
+  - 3 Quantitative Optimization Questions (C-QOPT-001, C-QOPT-002, C-QOPT-003)
+  - 2 Quantitative Analysis Questions (C-QANA-001, C-QANA-002)
+
+**Supporting Files:**
+- `session-metadata-section-c.yaml` (5.2 KB) - Statistical analysis and tracking
+- `SECTION-C-GENERATION-SUMMARY.md` (12 KB) - Comprehensive overview
+
+**Section C Focus Areas:**
+- Master Production Schedule (MPS) grid calculations
+- Projected Available Balance (PAB) calculation formulas
+- Available-to-Promise (ATP) discrete method
+- Demand Time Fence (DTF) logic and impact
+- Greater-of rule (Forecast vs. Customer Orders)
+- Multi-period PAB rollforward calculations
+- First-period ATP and mid-schedule ATP
+
+**Strategic Importance:**
+Section C is the **"engine" of the MPC system**, driving demand at the aggregate level. These questions validate understanding of MPS logic that cascades into MRP (Section D) and determines capacity requirements (Section E).
+
+---
 
 ### Section D: Material Requirements Planning (20 questions)
 
@@ -67,35 +133,98 @@
 
 ## Cumulative Statistics
 
-### Total Questions: 52
+### Total Questions: 62
 
 **By Section:**
 | Section | Category | Count | Questions |
 |---------|----------|-------|-----------|
+| C (Master Planning) | Quantitative Optimization | 3 | C-QOPT-001, C-QOPT-002, C-QOPT-003 |
+| C (Master Planning) | Quantitative Analysis | 2 | C-QANA-001, C-QANA-002 |
+| C (Master Planning) | Multi-Criteria Optimization | 3 | C-QMCO-001, C-QMCO-002, C-QMCO-003 |
+| C (Master Planning) | Diagnostic Reasoning | 1 | C-DR-001 |
+| C (Master Planning) | Qualitative Evaluation | 1 | C-QEVAL-001 |
 | D (MRP) | Conceptual | 10 | D-CONCEPT-001 to D-CONCEPT-010 |
 | D (MRP) | Quantitative | 10 | D-QUANT-001 to D-QUANT-010 |
 | G (Inventory) | Conceptual | 10 | G-CONCEPT-001 to G-CONCEPT-010 |
 | G (Inventory) | Quantitative | 12 | G-QUANT-001 to G-QUANT-012 |
 | G (Inventory) | Differentiation | 10 | G-DIFF-001 to G-DIFF-010 |
-| **TOTAL** | | **52** | |
+| **TOTAL** | | **62** | |
 
 **By Difficulty:**
 | Level | Count | Percentage |
 |-------|-------|-----------|
-| Foundational | 17 | 33% |
-| Intermediate | 21 | 40% |
-| Advanced | 14 | 27% |
+| Foundational | 18 | 29% |
+| Intermediate | 27 | 44% |
+| Advanced | 17 | 27% |
 
 **By CTT Type:**
 | CTT Type | Count | Focus |
 |----------|-------|-------|
-| QANA (Quantitative Analysis) | 14 | Calculations, metrics, interpretation |
+| QANA (Quantitative Analysis) | 16 | Calculations, metrics, interpretation |
+| QOPT (Quantitative Optimization) | 15 | Optimal decisions, EOQ, PAB, lead-time |
 | PR (Procedural Recall) | 11 | Definitions, formulas, procedures |
-| QOPT (Quantitative Optimization) | 9 | Optimal decisions, EOQ, lead-time |
-| QMCO (Multi-Criteria Optimization) | 6 | Trade-offs, ABC analysis, prioritization |
-| DR (Diagnostic Reasoning) | 7 | Root cause, system effects, analysis |
-| QEVAL (Qualitative Evaluation) | 3 | Philosophy, judgment decisions, evaluation |
-| **TOTAL** | **50** | |
+| QMCO (Multi-Criteria Optimization) | 12 | Trade-offs, ABC analysis, S&OP decisions |
+| DR (Diagnostic Reasoning) | 8 | Root cause, system effects, analysis |
+| QEVAL (Qualitative Evaluation) | 5 | Philosophy, judgment, strategy evaluation |
+| **TOTAL** | **67** | |
+
+---
+
+## Planning Loop Coverage Across Sections C, D, G
+
+### Complete Master Planning & MPC System (3-Section Integration)
+
+```
+SECTION C: Master Planning (10 questions)
+├─ Quantitative MPS Calculations (5Q)
+│  ├─ MPS Grid Interpretation (Q1, Q5)
+│  ├─ PAB Calculations (Q1, Q2, Q3, Q5)
+│  ├─ ATP Logic (Q3, Q4)
+│  └─ Demand Time Fence Application (Q2)
+│
+└─ Strategic S&OP Trade-Offs (5Q) ✨ NEW
+   ├─ Production Strategy Selection (Q1: Level/Chase/Hybrid)
+   ├─ Financial vs. Service Trade-Offs (Q2)
+   ├─ MPS Feasibility Diagnosis (Q3)
+   ├─ Time Fence Policy Optimization (Q4)
+   └─ Forecasting Strategy Design (Q5)
+   
+    ↓ MPS drives aggregate demand to
+    
+SECTION D: Material Requirements Planning (20 questions)
+├─ BOM Explosion using MPS signals
+├─ Lead-Time Offset calculations
+├─ Net Requirements determination
+├─ Lot-Sizing decisions
+└─ Priority Control and Replanning
+    ↓ Informs stock policies and lot sizing in
+    
+SECTION G: Inventory Management (32 questions)
+├─ ABC Classification
+├─ EOQ Calculations
+├─ Reorder Point determination
+├─ Safety Stock decisions
+├─ Inventory Turnover metrics
+└─ Cycle Counting practices
+```
+
+**Cumulative Coverage:**
+- **Total: 62 questions** covering complete MPS→MRP→Inventory planning loop
+- **Quantitative Depth:** 31 calculation-based questions (50%)
+- **Strategic Breadth:** 31 conceptual/diagnostic/evaluation questions (50%)
+- **S&OP Integration:** 10 questions explicitly addressing cross-functional trade-offs
+
+### Cognitive Task Template Distribution
+
+| CTT | Section C | Section D | Section G | Total |
+|-----|-----------|-----------|-----------|-------|
+| QOPT | 3 | 6 | 6 | 15 |
+| QANA | 2 | 4 | 10 | 16 |
+| QMCO | 3 | 2 | 7 | 12 |
+| DR | 1 | 4 | 3 | 8 |
+| PR | 0 | 4 | 7 | 11 |
+| QEVAL | 1 | 0 | 4 | 5 |
+| **TOTAL** | **10** | **20** | **37** | **67** |
 
 ## Topic Coverage Across KB-CPIM-001
 

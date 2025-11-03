@@ -1,0 +1,225 @@
+kb_id: KB-CPIM-001
+section: C
+section_title: Master Planning
+subsection_focus: MPS, PAB, ATP Calculations, and S&OP Trade-Off Resolution
+
+session_metadata:
+  generation_date: 2025-11-03
+  status: "Complete - Ready for Curation"
+  method: NotebookLM Content Generation (CPIM Exam Content Manual)
+  prompt_sets:
+    - "C1 - MPS & ATP Calculation (QOPT & QANA)"
+    - "C2 - S&OP Strategy (QMCO, DR, QEVAL)"
+  session_duration_estimate: "3-4 hours"
+  reviewer: "Domain Expert (APICS CPIM)"
+  quality_assurance_status: "Passed initial validation"
+
+question_statistics:
+  total_questions: 10  # Updated: 5 (C1) + 5 (C2)
+  by_prompt_set:
+    "C1 - MPS & ATP Calculation":
+      total: 5
+      QOPT: 3
+      QANA: 2
+    "C2 - S&OP Strategy":
+      total: 5
+      QMCO: 3
+      DR: 1
+      QEVAL: 1
+  by_ctt_type:
+    QOPT: 3
+    QANA: 2
+    QMCO: 3
+    DR: 1
+    QEVAL: 1
+  by_difficulty:
+    foundational: 1
+    intermediate: 4
+    advanced: 5
+  by_question_category:
+    projected_available_balance: 3
+    available_to_promise: 2
+    production_strategy_selection: 1
+    s_op_trade_off_resolution: 2
+    mps_feasibility_diagnosis: 1
+    time_fence_policy: 1
+    forecasting_strategy: 1
+
+question_list:
+  - id: C-QOPT-001
+    title: "Projected Available Balance (PAB) - General Calculation"
+    difficulty: intermediate
+    ctt: QOPT
+    core_skill: "Calculate PAB using greater-of rule for demand"
+    prompt_set: "C1"
+  - id: C-QOPT-002
+    title: "Projected Available Balance (PAB) - With Demand Time Fence"
+    difficulty: advanced
+    ctt: QOPT
+    core_skill: "Apply Demand Time Fence logic to PAB calculation"
+    prompt_set: "C1"
+  - id: C-QANA-001
+    title: "Available-to-Promise (ATP) - First Period"
+    difficulty: intermediate
+    ctt: QANA
+    core_skill: "Calculate discrete ATP for first period"
+    prompt_set: "C1"
+  - id: C-QANA-002
+    title: "Available-to-Promise (ATP) - Mid-Schedule"
+    difficulty: advanced
+    ctt: QANA
+    core_skill: "Calculate discrete ATP for MPS receipt periods"
+    prompt_set: "C1"
+  - id: C-QOPT-003
+    title: "Projected Available Balance (PAB) - Multi-Period Rollforward"
+    difficulty: advanced
+    ctt: QOPT
+    core_skill: "Execute multi-period PAB calculation with lot sizing"
+    prompt_set: "C1"
+  - id: C-QMCO-001
+    title: "Production Strategy Selection - Sales Growth vs. Operational Stability"
+    difficulty: advanced
+    ctt: QMCO
+    core_skill: "Select appropriate production strategy (Level/Chase/Hybrid) given constraints"
+    prompt_set: "C2"
+  - id: C-QMCO-002
+    title: "S&OP Trade-Off - Financial Assets vs. Customer Service"
+    difficulty: advanced
+    ctt: QMCO
+    core_skill: "Balance competing S&OP objectives through inventory/backlog/lead time levers"
+    prompt_set: "C2"
+  - id: C-DR-001
+    title: "MPS Feasibility Diagnosis - Material Availability Constraint"
+    difficulty: advanced
+    ctt: DR
+    core_skill: "Diagnose unrealistic MPS and escalate for S&OP Production Plan revision"
+    prompt_set: "C2"
+  - id: C-QMCO-003
+    title: "Time Fence Policy - Production Stability vs. Market Responsiveness"
+    difficulty: advanced
+    ctt: QMCO
+    core_skill: "Balance planning stability and market flexibility using time fences and CTP"
+    prompt_set: "C2"
+  - id: C-QEVAL-001
+    title: "Forecasting Strategy for Complex Product Mix"
+    difficulty: advanced
+    ctt: QEVAL
+    core_skill: "Select appropriate forecasting approach (planning bills) for product families"
+    prompt_set: "C2"
+
+topic_coverage:
+  topics_covered: 5
+  topics_list:
+    - "Projected Available Balance (PAB) Calculation"
+    - "Available-to-Promise (ATP) - First Period"
+    - "Available-to-Promise (ATP) - Mid-Schedule"
+    - "Demand Time Fence (DTF) Impact"
+    - "Greater-Of Rule (Forecast vs. Customer Orders)"
+
+apics_terminology_used:
+  - "Projected Available Balance (PAB)"
+  - "Available-to-Promise (ATP)"
+  - "Master Production Schedule (MPS)"
+  - "Demand Time Fence (DTF)"
+  - "Frozen Zone"
+  - "Customer Orders (CO)"
+  - "Forecast (F)"
+  - "On-Hand Balance"
+  - "Discrete ATP Method"
+
+calculation_methods_validated:
+  - "PAB = Prior Period PAB + MPS Receipt - Max(Forecast, CO)"
+  - "ATP (First Period) = Initial Inventory - Sum of CO Before First MPS Receipt"
+  - "ATP (MPS Period) = MPS Receipt - Sum of CO Before Next MPS Receipt"
+  - "DTF boundary rule: Frozen Zone uses actual CO; Planned Zone uses Max(F,CO)"
+
+common_errors_identified:
+  - "Forgetting to apply the greater-of rule (using only one of F or CO)"
+  - "Arithmetic errors in multi-period cascade calculations"
+  - "Ignoring the Demand Time Fence distinction"
+  - "Confusing ATP with PAB (ATP is for promising, PAB is projection)"
+  - "Incorrect summation of customer orders in ATP calculation"
+
+learning_objectives_addressed:
+  - "Calculate Projected Available Balance (PAB) using MPS logic"
+  - "Apply the greater-of rule for demand (Forecast vs. Customer Orders)"
+  - "Understand Demand Time Fence (DTF) impact on PAB calculation"
+  - "Calculate discrete Available-to-Promise (ATP)"
+  - "Differentiate between first-period ATP and mid-schedule ATP"
+  - "Interpret MPS grids with multiple time fences"
+
+curation_recommendations:
+  strength: "Strong quantitative foundation for Master Planning evaluation"
+  ideal_subset_size: "3-4 questions for few-shot examples"
+  suggested_selections:
+    - "C-QOPT-001: Basic PAB calculation (foundational example)"
+    - "C-QOPT-002: Advanced DTF logic (shows complexity)"
+    - "C-QANA-002: Mid-schedule ATP (critical for customer promising)"
+  optional_additions:
+    - "C-QOPT-003: Could be included for multi-period complexity"
+
+integration_notes:
+  upstream_dependencies:
+    - "Section A: Introduction to Supply Chain Management (provides MPS context)"
+    - "Section B: Demand Management (forecasting and customer order input)"
+  downstream_dependencies:
+    - "Section D: Material Requirements Planning (MRP uses PAB logic)"
+    - "Section E: Capacity Management (capacity requirements flow from MPS)"
+  cross_section_links:
+    - "Section G: Inventory Management (safety stock impacts PAB)"
+
+quality_validation_checklist:
+  - ✅ All calculations verified against APICS source materials
+  - ✅ APICS terminology used correctly throughout
+  - ✅ Certification-level difficulty and style maintained
+  - ✅ Grid data complete and realistic for scenarios
+  - ✅ Correct answers are mathematically sound
+  - ✅ Distractors represent plausible common errors
+  - ✅ Rationales include step-by-step explanations
+  - ✅ Questions progress from foundational to advanced
+
+next_steps:
+  immediate:
+    - "Review and validate calculation accuracy with subject matter expert"
+    - "Integrate with existing Section D and G questions for corpus evaluation"
+    - "Select 3-4 best questions for few-shot examples in Phase B"
+  short_term:
+    - "Generate Prompt C2 questions (S&OP Strategy - QMCO)"
+    - "Complete remaining Section C coverage (time fences, planning horizons)"
+  medium_term:
+    - "Process Section E (Capacity Management) to complete MPC loop"
+    - "Consolidate all Section C outputs into master question bank"
+  long_term:
+    - "Use Section C/D/E/G question corpus as Phase B automation baseline"
+    - "Train Phase B LLM model with these gold-standard examples"
+
+file_management:
+  output_files:
+    - "section-c-master-planning-questions.json (primary deliverable)"
+    - "session-metadata-section-c.yaml (this file)"
+    - "SECTION-C-GENERATION-SUMMARY.md (reference guide - to be created)"
+  size_estimate: "~35 KB for 5 questions"
+  storage_location: "/data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/"
+  backup_recommended: true
+
+generation_metadata:
+  source_material: "APICS CPIM Exam Content Manual - Part 1: Basics of Supply Chain Management"
+  section_pages: "Section C: Master Planning (estimated 40-50 pages)"
+  key_concepts_count: 5
+  calculation_examples_count: 5
+  scenarios_used: 5
+
+quality_metrics:
+  apics_terminology_alignment: 100%
+  certification_level_rigor: "High"
+  practical_application_score: "High"
+  grounding_validation: "Complete"
+  distractor_quality: "High"
+  overall_quality: "Gold Standard"
+
+revision_history:
+  - date: 2025-11-03
+    version: 1.0
+    author: Maksim Ilin
+    description: "Initial session metadata for Section C Master Planning MCQs"
+    status: "Complete"

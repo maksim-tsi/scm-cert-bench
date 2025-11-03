@@ -1181,6 +1181,232 @@ data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/
 | 2025-11-02 | 1.2 | Added KB-BOOK-001 specialized prompts for strategic SCM textbook (Ch. 2, 6) | Maksim Ilin |
 | 2025-11-02 | 1.3 | Added KB-BOOK-001 Chapter 7 & 9 specialized prompts for distribution and procurement strategy | Maksim Ilin |
 | 2025-11-02 | 1.4 | Added KB-CPIM-001 specialized prompts for CPIM Part 1 certification content | Maksim Ilin |
+| 2025-11-03 | 1.5 | Added KB-CPIM-001 Sections C & E prompts for core MPS->MRP->CRP planning loop | Maksim Ilin |
+
+---
+
+## KB-CPIM-001: Core Planning Loop Prompts (Sections C & E)
+
+**Context:** After completing Sections D (MRP) and G (Inventory Management), these prompts focus on the two sections that complete the Manufacturing Planning and Control (MPC) system: the primary driver (MPS) and the primary constraint (Capacity).
+
+**Coverage:** Master Production Schedule (MPS) → Material Requirements Planning (MRP) → Capacity Requirements Planning (CRP)
+
+**Strategic Importance:** By covering Sections C and E, we create a complete evaluation of the core planning loop, testing candidates on how demand meets supply planning and how to validate plan feasibility.
+
+---
+
+### Section C: Master Planning
+
+**Section Focus:** Master Production Schedule (MPS), Available-to-Promise (ATP), Sales & Operations Planning (S&OP), time fences, planning horizons, customer order promising.
+
+**Critical for Testing:** High-level planning, trade-offs between functional plans, customer-facing commitments, demand-supply balancing at aggregate level.
+
+---
+
+#### Prompt C1: The "MPS & ATP Calculation" Prompt (for QOPT & QANA)
+
+**Target CTTs:** QOPT (Quantitative Optimization), QANA (Quantitative Analysis)  
+**Output:** 5 questions per session  
+**Skill Tested:** MPS grid calculations, ATP logic, on-hand balance projections
+
+```
+Act as an APICS CPIM exam developer. Based *only* on the procedures in the uploaded **APICS CPIM Exam Content Manual**, generate **5** quantitative, multiple-choice questions from **Section C: Master Planning**.
+
+**Each question must provide a Master Production Schedule (MPS) grid** with data for forecasts, customer orders, and an initial on-hand balance.
+
+The question should require a candidate to calculate either:
+1. The **Projected Available Balance** for a specific future period.
+2. The **Available-to-Promise (ATP)** for a specific period.
+
+For each question, provide:
+- The full MPS grid with all relevant data
+- Four numerical options (one correct, three plausible distractors)
+- The correct answer letter
+- A detailed rationale showing the step-by-step calculation according to APICS methodology
+```
+
+**Design Notes:**
+- Tests foundational MPS calculation skills required for CPIM certification
+- ATP questions test understanding of customer promise logic
+- Requires distinguishing between forecast and actual customer orders
+- Common errors: Confusing ATP with PAB, incorrect timing of MPS receipts
+- Grid should include realistic data: lot sizes, lead times, safety stock
+
+**Sample Calculation Elements:**
+- Beginning inventory + MPS receipts - Greater of (forecast or customer orders) = PAB
+- ATP = On-hand + MPS (current period) - Sum of customer orders until next MPS
+- Must account for time fences and planning horizons
+
+---
+
+#### Prompt C2: The "S&OP Strategy" Prompt (for QMCO)
+
+**Target CTT:** QMCO (Multi-Criteria Optimization)  
+**Output:** 5 questions per session  
+**Skill Tested:** Sales & Operations Planning, cross-functional trade-offs, strategic alignment
+
+```
+Now, act as a supply chain director in a Sales & Operations Planning (S&OP) meeting. Based *only* on the principles in **Section C: Master Planning**, create **5 scenario-based** multiple-choice questions.
+
+**Each scenario should describe a conflict between different functional plans** (e.g., the sales forecast exceeds the production plan, or the financial plan cannot support the required inventory build).
+
+The question should ask the user to select the **most appropriate action or decision** to resolve the conflict, requiring a trade-off between competing objectives like market share, profitability, and operational stability.
+
+For each question, provide:
+- A realistic S&OP scenario with conflicting functional objectives
+- Four plausible strategic options (representing different functional perspectives)
+- The correct answer letter
+- A rationale explaining the best course of action according to APICS S&OP principles
+```
+
+**Design Notes:**
+- Tests strategic decision-making and cross-functional understanding
+- Scenarios should involve realistic conflicts: sales vs. operations, finance vs. marketing
+- Options should represent legitimate functional viewpoints (not obviously wrong)
+- Correct answer balances multiple objectives and aligns with APICS best practices
+- Tests understanding of S&OP hierarchy and decision-making authority
+
+**Common Conflict Scenarios:**
+- Demand exceeds capacity: build inventory vs. extend lead times vs. lose sales
+- Financial constraints: reduce inventory vs. risk stockouts vs. increase prices
+- New product introduction: allocate capacity vs. maintain existing products vs. outsource
+- Seasonality: build anticipation inventory vs. chase demand vs. hybrid strategy
+
+---
+
+### Section E: Capacity Management
+
+**Section Focus:** Capacity Requirements Planning (CRP), work center load profiles, capacity strategies (level, chase, hybrid), rough-cut capacity planning, demonstrated capacity, load leveling.
+
+**Critical for Testing:** Plan feasibility validation, resource constraint identification, load calculation, overload/underload resolution strategies.
+
+---
+
+#### Prompt E1: The "Capacity Requirements Planning (CRP)" Prompt (for QOPT & QANA)
+
+**Target CTTs:** QOPT (Quantitative Optimization), QANA (Quantitative Analysis)  
+**Output:** 5 questions per session  
+**Skill Tested:** Work center load calculations, CRP logic, routing file interpretation
+
+```
+Act as a production planner responsible for validating the material plan. Based *only* on the methods in the uploaded **APICS CPIM Exam Content Manual**, generate **5** quantitative, multiple-choice questions from **Section E: Capacity Management**.
+
+**Each question must provide:**
+1. A simplified **Planned Order Release schedule** from an MRP run (showing item, quantity, release period).
+2. A **routing file** showing the work centers and standard hours required per unit for the item.
+
+The question should ask the user to calculate the **total load** on a specific work center for a given period.
+
+For each question, provide:
+- Complete MRP planned order data (item, quantity, timing)
+- Routing file with work center sequence and standard hours
+- Four numerical options (one correct, three plausible distractors based on common calculation errors)
+- The correct answer letter
+- A detailed rationale showing the load calculation step-by-step
+```
+
+**Design Notes:**
+- Tests fundamental CRP calculation skills required for capacity validation
+- Should include realistic routing data (multiple operations per item)
+- Common errors: Wrong work center, incorrect units, forgetting to multiply quantity × hours
+- May include multiple items loading the same work center in same period
+- Should account for setup time + run time where applicable
+
+**Sample Calculation Elements:**
+- Total Load (hours) = Planned Order Quantity × Standard Hours per Unit
+- If multiple items: Sum of all loads on the work center for that period
+- Setup time + (Run time per unit × Quantity) for more complex questions
+- Load must be calculated for specific time periods (week, day)
+
+---
+
+#### Prompt E2: The "Overload/Underload Diagnosis" Prompt (for DR)
+
+**Target CTT:** DR (Diagnostic Reasoning)  
+**Output:** 5 questions per session  
+**Skill Tested:** Capacity constraint diagnosis, short-term corrective actions, resource allocation decisions
+
+```
+Now, act as a production supervisor reviewing a weekly load profile. Based *only* on the concepts in **Section E: Capacity Management**, create **5 scenario-based** multiple-choice questions.
+
+**Each scenario should present a load profile for a work center that shows either a significant overload or an underload** compared to its rated capacity.
+
+The question should ask the user to identify the **most appropriate short-term action** to take (e.g., authorize overtime, subcontract, re-route to an alternate work center, pull work ahead).
+
+For each question, provide:
+- A load profile showing capacity requirements vs. available capacity
+- Context about the work center (type, capabilities, constraints)
+- Four plausible corrective actions
+- The correct answer letter
+- A rationale explaining why that action is the best choice in that specific context according to APICS principles
+```
+
+**Design Notes:**
+- Tests practical capacity management decision-making skills
+- Scenarios should provide context: criticality, lead times, skill requirements, cost implications
+- Options should all be technically feasible but vary in appropriateness
+- Correct answer considers multiple factors: cost, time, quality, risk
+- Tests understanding of capacity strategies: level loading, chase, hybrid
+
+**Common Scenarios:**
+- **Overload Options:** Overtime, subcontract, re-route, delay non-critical work, split operations
+- **Underload Options:** Pull work ahead, cross-train workers, preventive maintenance, training
+- **Constraints to Consider:** Critical path items, skill requirements, equipment limitations, cost thresholds
+- **Context Factors:** Customer commitments, quality requirements, union rules, budget constraints
+
+---
+
+### Integration Notes: Completing the Core Planning Loop
+
+**Why Sections C, D, E, and G Together?**
+
+By covering these four sections with targeted NotebookLM prompts, we create comprehensive evaluation of the entire Manufacturing Planning and Control (MPC) system:
+
+```
+┌─────────────────────────────────────────────────────────┐
+│        CORE MPC PLANNING LOOP (KB-CPIM-001)            │
+└─────────────────────────────────────────────────────────┘
+
+Section C: Master Planning (MPS/ATP/S&OP)
+    ↓
+    Drives demand at aggregate level
+    ↓
+Section D: Material Requirements Planning (MRP)
+    ↓
+    Explodes MPS into component requirements
+    ↓
+Section E: Capacity Management (CRP)
+    ↓
+    Validates material plan feasibility
+    ↓
+Section G: Inventory Management (Stock Policies)
+    ↓
+    Provides inventory rules and lot sizing for MRP
+    ↑___________________________|
+    (Feedback loop: capacity constraints influence MPS)
+```
+
+**Coverage Impact:**
+- **Complete planning cycle:** Demand → Supply → Feasibility → Execution
+- **Quantitative depth:** 40+ calculation-based questions across all four sections
+- **Strategic reasoning:** S&OP trade-offs, capacity strategies, inventory policies
+- **Professional scenarios:** Realistic manufacturing planning contexts
+
+**CTT Distribution Across C, D, E, G:**
+| CTT Type | Section C | Section D | Section E | Section G | Total |
+|----------|-----------|-----------|-----------|-----------|-------|
+| QOPT | 3 | 6 | 3 | 5 | 17 |
+| QANA | 2 | 4 | 2 | 7 | 15 |
+| QMCO | 5 | 2 | 0 | 6 | 13 |
+| DR | 0 | 4 | 5 | 7 | 16 |
+| PR | 0 | 4 | 0 | 7 | 11 |
+| **Total** | **10** | **20** | **10** | **32** | **72** |
+
+**Next Steps After Sections C & E:**
+1. Process Section B (Demand Management) for forecasting techniques
+2. Process Section F (Purchasing) for supplier management and procurement
+3. Process Section H (Execution and Control) for shop floor control and scheduling
+4. Optionally process Sections A, I, J for comprehensive coverage
 
 ---
 
