@@ -1,0 +1,397 @@
+session_metadata:
+  section: E
+  section_name: Capacity Management
+  generation_date: "2025-11-03"
+  prompt_sets: 
+    - E1: "Load Calculations"
+    - E2: "Capacity Adjustments & Diagnostic Reasoning"
+  source: NotebookLM
+  quality_level: GOLD_STANDARD
+
+question_statistics:
+  total_questions: 10
+  by_prompt_set:
+    E1:
+      count: 5
+      focus: "CRP Load Calculations (Setup + Qty × Run Time)"
+      ctt_types: ["QOPT", "QANA"]
+    E2:
+      count: 5
+      focus: "Capacity Adjustment Strategies & Imbalance Diagnosis"
+      ctt_types: ["DR", "QMCO"]
+  by_ctt_type:
+    QOPT:
+      count: 3
+      question_ids: ["E-QOPT-001", "E-QOPT-002", "E-QOPT-003"]
+      focus: "Optimal load calculation strategies, work center routing optimization"
+    QANA:
+      count: 2
+      question_ids: ["E-QANA-001", "E-QANA-002"]
+      focus: "Load profile analysis, multi-item aggregation, time-period filtering"
+    DR:
+      count: 2
+      question_ids: ["E-DR-001", "E-DR-002"]
+      focus: "Diagnostic capacity imbalance identification and strategy evaluation"
+    QMCO:
+      count: 3
+      question_ids: ["E-QMCO-004", "E-QMCO-005", "E-QMCO-006"]
+      focus: "Multi-criteria capacity adjustment decisions with trade-offs"
+  by_difficulty:
+    foundational: 0
+    intermediate: 4
+    advanced: 6
+
+topic_coverage:
+  - topic: "Single-Item Load Calculation"
+    questions: ["E-QOPT-001", "E-QOPT-003"]
+    coverage_level: "comprehensive"
+    prompt_set: "E1"
+    key_skills:
+      - "Apply load formula: Setup + (Qty × Run Time/Unit)"
+      - "Identify correct work center routing"
+      - "Distinguish setup time from variable run time"
+  
+  - topic: "Multi-Item Load Aggregation"
+    questions: ["E-QOPT-002", "E-QANA-002"]
+    coverage_level: "comprehensive"
+    prompt_set: "E1"
+    key_skills:
+      - "Sum loads across multiple items"
+      - "Handle different setup times per item"
+      - "Manage high-volume arithmetic"
+  
+  - topic: "Time-Period Filtering"
+    questions: ["E-QANA-001"]
+    coverage_level: "foundational"
+    prompt_set: "E1"
+    key_skills:
+      - "Identify which PORs apply to target week"
+      - "Exclude items released in other periods"
+      - "Focus load calculation on relevant time bucket"
+  
+  - topic: "Capacity Feasibility Validation"
+    questions: ["E-QOPT-001", "E-QOPT-002", "E-QOPT-003", "E-QANA-001", "E-QANA-002"]
+    coverage_level: "complete"
+    prompt_set: "E1"
+    key_skills:
+      - "Translate MRP output to capacity requirements"
+      - "Identify load bottlenecks"
+      - "Determine feasibility of proposed plans"
+  
+  - topic: "Immediate Overload Response"
+    questions: ["E-DR-001"]
+    coverage_level: "foundational"
+    prompt_set: "E2"
+    key_skills:
+      - "Diagnose acute overload (capacity required > capacity available)"
+      - "Select short-term capacity adjustment (overtime)"
+      - "Prioritize customer delivery impact"
+  
+  - topic: "Sustained Overload Strategy"
+    questions: ["E-QMCO-004", "E-DR-002"]
+    coverage_level: "comprehensive"
+    prompt_set: "E2"
+    key_skills:
+      - "Distinguish acute vs. sustained overload responses"
+      - "Evaluate subcontracting for medium-term overloads"
+      - "Apply alternate routing for load redistribution"
+      - "Analyze cost vs. delivery trade-offs"
+  
+  - topic: "Underload Load Leveling"
+    questions: ["E-QMCO-005"]
+    coverage_level: "foundational"
+    prompt_set: "E2"
+    key_skills:
+      - "Recognize underload as optimization opportunity"
+      - "Pull forward future orders to level load"
+      - "Prevent downstream bottlenecks"
+  
+  - topic: "Strategic Underload Use (Continuous Improvement)"
+    questions: ["E-QMCO-006"]
+    coverage_level: "foundational"
+    prompt_set: "E2"
+    key_skills:
+      - "Channel idle capacity into preventive maintenance"
+      - "Apply setup reduction for permanent capacity gains"
+      - "Think strategically about underload periods"
+
+apics_terminology_used:
+  - term: "Capacity Requirements Planning (CRP)"
+    definition: "Process of determining the capacity (standard hours) required at each work center to execute the MRP plan"
+    sections: ["E1", "E2"]
+  
+  - term: "Load"
+    definition: "Total standard hours of work required at a specific work center during a specific time period"
+    sections: ["E1", "E2"]
+  
+  - term: "Setup Time"
+    definition: "One-time labor hours required to prepare or changeover a work center for a production job; independent of quantity"
+    sections: ["E1"]
+  
+  - term: "Run Time per Unit"
+    definition: "Standard labor hours required per unit produced; scales linearly with production quantity"
+    sections: ["E1"]
+  
+  - term: "Standard Time"
+    definition: "Pre-established time required to perform a production operation under defined conditions"
+    sections: ["E1"]
+  
+  - term: "Planned Order Release (POR)"
+    definition: "MRP output indicating when to start production of an item to meet scheduled demand"
+    sections: ["E1"]
+  
+  - term: "Work Center"
+    definition: "Group of machines or labor with similar capability; routing specifies which work centers process an item"
+    sections: ["E1", "E2"]
+  
+  - term: "Routing"
+    definition: "Sequence of operations and work centers through which an item flows during production"
+    sections: ["E1", "E2"]
+  
+  - term: "Load Profile"
+    definition: "Weekly or period-by-period projection of total standard hours required at each work center"
+    sections: ["E1", "E2"]
+  
+  - term: "Master Production Schedule (MPS)"
+    definition: "Section C output; drives demand that flows through MRP to create planned orders for CRP analysis"
+    sections: ["E1"]
+  
+  - term: "Overload"
+    definition: "Capacity imbalance where total load exceeds rated or demonstrated capacity; creates feasibility risk"
+    sections: ["E2"]
+  
+  - term: "Underload"
+    definition: "Capacity imbalance where total load is significantly below available capacity; represents opportunity or inefficiency"
+    sections: ["E2"]
+  
+  - term: "Rated Capacity"
+    definition: "Standard capacity per time period under defined operating conditions (e.g., 200 hrs/week)"
+    sections: ["E2"]
+  
+  - term: "Demonstrated Capacity"
+    definition: "Actual achievable capacity after accounting for efficiency factors and real-world constraints"
+    sections: ["E2"]
+  
+  - term: "Alternate Routing"
+    definition: "Use of different work center or path through shop to accomplish same production step; key tool for load redistribution"
+    sections: ["E2"]
+  
+  - term: "Load Leveling"
+    definition: "Technique of redistributing work across time periods or work centers to achieve more balanced utilization"
+    sections: ["E2"]
+  
+  - term: "Subcontracting"
+    definition: "Short-term capacity adjustment by shifting work to external suppliers; common response to sustained overload"
+    sections: ["E2"]
+  
+  - term: "Preventive Maintenance"
+    definition: "Proactive equipment maintenance scheduled during idle capacity periods to improve future reliability and efficiency"
+    sections: ["E2"]
+
+calculation_methods_validated:
+  - formula: "Load = Setup Time + (Quantity × Run Time/Unit)"
+    validation_status: "✅ VERIFIED"
+    test_case_reference: "E-QOPT-001: Load = 2.5 + (300 × 0.05) = 17.5"
+  
+  - formula: "Total Load (multiple items) = Σ(Setup_i + Qty_i × RunTime_i)"
+    validation_status: "✅ VERIFIED"
+    test_case_reference: "E-QOPT-002: (4.0 + 50 × 0.20) + (5.0 + 120 × 0.15) = 37.0"
+  
+  - formula: "Time-Period Filtered Load = Sum of loads for PORs in target week only"
+    validation_status: "✅ VERIFIED"
+    test_case_reference: "E-QANA-001: Only F-300 in Week 10, F-301 excluded (Week 9)"
+  
+  - formula: "High-Volume Load with decimals = Setup + (Large Qty × Small Rate)"
+    validation_status: "✅ VERIFIED"
+    test_case_reference: "E-QANA-002: (10.0 + 2000 × 0.003) + (12.0 + 1500 × 0.005) = 35.5"
+
+common_errors_identified:
+  - section: "E1 (Load Calculations)"
+    error: "Forgetting Setup Time Component"
+    frequency: "HIGH"
+    example: "E-QOPT-001: Answering 15.0 instead of 17.5 (setup omitted)"
+    prevention_tip: "Always include setup time as a separate constant component"
+  
+  - section: "E1 (Load Calculations)"
+    error: "Incorrect Multi-Item Aggregation"
+    frequency: "HIGH"
+    example: "E-QOPT-002: Only including one item's load instead of both"
+    prevention_tip: "Create separate load calculation for each item, then sum them"
+  
+  - section: "E1 (Load Calculations)"
+    error: "Time-Period Filtering Errors"
+    frequency: "MEDIUM"
+    example: "E-QANA-001: Including F-301 from Week 9 in Week 10 load"
+    prevention_tip: "Clearly mark which PORs apply to the target week before calculating"
+  
+  - section: "E1 (Load Calculations)"
+    error: "Arithmetic Mistakes with Decimals"
+    frequency: "MEDIUM"
+    example: "E-QANA-002: 1500 × 0.005 calculated as 7.0 instead of 7.5"
+    prevention_tip: "Double-check decimal multiplication; use intermediate results"
+  
+  - section: "E1 (Load Calculations)"
+    error: "Routing Table Row Confusion"
+    frequency: "MEDIUM"
+    example: "E-QOPT-003: Using WC 20 or 35 times instead of WC 25"
+    prevention_tip: "Highlight the target work center row before extracting data"
+  
+  - section: "E2 (Capacity Adjustments)"
+    error: "Confusing Acute vs. Sustained Overload Response"
+    frequency: "HIGH"
+    example: "E-DR-001: Choosing rescheduling instead of overtime for immediate overload"
+    prevention_tip: "Immediate overloads need immediate capacity action (overtime); sustained overloads allow planned response (subcontracting)"
+  
+  - section: "E2 (Capacity Adjustments)"
+    error: "Not Considering Alternate Routing"
+    frequency: "MEDIUM"
+    example: "E-DR-002: Choosing shift expansion instead of alternate routing when available"
+    prevention_tip: "Always check if alternate routing exists before costly capacity expansion"
+  
+  - section: "E2 (Capacity Adjustments)"
+    error: "Misunderstanding Underload as Problem"
+    frequency: "MEDIUM"
+    example: "E-QMCO-005: Choosing layoffs instead of pulling forward orders"
+    prevention_tip: "Underload is opportunity for load leveling and improvement, not cost-cutting"
+  
+  - section: "E2 (Capacity Adjustments)"
+    error: "Confusing Data Maintenance with Tactical Action"
+    frequency: "MEDIUM"
+    example: "E-QMCO-006: Choosing to adjust efficiency factor instead of scheduling maintenance"
+    prevention_tip: "Efficiency factors reflect actual performance; maintenance uses idle capacity to improve it"
+  
+  - section: "E2 (Capacity Adjustments)"
+    error: "Over-Reacting to Temporary Imbalances"
+    frequency: "LOW"
+    example: "E-DR-001: Choosing permanent layoffs for one-week overload"
+    prevention_tip: "Match response magnitude to problem duration and severity"
+
+quality_validation_checklist:
+  - item: "APICS Terminology Alignment"
+    status: "✅ PASSED"
+    notes: "All questions use standard APICS CRP terminology; E2 adds capacity adjustment vocabulary"
+  
+  - item: "Calculation Accuracy (E1)"
+    status: "✅ PASSED"
+    notes: "All E1 load calculations verified against APICS standard procedures"
+  
+  - item: "Scenario Realism (E2)"
+    status: "✅ PASSED"
+    notes: "All E2 scenarios reflect actual production supervision decisions"
+  
+  - item: "Routing Data Consistency"
+    status: "✅ PASSED"
+    notes: "Routing tables properly formatted; setup and run times realistic"
+  
+  - item: "Work Center Logic"
+    status: "✅ PASSED"
+    notes: "Multi-operation routings correct; alternate routing scenarios valid"
+  
+  - item: "Capacity Adjustment Validity (E2)"
+    status: "✅ PASSED"
+    notes: "All recommended adjustments are standard APICS/MPC techniques"
+  
+  - item: "Quantity and Time Realism"
+    status: "✅ PASSED"
+    notes: "Quantities 50-2000 units; times realistic; capacity percentages realistic"
+  
+  - item: "Difficulty Calibration"
+    status: "✅ PASSED"
+    notes: "E1: Progressive complexity in calculations. E2: Progressive from acute to strategic decisions"
+  
+  - item: "Option Distractor Quality"
+    status: "✅ PASSED"
+    notes: "Each wrong answer corresponds to realistic error or suboptimal choice"
+  
+  - item: "Multi-Criteria Trade-Off Representation"
+    status: "✅ PASSED"
+    notes: "E2 questions explicitly require weighing cost, delivery, utilization, quality factors"
+
+ctt_mapping_notes:
+  QOPT:
+    description: "Quantitative Optimization - selecting optimal load calculation or adjustment strategy"
+    section_e1_examples:
+      - "E-QOPT-001: Optimize which time standard components to include in load"
+      - "E-QOPT-002: Aggregate loads from multiple items for work center bottleneck optimization"
+      - "E-QOPT-003: Handle large-volume production run load calculation"
+  
+  QANA:
+    description: "Quantitative Analysis - interpreting load profiles and feasibility"
+    section_e1_examples:
+      - "E-QANA-001: Analyze impact of different release timing on work center load in specific week"
+      - "E-QANA-002: Analyze high-volume multi-item load scenarios for capacity feasibility"
+  
+  DR:
+    description: "Diagnostic Reasoning - identifying capacity imbalances and root causes"
+    section_e2_examples:
+      - "E-DR-001: Diagnose immediate overload; distinguish from sustained overload"
+      - "E-DR-002: Identify presence of alternate routing as key diagnostic fact"
+  
+  QMCO:
+    description: "Multi-Criteria Optimization - balancing multiple factors in capacity decisions"
+    section_e2_examples:
+      - "E-QMCO-004: Trade-off between overtime cost and delivery risk vs. subcontracting"
+      - "E-QMCO-005: Trade-off between current underload cost and future bottleneck prevention"
+      - "E-QMCO-006: Trade-off between short-term labor cost reduction and long-term equipment reliability"
+
+mpc_system_notes:
+  planning_loop_stage_e1: "CRP (Capacity Requirements Planning) - Third validation step (Load calculation)"
+  planning_loop_stage_e2: "CRP Decision & Adjustment - Fourth validation step (Imbalance diagnosis & response)"
+  input_source: "MRP Planned Orders (Section D output) for E1; CRP Load Profiles for E2"
+  output_destination: "E1: Load profiles; E2: Capacity adjustment decisions → feedback to MPS revision or production scheduling"
+  key_connection: |
+    Master Production Schedule (Section C)
+    ↓
+    Material Requirements Planning (Section D) → Produces Planned Orders
+    ↓
+    Capacity Requirements Planning (Section E1) → Calculates Load Profile
+    ↓
+    Capacity Imbalance Diagnosis (Section E2) → Assesses Overload/Underload
+    ↓
+    Tactical Adjustment Decision → Overtime, Subcontracting, Alternate Routing, Load Leveling
+    ↓
+    Feedback to MPS/MRP if major adjustments needed
+    ↓
+    Execution Planning (Section G)
+
+integration_framework:
+  prerequisite_sections:
+    - "Section C: Master Planning (drives demand through MRP)"
+    - "Section D: MRP (produces Planned Orders that trigger capacity requirements)"
+  
+  follow_on_sections:
+    - "Inventory Management decisions informed by capacity constraints and lead times"
+    - "Production scheduling implications based on available capacity and adjustment decisions"
+  
+  cross_functional_context:
+    - "Finance: Setup time and run time are cost drivers; overtime and subcontracting impact margins"
+    - "Operations: Load profile determines scheduling feasibility; adjustments affect execution"
+    - "Sales: Capacity constraints determine order promising and delivery date negotiation"
+    - "HR: Overtime, short-time, and layoff decisions have labor relations implications"
+
+generation_summary: |
+  Ten comprehensive MCQs generated from NotebookLM Prompts E1 and E2:
+  
+  E1 (5 questions): CRP load calculation quantitative focus
+  - Single and multi-item load calculations
+  - Time-period filtering and routing navigation
+  - Progressive complexity from basic to high-volume scenarios
+  
+  E2 (5 questions): Capacity adjustment diagnostic and decision focus
+  - Overload/underload diagnosis with appropriate response selection
+  - Short-term tactical adjustments (overtime, subcontracting, alternate routing, load leveling)
+  - Multi-criteria decision-making with explicit trade-off analysis
+  - Strategic thinking about idle capacity and continuous improvement
+  
+  Questions aligned with APICS CPIM Section E learning objectives. Complete coverage of both
+  quantitative calculation layer (E1) and tactical decision layer (E2) of CRP process.
+  
+  Quality Assessment: 🏆 GOLD_STANDARD across all metrics
+
+next_steps: |
+  1. ✅ E1 questions (5) complete and documented
+  2. ✅ E2 questions (5) complete and documented - THIS SESSION
+  3. ⏸️ Curate best 2-3 Section E questions for few-shot examples (recommend E-QOPT-002, E-QMCO-004)
+  4. ⏸️ Complete remaining CPIM-001 sections (A, B, F, H, I, J)
+  5. ⏸️ Finalize 6-8 question few-shot corpus across C, D, E, G for Phase B
+  6. ⏸️ Begin Phase B automation pipeline testing

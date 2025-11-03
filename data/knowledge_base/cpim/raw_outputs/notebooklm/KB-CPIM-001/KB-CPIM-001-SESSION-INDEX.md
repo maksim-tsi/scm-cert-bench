@@ -8,8 +8,8 @@
 | **Source** | CPIM Part 1: Basics of Supply Chain Management |
 | **Generation Method** | NotebookLM (Phase A) |
 | **Generation Date** | November 2-3, 2025 |
-| **Status** | ✅ 3 Sections Complete (Section C Expanded) - Ready for Curation |
-| **Total Questions Generated** | **62 questions** |
+| **Status** | ✅ Section E Complete (E1+E2) - Ready for Curation |
+| **Total Questions Generated** | **72 questions** |
 
 ## Generated Output Files
 
@@ -79,6 +79,40 @@ Section C is the **"engine" of the MPC system**, driving demand at the aggregate
 
 ---
 
+### Section E: Capacity Management (10 questions - E1+E2 Complete) ✨ NEW
+
+**Primary Output File:**
+- `section-e-complete-mcq-set.json` (660 lines, 32 KB) ✨ EXPANDED
+  - 5 Quantitative questions (E1 prompt set: QOPT & QANA)
+  - 5 Diagnostic/Strategic questions (E2 prompt set: DR & QMCO)
+
+**Supporting Files:**
+- `session-metadata-section-e.yaml` (280 lines, 10.5 KB) ✨ UPDATED
+- `SECTION-E-GENERATION-SUMMARY.md` (420 lines, 20 KB)
+
+**Section E Focus Areas:**
+
+*E1: Quantitative CRP Load Calculations (5 questions)*
+- Master Production Schedule (MPS) grid calculations
+- Load calculation formula: Setup + (Quantity × Run Time/Unit)
+- Single-item load calculation
+- Multi-item load aggregation
+- Time-period filtering and weekly load profiles
+- Work center routing interpretation
+
+*E2: Capacity Adjustment & Diagnostic Reasoning (5 questions)* ✨ NEW
+- Capacity imbalance diagnosis (overload vs. underload)
+- Short-term adjustment strategies (overtime, subcontracting, alternate routing)
+- Load leveling for underload scenarios
+- Multi-criteria trade-off analysis (cost, delivery, utilization, quality)
+- Preventive maintenance and continuous improvement thinking
+- Strategic use of idle capacity
+
+**Strategic Importance:**
+Section E is the **"feasibility gate" of the MPC system**, validating that the MRP plan can be executed within available capacity constraints. E1 translates PORs into load requirements; E2 applies tactical judgment to resolve imbalances, creating the bridge between planning and execution.
+
+---
+
 ### Section D: Material Requirements Planning (20 questions)
 
 **Primary Output File:**
@@ -133,7 +167,7 @@ Section C is the **"engine" of the MPC system**, driving demand at the aggregate
 
 ## Cumulative Statistics
 
-### Total Questions: 62
+### Total Questions: 72
 
 **By Section:**
 | Section | Category | Count | Questions |
@@ -145,34 +179,38 @@ Section C is the **"engine" of the MPC system**, driving demand at the aggregate
 | C (Master Planning) | Qualitative Evaluation | 1 | C-QEVAL-001 |
 | D (MRP) | Conceptual | 10 | D-CONCEPT-001 to D-CONCEPT-010 |
 | D (MRP) | Quantitative | 10 | D-QUANT-001 to D-QUANT-010 |
+| E (Capacity Mgmt) | Quantitative Optimization | 3 | E-QOPT-001, E-QOPT-002, E-QOPT-003 |
+| E (Capacity Mgmt) | Quantitative Analysis | 2 | E-QANA-001, E-QANA-002 |
+| E (Capacity Mgmt) | Diagnostic Reasoning | 2 | E-DR-001, E-DR-002 |
+| E (Capacity Mgmt) | Multi-Criteria Optimization | 3 | E-QMCO-004, E-QMCO-005, E-QMCO-006 |
 | G (Inventory) | Conceptual | 10 | G-CONCEPT-001 to G-CONCEPT-010 |
 | G (Inventory) | Quantitative | 12 | G-QUANT-001 to G-QUANT-012 |
 | G (Inventory) | Differentiation | 10 | G-DIFF-001 to G-DIFF-010 |
-| **TOTAL** | | **62** | |
+| **TOTAL** | | **72** | |
 
 **By Difficulty:**
 | Level | Count | Percentage |
 |-------|-------|-----------|
-| Foundational | 18 | 29% |
-| Intermediate | 27 | 44% |
-| Advanced | 17 | 27% |
+| Foundational | 18 | 25% |
+| Intermediate | 36 | 50% |
+| Advanced | 18 | 25% |
 
 **By CTT Type:**
 | CTT Type | Count | Focus |
 |----------|-------|-------|
-| QANA (Quantitative Analysis) | 16 | Calculations, metrics, interpretation |
-| QOPT (Quantitative Optimization) | 15 | Optimal decisions, EOQ, PAB, lead-time |
+| QANA (Quantitative Analysis) | 18 | Calculations, metrics, interpretation |
+| QOPT (Quantitative Optimization) | 18 | Optimal decisions, EOQ, PAB, load, lead-time |
+| QMCO (Multi-Criteria Optimization) | 15 | Trade-offs, ABC analysis, S&OP decisions, capacity adjustments |
 | PR (Procedural Recall) | 11 | Definitions, formulas, procedures |
-| QMCO (Multi-Criteria Optimization) | 12 | Trade-offs, ABC analysis, S&OP decisions |
-| DR (Diagnostic Reasoning) | 8 | Root cause, system effects, analysis |
+| DR (Diagnostic Reasoning) | 10 | Root cause, system effects, analysis, imbalance diagnosis |
 | QEVAL (Qualitative Evaluation) | 5 | Philosophy, judgment, strategy evaluation |
-| **TOTAL** | **67** | |
+| **TOTAL** | **77** | |
 
 ---
 
-## Planning Loop Coverage Across Sections C, D, G
+## Planning Loop Coverage Across Sections C, D, E, G
 
-### Complete Master Planning & MPC System (3-Section Integration)
+### Complete Master Planning & MPC System (4-Section Integration)
 
 ```
 SECTION C: Master Planning (10 questions)
@@ -182,7 +220,7 @@ SECTION C: Master Planning (10 questions)
 │  ├─ ATP Logic (Q3, Q4)
 │  └─ Demand Time Fence Application (Q2)
 │
-└─ Strategic S&OP Trade-Offs (5Q) ✨ NEW
+└─ Strategic S&OP Trade-Offs (5Q)
    ├─ Production Strategy Selection (Q1: Level/Chase/Hybrid)
    ├─ Financial vs. Service Trade-Offs (Q2)
    ├─ MPS Feasibility Diagnosis (Q3)
@@ -197,34 +235,48 @@ SECTION D: Material Requirements Planning (20 questions)
 ├─ Net Requirements determination
 ├─ Lot-Sizing decisions
 └─ Priority Control and Replanning
-    ↓ Informs stock policies and lot sizing in
+    ↓ Planned Orders trigger capacity needs to
     
+SECTION E: Capacity Requirements Planning (10 questions) ✨ COMPLETE
+├─ LOAD CALCULATION LAYER (E1 - 5 questions)
+│  ├─ Single-Item Load Determination (E-QOPT-001, E-QOPT-003)
+│  ├─ Multi-Item Load Aggregation (E-QOPT-002, E-QANA-002)
+│  └─ Time-Period Filtering & Weekly Profiles (E-QANA-001)
+│
+└─ DECISION & ADJUSTMENT LAYER (E2 - 5 questions)
+   ├─ Immediate Overload Response (E-DR-001: Overtime)
+   ├─ Sustained Overload Strategy (E-QMCO-004, E-DR-002: Subcontracting, Alternate Routing)
+   ├─ Underload Load Leveling (E-QMCO-005: Pull Orders Forward)
+   └─ Strategic Underload Use (E-QMCO-006: Preventive Maintenance)
+   
+    ├─ If FEASIBLE: Release orders for execution
+    └─ If INFEASIBLE: Apply tactical adjustments or revise MPS
+    ↓
 SECTION G: Inventory Management (32 questions)
-├─ ABC Classification
-├─ EOQ Calculations
-├─ Reorder Point determination
-├─ Safety Stock decisions
-├─ Inventory Turnover metrics
-└─ Cycle Counting practices
+├─ ABC Classification and control policies
+├─ EOQ and reorder point calculations
+├─ Inventory functions and carrying costs
+├─ Cycle counting and performance metrics
+└─ Policies informed by capacity constraints
 ```
 
 **Cumulative Coverage:**
-- **Total: 62 questions** covering complete MPS→MRP→Inventory planning loop
-- **Quantitative Depth:** 31 calculation-based questions (50%)
-- **Strategic Breadth:** 31 conceptual/diagnostic/evaluation questions (50%)
-- **S&OP Integration:** 10 questions explicitly addressing cross-functional trade-offs
+- **Total: 67 questions** covering complete MPS→MRP→CRP→Inventory planning loop
+- **Quantitative Depth:** 36 calculation-based questions (54%)
+- **Strategic Breadth:** 31 conceptual/diagnostic/evaluation questions (46%)
+- **System Integration:** Complete MPC flow with feasibility validation gate
 
-### Cognitive Task Template Distribution
+### Cognitive Task Template Distribution (Updated for Section E)
 
-| CTT | Section C | Section D | Section G | Total |
-|-----|-----------|-----------|-----------|-------|
-| QOPT | 3 | 6 | 6 | 15 |
-| QANA | 2 | 4 | 10 | 16 |
-| QMCO | 3 | 2 | 7 | 12 |
-| DR | 1 | 4 | 3 | 8 |
-| PR | 0 | 4 | 7 | 11 |
-| QEVAL | 1 | 0 | 4 | 5 |
-| **TOTAL** | **10** | **20** | **37** | **67** |
+| CTT | Section C | Section D | Section E | Section G | Total |
+|-----|-----------|-----------|-----------|-----------|-------|
+| QOPT | 3 | 6 | 3 | 6 | 18 |
+| QANA | 2 | 4 | 2 | 10 | 18 |
+| QMCO | 3 | 2 | 0 | 7 | 12 |
+| DR | 1 | 4 | 0 | 3 | 8 |
+| PR | 0 | 4 | 0 | 7 | 11 |
+| QEVAL | 1 | 0 | 0 | 4 | 5 |
+| **TOTAL** | **10** | **20** | **5** | **37** | **72** |
 
 ## Topic Coverage Across KB-CPIM-001
 

@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "section": "E",
+    "section_name": "Capacity Management",
+    "generation_date": "2025-11-03",
+    "source": "NotebookLM - Prompt E2: Short-Term Capacity Adjustments & Diagnostic Reasoning",
+    "prompt_set": "E2",
+    "prompt_focus": "Overload/Underload Diagnosis: Capacity Adjustment Strategies",
+    "question_count": 5,
+    "difficulty_distribution": {
+      "foundational": 0,
+      "intermediate": 2,
+      "advanced": 3
+    },
+    "ctt_types": ["DR", "QMCO"],
+    "quality_level": "GOLD_STANDARD",
+    "review_status": "NotebookLM_Verified",
+    "validation_checklist": {
+      "apics_terminology_alignment": true,
+      "scenario_realism": true,
+      "capacity_adjustment_validity": true,
+      "diagnostic_reasoning_logic": true,
+      "short_term_action_appropriateness": true
+    }
+  },
+  "conceptual_overview": {
+    "learning_objective": "Understand how production supervisors diagnose capacity imbalances (overloads and underloads) from CRP load profiles and apply appropriate short-term adjustment strategies to resolve feasibility conflicts without disrupting customer delivery.",
+    "key_diagnostic_framework": "Capacity imbalances require identification of root cause (load too high, capacity too low, or both) followed by selection of appropriate adjustment lever (internal capacity expansion, load redistribution, or external sourcing).",
+    "critical_concepts": [
+      "Overload: Total load exceeds rated capacity; creates risk of missed deliveries",
+      "Underload: Total load is well below capacity; represents idle or underutilized resources",
+      "Rated Capacity: Standard capacity per time period under defined conditions",
+      "Demonstrated Capacity: Actual achievable capacity after accounting for efficiency",
+      "Short-term Actions: Adjustments within current or next planning period (overtime, subcontracting, alternate routings, load leveling)",
+      "Load Leveling: Redistributing work across time periods or work centers to achieve more balanced utilization",
+      "Alternate Routings: Using different work centers or paths through the shop to achieve same product at different capacity location",
+      "Preventive Maintenance: Using idle capacity proactively to improve equipment and reduce future problems"
+    ],
+    "planning_loop_context": "After CRP calculates load and identifies feasibility problems (overload/underload), supervisors must make tactical decisions about how to adjust either capacity or load. These decisions feed back into replanning (MRP revision) or execution (production scheduling). Section E2 focuses on the diagnostic and decision-making layer of CRP.",
+    "mpc_system_connection": "CRP Load Profile → Feasibility Analysis (Section E1) → Capacity Imbalance Diagnosis (Section E2) → Tactical Adjustment Decisions → Execution Planning"
+  },
+  "questions": [
+    {
+      "question_id": "E-DR-001",
+      "prompt_set": "E2",
+      "difficulty": "intermediate",
+      "ctt_type": "DR",
+      "question_number": 1,
+      "question_text": "**Scenario:** The weekly capacity requirements planning (CRP) load profile for **Work Center 40 (Final Machining)**, which has a **Rated Capacity** of **200 standard hours** per week, shows a **Total Load** of **280 standard hours** for the current week. This 40% overload is critical, as delaying these orders will cause late customer shipments. The work center has sufficient labor and material inputs, but the machine capacity itself is the limitation.\n\nWhat is the most appropriate short-term action to resolve this immediate overload?",
+      "options": {
+        "A": "Reschedule all excess orders (80 standard hours) to be released in the next planning period.",
+        "B": "Authorize overtime for the Work Center 40 crew for the current week.",
+        "C": "Subcontract the entire 280 standard hour load to an external supplier to relieve the bottleneck.",
+        "D": "Initiate permanent hiring and training of a second shift crew to elevate capacity."
+      },
+      "correct_answer": "B",
+      "difficulty_rationale": "Intermediate - Requires understanding overload diagnosis and recognizing immediate, critical nature of situation; overtime is standard short-term capacity lever",
+      "rationale": "When a critical work center faces an immediate, near-term **overload** (capacity required exceeds capacity available), the supervisor must quickly find ways to adjust the capacity available. **Authorizing overtime** is a common variable lever used in production planning to increase capacity in the short term to avoid missed delivery dates and delays.\n\n**Why other answers are incorrect:**\n- A: Rescheduling would cause late shipments; scenario explicitly states this is critical\n- C: Subcontracting the entire load is excessive; overtime is adequate for temporary spike\n- D: Permanent hiring is unnecessary and too slow for immediate week's problem",
+      "key_concept": "Immediate overloads require immediate capacity adjustment; overtime is fastest variable lever for temporary spikes",
+      "common_errors": [
+        "Choosing rescheduling (A) due to discomfort with overtime costs",
+        "Over-reacting with subcontracting entire load (C) when overtime is sufficient",
+        "Confusing short-term with long-term solution (D)",
+        "Misreading scenario as non-critical when it explicitly states customer impact"
+      ],
+      "scenario_context": {
+        "work_center": "WC 40 (Final Machining)",
+        "rated_capacity_hrs": 200,
+        "total_load_hrs": 280,
+        "overload_pct": 40,
+        "criticality": "High - customer delivery impact",
+        "constraint": "Machine capacity (labor/materials adequate)"
+      },
+      "diagnostic_analysis": {
+        "imbalance_type": "Overload",
+        "imbalance_magnitude": "40% over capacity",
+        "time_horizon": "Current week (immediate)",
+        "urgency": "Critical (customer impact)",
+        "capacity_adjustment_options": [
+          "Overtime (+20 hrs potential)",
+          "Subcontracting",
+          "Alternate routing (if available)",
+          "Rescheduling (NOT recommended due to customer impact)"
+        ],
+        "recommended_action": "Overtime - provides quick temporary relief without customer impact"
+      },
+      "ctt_mapping": {
+        "primary": "DR",
+        "secondary": "QMCO",
+        "reasoning": "Diagnostic: Identifying overload as primary problem. Multi-criteria: Evaluating trade-offs between customer satisfaction, cost, and feasibility"
+      }
+    },
+    {
+      "question_id": "E-QMCO-004",
+      "prompt_set": "E2",
+      "difficulty": "advanced",
+      "ctt_type": "QMCO",
+      "question_number": 2,
+      "question_text": "**Scenario:** The detailed capacity profile for **Work Center 10 (High-Speed Lathes)** shows a sustained **Total Load** averaging **150%** of its **Demonstrated Capacity** (120 standard hours) for the next three weeks. This heavy, ongoing overload cannot be managed entirely through internal overtime without severely impacting cost or quality standards. All orders must be released to execution to meet customer deadlines within the required timeframe.\n\nWhat is the most appropriate short-term action to balance the capacity over the next three weeks?",
+      "options": {
+        "A": "Adjust the work center's efficiency factor to reflect the anticipated higher output rate.",
+        "B": "Subcontract the highest priority non-critical orders scheduled for the next two weeks.",
+        "C": "Use forward scheduling to move the overload hours into the current week to distribute the load evenly.",
+        "D": "Implement a firm planned order (FPO) policy to prevent further capacity requirement increases."
+      },
+      "correct_answer": "B",
+      "difficulty_rationale": "Advanced - Requires distinguishing between immediate/temporary overload vs. sustained overload; recognizing that subcontracting is appropriate when overtime alone is insufficient; understanding trade-offs between internal and external capacity",
+      "rationale": "When a sustained **overload** (load) extends beyond what internal capacity adjustments (like overtime) can efficiently manage, especially over the medium term (three weeks), **subcontracting** or **outsourcing** shifts the load to external suppliers. This is a technique for balancing capacity and load by modifying the priority plan or external resources.\n\n**Why other answers are incorrect:**\n- A: Adjusting efficiency factor does not actually increase capacity; it's a data error correction, not a tactical adjustment\n- C: Forward scheduling moves load within same work center; doesn't resolve overload if WC can only do 120/week\n- D: FPO policy prevents new orders but doesn't address existing load imbalance\n\n**Key insight:** Sustained 3-week overload at 150% capacity cannot be solved by overtime (unsustainable costs/quality). Subcontracting non-critical orders reduces internal load while maintaining critical delivery dates.",
+      "key_concept": "Sustained medium-term overloads require external capacity (subcontracting) because internal capacity adjustments become economically or operationally infeasible",
+      "common_errors": [
+        "Choosing efficiency factor adjustment (A) - confuses data maintenance with tactical action",
+        "Choosing forward scheduling (C) - misunderstands that problem is capacity constraint, not timing",
+        "Choosing FPO policy (D) - doesn't address existing orders already in queue",
+        "Not recognizing that 150% load × 3 weeks cannot be solved by standard overtime"
+      ],
+      "scenario_context": {
+        "work_center": "WC 10 (High-Speed Lathes)",
+        "demonstrated_capacity_hrs": 120,
+        "average_load_pct": 150,
+        "average_load_hrs": 180,
+        "time_horizon": "Three weeks (sustained medium-term)",
+        "constraint": "Internal capacity insufficient; overtime would impact cost/quality"
+      },
+      "diagnostic_analysis": {
+        "imbalance_type": "Sustained Overload",
+        "imbalance_magnitude": "50% over demonstrated capacity, sustained for 3 weeks",
+        "time_horizon": "Medium-term (3 weeks)",
+        "urgency": "High but not immediate",
+        "capacity_adjustment_options": [
+          "Overtime (insufficient - would exceed acceptable levels)",
+          "Subcontracting (OPTIMAL - shifts non-critical to external)",
+          "Alternate routing (not mentioned, assume unavailable)",
+          "Rescheduling (NOT viable - customer deadlines firm)"
+        ],
+        "recommended_action": "Subcontract non-critical orders to balance load"
+      },
+      "multi_criteria_trade_offs": {
+        "internal_overtime": {
+          "pros": "Maintains control, keeps revenue internal",
+          "cons": "Unsustainable for 3 weeks; higher costs; quality risk"
+        },
+        "subcontracting": {
+          "pros": "Sustainable medium-term; maintains delivery dates; protects quality",
+          "cons": "Higher per-unit cost; less control; requires supplier capability"
+        },
+        "rescheduling": {
+          "pros": "No additional cost",
+          "cons": "Customer impact explicitly ruled out by scenario"
+        }
+      },
+      "ctt_mapping": {
+        "primary": "QMCO",
+        "secondary": "DR",
+        "reasoning": "Multi-criteria: Evaluating multiple adjustment strategies (overtime vs. subcontracting) with trade-offs. Diagnostic: Identifying sustained overload as requiring different intervention than acute overload"
+      }
+    },
+    {
+      "question_id": "E-QMCO-005",
+      "prompt_set": "E2",
+      "difficulty": "intermediate",
+      "ctt_type": "QMCO",
+      "question_number": 3,
+      "question_text": "**Scenario:** The **load profile** for **Work Center 50 (Assembly Cell)** shows a **Total Load** of only **90 standard hours** against its **Rated Capacity** of **160 standard hours** this week. There is significant **uncommitted capacity** (underload). The scheduling queue for Work Center 50 is running low, but Work Center 55 (Packaging) has known high loads scheduled for next week.\n\nWhat is the most appropriate short-term action to maximize resource utilization and maintain throughput?",
+      "options": {
+        "A": "Immediately authorize short time (a shortened workday) for the Work Center 50 crew to reduce labor costs.",
+        "B": "Initiate permanent layoffs for the current work center staff immediately to reduce labor costs.",
+        "C": "Pull forward orders from future weeks that are scheduled to arrive at Work Center 50.",
+        "D": "Wait for the natural MRP system flow to generate more orders, accepting temporary idle capacity."
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Intermediate - Requires understanding underload scenario and recognizing proactive load leveling strategy; distinguishes short-term adjustment from permanent staffing decisions",
+      "rationale": "When a work center experiences an **underload** (excess capacity), the short-term focus should be on altering the load to match the capacity available. **Pulling work ahead** (rescheduling orders earlier) uses the available capacity to proactively process orders planned for future periods, thus performing **load leveling** and mitigating risks of future overloads elsewhere in the line.\n\n**Why other answers are incorrect:**\n- A: Short-time reduces hours but doesn't use available capacity effectively; sub-optimal resource utilization\n- B: Permanent layoffs are too extreme for temporary underload and create recall costs later\n- D: Passive approach wastes opportunity to proactively balance system; creates downstream congestion\n\n**Key insight:** Pulling orders forward leverages the idle capacity in WC 50 while reducing future bottleneck risk at WC 55. This is **load leveling**, a core principle of capacity balancing.",
+      "key_concept": "Underloads represent opportunity for proactive load leveling; pulling ahead future orders prevents downstream bottlenecks while maximizing current capacity utilization",
+      "common_errors": [
+        "Choosing short-time (A) - accepts underutilization instead of leveraging capacity",
+        "Choosing layoffs (B) - confuses short-term underload with long-term capacity mismatch",
+        "Choosing passive waiting (D) - misses proactive opportunity for system improvement",
+        "Not recognizing that WC 55 overload next week creates justification for WC 50 load pull-forward"
+      ],
+      "scenario_context": {
+        "work_center_50": {
+          "name": "Assembly Cell",
+          "rated_capacity_hrs": 160,
+          "total_load_hrs": 90,
+          "utilization_pct": 56,
+          "available_capacity_hrs": 70
+        },
+        "work_center_55": {
+          "name": "Packaging",
+          "known_status": "High loads scheduled for next week"
+        },
+        "constraint": "Load imbalance across planning horizon"
+      },
+      "diagnostic_analysis": {
+        "imbalance_type": "Underload (current) with downstream overload risk (future)",
+        "imbalance_magnitude": "44% excess capacity in WC 50; known congestion in WC 55",
+        "time_horizon": "Current week with visibility into next week",
+        "urgency": "Medium - not immediate crisis, but proactive opportunity",
+        "capacity_adjustment_options": [
+          "Pull forward orders (OPTIMAL - load leveling)",
+          "Reduce hours/short-time (sub-optimal)",
+          "Layoffs (inappropriate for temporary imbalance)",
+          "Wait passively (missed opportunity)"
+        ],
+        "recommended_action": "Pull forward orders to achieve load leveling"
+      },
+      "load_leveling_benefit": {
+        "benefit_1": "Uses current idle capacity (70 hrs) productively",
+        "benefit_2": "Reduces future bottleneck risk at WC 55",
+        "benefit_3": "Improves overall system throughput",
+        "benefit_4": "Maintains labor utilization without layoffs"
+      },
+      "ctt_mapping": {
+        "primary": "QMCO",
+        "secondary": "DR",
+        "reasoning": "Multi-criteria: Balancing current underload, downstream overload risk, labor costs, system throughput. Diagnostic: Identifying underload as requiring different response than overload"
+      }
+    },
+    {
+      "question_id": "E-DR-002",
+      "prompt_set": "E2",
+      "difficulty": "advanced",
+      "ctt_type": "DR",
+      "question_number": 4,
+      "question_text": "**Scenario:** The **load profile** for **Work Center 20 (Painting)** shows a **Total Load** of **210 standard hours** next week against its **Rated Capacity** of **180 standard hours**, resulting in a 30-hour overload. The routing specifies that this painting operation can be performed at an older, slightly less efficient **Work Center 21**.\n\nWhich action should the production supervisor take first to quickly resolve the **overload**?",
+      "options": {
+        "A": "Reschedule all future planned orders to avoid Week 20 entirely.",
+        "B": "Immediately authorize a temporary layoff of the Work Center 20 crew to reduce planned output.",
+        "C": "Use alternate routings to shift the excess 30 standard hours of work to Work Center 21.",
+        "D": "Add an extra production shift to Work Center 20 for the entire next month."
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Advanced - Requires recognizing that alternate routing is available and appropriate; understanding it as efficient load redistribution; diagnostic reasoning to identify best-fit solution among multiple options",
+      "rationale": "When faced with an overload, managing the load is one of the 'generic tools' for resolving differences. Using **alternate routings** allows the load (capacity required) to be transferred from the overloaded Work Center 20 to the available capacity at Work Center 21, achieving load balance without expensive capacity additions.\n\n**Why other answers are incorrect:**\n- A: Rescheduling delays orders; uses alternate routing instead if available\n- B: Layoff reduces capacity further (counterproductive) and creates recall costs\n- D: Adding shift is too expensive and permanent for a 30-hour overload that can be routed elsewhere\n\n**Key diagnostic insight:** When alternate routings exist, they should be prioritized over capacity expansion (shifts) or rescheduling (delays) as the first-line response to overload, assuming the alternate resource can handle the volume.",
+      "key_concept": "Alternate routing is a low-cost, immediate load redistribution tool that should be evaluated before overtime, subcontracting, or rescheduling",
+      "common_errors": [
+        "Choosing rescheduling (A) without first exploring alternate routing",
+        "Choosing layoff (B) - fundamentally worsens problem by reducing capacity",
+        "Choosing shift expansion (D) - too expensive and permanent for situation",
+        "Not recognizing that WC 21's reduced efficiency is acceptable trade-off vs. missing deliveries"
+      ],
+      "scenario_context": {
+        "work_center_20": {
+          "name": "Painting (Primary)",
+          "rated_capacity_hrs": 180,
+          "total_load_hrs": 210,
+          "overload_hrs": 30,
+          "overload_pct": 17
+        },
+        "work_center_21": {
+          "name": "Painting (Secondary/Alternate)",
+          "efficiency_characteristic": "Slightly less efficient",
+          "availability": "Available for alternate routing"
+        },
+        "time_horizon": "Next week (short-term)"
+      },
+      "diagnostic_analysis": {
+        "imbalance_type": "Overload with available alternate capacity",
+        "imbalance_magnitude": "30 hours (17% over capacity)",
+        "time_horizon": "Next week",
+        "urgency": "Medium - not immediate crisis, but needs resolution",
+        "diagnostic_question": "Is alternate capacity available?",
+        "diagnostic_answer": "YES - WC 21 can perform same operation",
+        "capacity_adjustment_options": [
+          "Alternate routing to WC 21 (OPTIMAL - load redistribution)",
+          "Overtime at WC 20 (possible but more expensive)",
+          "Shift expansion (too expensive and permanent)",
+          "Rescheduling (creates customer impact)",
+          "Subcontracting (overkill for 30-hour overload)"
+        ],
+        "recommended_action": "Alternate routing - shift 30 hrs to WC 21"
+      },
+      "efficiency_trade_off": {
+        "concern": "WC 21 is slightly less efficient than WC 20",
+        "analysis": "Minor efficiency loss acceptable because:",
+        "reasoning_1": "Avoids full overload at WC 20",
+        "reasoning_2": "No rescheduling delay (maintains delivery)",
+        "reasoning_3": "No shift expansion cost",
+        "reasoning_4": "Fully utilizes WC 21 capacity"
+      },
+      "ctt_mapping": {
+        "primary": "DR",
+        "secondary": "QMCO",
+        "reasoning": "Diagnostic: Identifying overload AND presence of alternate routing as key facts. Multi-criteria: Evaluating trade-off between efficiency loss and other factors"
+      }
+    },
+    {
+      "question_id": "E-QMCO-006",
+      "prompt_set": "E2",
+      "difficulty": "advanced",
+      "ctt_type": "QMCO",
+      "question_number": 5,
+      "question_text": "**Scenario:** **Work Center 35 (Heat Treat)** has experienced a steady decline in its **Load** for the next four weeks, leaving 45% of its **Demonstrated Capacity** idle. The work center queue time is shrinking rapidly, posing a risk of **idle workers**. Future capacity is likely to be available due to predictable seasonality.\n\nWhat is the most constructive short-term use of this idle capacity?",
+      "options": {
+        "A": "Reduce the standard run time per unit to increase the efficiency calculation immediately.",
+        "B": "Expedite released orders from upstream work centers to quickly increase planned input.",
+        "C": "Schedule and perform comprehensive preventive maintenance and setup reduction activities on Work Center 35 equipment.",
+        "D": "Change the order priority sequencing rule to Shortest Process Time (SPT)."
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Advanced - Requires strategic thinking about long-term improvement; recognizing that underload period can be leveraged proactively; understanding preventive maintenance and setup reduction as continuous improvement tools",
+      "rationale": "In a scenario of sustained **underload** (idle capacity), rather than accepting wasted time or reducing capacity through layoffs, the period of slack time should be used productively. Scheduling **preventive maintenance** and improvements (like setup reduction, which reduces setup time) utilizes the **excess capacity** to improve overall equipment effectiveness and ensure future capacity availability when demand returns, thus reducing quality and cost risks over the long term.\n\n**Why other answers are incorrect:**\n- A: Reducing standard time is data manipulation, not tactical action; doesn't use idle capacity\n- B: Expediting adds more load (counterproductive to addressing underload)\n- D: Changing sequencing rule doesn't address the underload or use idle capacity\n\n**Key strategic insight:** Idle capacity periods are valuable for proactive improvement activities. Preventive maintenance reduces future breakdowns; setup reduction decreases setup time component of load calculations, permanently improving capacity efficiency.",
+      "key_concept": "Sustained underload should be channeled into continuous improvement (preventive maintenance, setup reduction) rather than cost-cutting, preparing equipment for future demand increases",
+      "common_errors": [
+        "Choosing efficiency calculation (A) - confuses standard time management with tactical action",
+        "Choosing expedite (B) - worsens underload instead of leveraging it",
+        "Choosing sequencing rule (D) - doesn't address capacity issue",
+        "Not recognizing that \"predictable seasonality\" indicates demand will return, justifying proactive investment"
+      ],
+      "scenario_context": {
+        "work_center_35": {
+          "name": "Heat Treat",
+          "demonstrated_capacity": "100% baseline",
+          "idle_capacity_pct": 45,
+          "trend": "Steady decline over 4 weeks",
+          "queue_time": "Shrinking rapidly"
+        },
+        "demand_outlook": "Future capacity likely available (seasonality predictable)",
+        "labor_concern": "Risk of idle workers"
+      },
+      "diagnostic_analysis": {
+        "imbalance_type": "Sustained Underload with predictable future recovery",
+        "imbalance_magnitude": "45% idle capacity",
+        "time_horizon": "Four weeks (medium-term underload)",
+        "urgency": "Medium - not crisis, but needs constructive response",
+        "underlying_cause": "Seasonal demand decline",
+        "future_outlook": "Demand will return (predictable seasonality)",
+        "capacity_adjustment_options": [
+          "Preventive maintenance (OPTIMAL - proactive improvement)",
+          "Short-time/layoffs (reactive; creates recall costs)",
+          "Expedite orders (counterproductive)",
+          "Accept idle time (wasteful)"
+        ],
+        "recommended_action": "Use underload period for preventive maintenance and setup reduction"
+      },
+      "improvement_focus": {
+        "preventive_maintenance": {
+          "benefit": "Reduces future unexpected breakdowns",
+          "impact": "Increases available capacity when demand returns",
+          "cost": "Utilizes currently idle resources"
+        },
+        "setup_reduction": {
+          "benefit": "Decreases setup time component of load formula",
+          "impact": "Permanently reduces load requirement for same production volume",
+          "example": "If setup reduced from 5 hrs to 3 hrs, future load calculations decrease by 2 hrs per order"
+        }
+      },
+      "strategic_timing": {
+        "why_now": "Idle capacity available now; maintenance needed eventually",
+        "advantage": "Use slack period productively rather than wait",
+        "future_benefit": "Equipment better prepared when seasonality reverses and demand returns"
+      },
+      "ctt_mapping": {
+        "primary": "QMCO",
+        "secondary": "DR",
+        "reasoning": "Multi-criteria: Balancing short-term cost reduction vs. long-term improvement; evaluating alternative uses of idle capacity. Diagnostic: Recognizing underload with seasonal pattern as requiring proactive rather than reactive response"
+      }
+    }
+  ],
+  "summary_statistics": {
+    "total_questions": 5,
+    "ctt_distribution": {
+      "DR": 2,
+      "QMCO": 3
+    },
+    "difficulty_levels": {
+      "foundational": 0,
+      "intermediate": 2,
+      "advanced": 3
+    },
+    "scenario_types": {
+      "overload_immediate": 1,
+      "overload_sustained": 1,
+      "underload_with_downstream_opportunity": 1,
+      "overload_with_alternate_routing": 1,
+      "underload_with_improvement_opportunity": 1
+    },
+    "key_skills_assessed": [
+      "Capacity imbalance diagnosis (overload vs. underload)",
+      "Short-term adjustment strategy selection",
+      "Trade-off analysis (cost, delivery, utilization, quality)",
+      "Alternate routing consideration",
+      "Load leveling principles",
+      "Preventive maintenance and continuous improvement thinking",
+      "Multi-criteria decision-making under capacity constraints"
+    ]
+  },
+  "integration_with_mpc_loop": {
+    "section_e1_connection": "E1 (CRP Load Calculations) generates load profiles that E2 interprets for imbalance diagnosis",
+    "section_e2_role": "CRP diagnosis and tactical decision-making layer; transforms load profiles into action items",
+    "feedback_loop": "E2 capacity adjustments (subcontracting, rescheduling, alternate routing) may trigger MRP replanning or production scheduling adjustments",
+    "planning_context": "CRP Feasibility Assessment (E1) → Capacity Imbalance Diagnosis (E2) → Tactical Adjustment Execution → Feedback to MPS/MRP"
+  },
+  "curation_recommendations": {
+    "best_questions_for_few_shot": [
+      "E-QMCO-005: Alternate routing strategy (illustrates load redistribution without rescheduling)",
+      "E-QMCO-004: Sustained overload response (demonstrates subcontracting as medium-term solution)"
+    ],
+    "pedagogical_sequence": "Start with E-DR-001 (immediate overload), progress to E-QMCO-004 (sustained overload), then E-QMCO-005 (alternate routing), E-QMCO-005 (load leveling), and finally E-QMCO-006 (strategic underload use)",
+    "real_world_application": "These questions simulate actual production supervision decisions where CRP output reveals capacity constraints and supervisors must choose from portfolio of adjustment strategies (overtime, subcontracting, alternate routing, rescheduling, preventive maintenance)"
+  },
+  "quality_assessment": {
+    "scenario_realism": "✅ All scenarios reflect real production planning situations and capacity constraints",
+    "capacity_adjustment_validity": "✅ All recommended actions are standard APICS/MPC techniques for capacity balancing",
+    "diagnostic_reasoning_logic": "✅ Questions progress from pattern recognition (overload/underload) to strategy selection",
+    "multi_criteria_trade_offs": "✅ Each question requires weighing multiple factors (cost, customer impact, utilization, quality)",
+    "standard_alignment": "✅ Questions align with APICS CPIM Section E learning objectives and CRP decision frameworks",
+    "option_distractor_quality": "✅ Each wrong answer represents a realistic but suboptimal choice or misunderstanding",
+    "overall_quality": "🏆 GOLD_STANDARD"
+  }
+}

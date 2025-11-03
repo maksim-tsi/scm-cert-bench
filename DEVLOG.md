@@ -20,15 +20,15 @@
 
 ## Current Status
 
-**Overall Progress**: ~35% Complete  
-**Current Phase**: Stage 1 Phase B - Automated Knowledge Extraction  
+**Overall Progress**: ~40% Complete  
+**Current Phase**: Stage 1 Phase A - Gold Standard MCQ Generation Complete + Phase B Preparation  
 **Active Branch**: `main`
 
 ### Quick Stats
 - **Knowledge Base Facts**: 37 (18 static, 19 live) - *placeholders, needs population*
-- **MCQs Generated**: ~52 questions (from NotebookLM Phase A)
+- **MCQs Generated**: 72 questions (from NotebookLM Phase A - Sections C, D, E complete, G complete)
 - **Textbooks Processed**: 3/3 books with NotebookLM (Phase A complete)
-- **CPIM Materials**: All 3 parts processed with NotebookLM
+- **CPIM Materials**: All 3 parts processed; Sections C, D, E complete, G complete
 - **LLM Integration**: ✅ Multi-provider client fully operational
 
 ### Project Health
@@ -37,8 +37,8 @@
 | Infrastructure & Setup | ✅ Complete | 100% |
 | LLM Provider Integration | ✅ Complete | 100% |
 | Documentation & ADRs | ✅ Complete | 100% |
-| Stage 1 Phase A (Gold Standard) | ✅ Complete | 100% |
-| Stage 1 Phase B (Automation) | 🟡 In Progress | ~40% |
+| Stage 1 Phase A (Gold Standard) | ✅ In Progress | ~80% (4 complete, 6 pending sections) |
+| Stage 1 Phase B (Automation) | 🟡 Ready to Start | 0% (awaiting few-shot curation) |
 | Stage 2 (Live KB) | ⏸️ Not Started | 0% |
 | Stage 3 (Complex Questions) | ⏸️ Not Started | 0% |
 
