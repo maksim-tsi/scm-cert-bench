@@ -1,8 +1,8 @@
 # KB-CPIM-002 Generation Index
 
 **Source:** APICS CPIM Part 2, Book 1 - Strategic Management & Master Planning of Resources (Version 6.0, 2018)  
-**Project:** SCM-Cert-Bench - Stage 1, Phase A (Gold Standard MCQ Generation)  
-**Status:** � Phase A Complete (2 of 2 planned sections complete)  
+**Project:** SCM-Cert-Bench - Stage 1, Phase A/B (Gold Standard MCQ Generation)  
+**Status:** � Phase B Complete (4 of 4 planned sections complete)  
 **Last Updated:** November 3, 2025
 
 ---
@@ -17,11 +17,51 @@ For Phase A (Gold Standard Generation), we focused on the two most strategically
 1. **Module 1, Section G: Aligning the Operations Strategy** ✅ COMPLETE (10 MCQs)
 2. **Module 1, Section F: Business Planning and Finance** ✅ COMPLETE (5 MCQs)
 
-This combination ensures comprehensive testing of both strategic trade-off thinking and financial literacy—two competencies completely absent from Part 1 and essential for executive-level supply chain roles. **Phase A now complete with 15 high-quality questions.**
+For Phase B (Gold Standard Generation for external analysis sections), we completed:
+1. **Module 1, Section B: Gathering and Analyzing Internal/External Information** ✅ COMPLETE (10 MCQs)
+2. **Module 1, Section H (Topic 5): Risk Management** ✅ COMPLETE (8 MCQs)
+
+This combination ensures comprehensive testing of external analysis (competitive frameworks) and risk mitigation strategy—competencies essential for senior supply chain leaders operating in complex, uncertain environments.
 
 ---
 
 ## Generation Progress
+
+### ✅ Module 1, Section B: Gathering and Analyzing Internal/External Information
+
+**Generation Date:** November 3, 2025  
+**Status:** ✅ COMPLETE - Approved for Benchmark Integration  
+**Questions Generated:** 10  
+**CTT Distribution:** 5 DR, 5 QEVAL (100% strategic analysis)  
+**Difficulty:** 6 Intermediate, 4 Advanced
+
+**Key Topics Covered:**
+- Strategic Framework Selection (Porter's Five Forces, SWOT, PESTEL, Value Chain, VRIN)
+- SWOT Analysis Application (Strengths, Weaknesses, Opportunities, Threats categorization)
+- Competitive Structure Analysis
+- Internal-External Strategic Fit Assessment
+- Macro-Environmental Scanning
+- Cost Structure and Value Creation Analysis
+- Resource Sustainability Assessment
+
+**Files Generated:**
+```
+KB-CPIM-002/
+├── module1-section-b-mcq-examples.json          (MCQs with metadata)
+├── session-metadata-module1-section-b.yaml      (Session summary & metrics)
+├── MODULE1-SECTION-B-GENERATION-SUMMARY.md      (Detailed analysis & pedagogy)
+└── KB-CPIM-002-SESSION-INDEX.md                 (Updated - this file)
+```
+
+**Notable Achievements:**
+- Complete coverage of 5 major strategic frameworks used in CPIM manual
+- SWOT application questions span all 4 categories (Strengths, Weaknesses, Opportunities, Threats)
+- Advanced questions test sophisticated reasoning (VRIN test, geopolitical risk distinction)
+- Questions emphasize external analysis (competitive landscape, macro-environment)
+- Complements Section G (internal operations strategy) with external strategic analysis
+- 100% diagnostic and evaluative thinking (appropriate for framework selection and application)
+
+---
 
 ### ✅ Module 1, Section F: Business Planning and Finance
 
@@ -84,6 +124,43 @@ KB-CPIM-002/
 - Strong emphasis on QMCO (multi-criteria optimization) at executive level
 - Diverse industry contexts (commodity, innovation, services, lean, luxury) in Order Winners section
 - Realistic business scenarios requiring judgment, not just rule application
+
+---
+
+### ✅ Module 1, Section H (Topic 5): Risk Management
+
+**Generation Date:** November 3, 2025  
+**Status:** ✅ COMPLETE - Approved for Benchmark Integration  
+**Questions Generated:** 8  
+**CTT Distribution:** 5 QMCO, 3 QANA (100% risk management competency)  
+**Difficulty:** 5 Intermediate, 3 Advanced
+
+**Key Topics Covered:**
+- Risk Management Strategy Selection (acceptance, avoidance, mitigation, transfer)
+- Single-Source Dependency Risk (dual-sourcing as avoidance strategy)
+- Lead-Time Variability Management (postponement strategy)
+- Component Obsolescence Risk (lifetime buy strategy)
+- Information System Security (technological mitigation)
+- Production Capacity and Workforce Stability (subcontracting mitigation)
+- Failure Modes and Effects Analysis (FMEA)
+- Risk Priority Number (RPN) Calculation and Prioritization
+
+**Files Generated:**
+```
+KB-CPIM-002/
+├── module1-section-h-mcq-examples.json          (MCQs with metadata)
+├── session-metadata-module1-section-h.yaml      (Session summary & metrics)
+├── MODULE1-SECTION-H-GENERATION-SUMMARY.md      (Detailed analysis & pedagogy)
+└── KB-CPIM-002-SESSION-INDEX.md                 (Updated - this file)
+```
+
+**Notable Achievements:**
+- Risk management competency grounded in authentic supply chain scenarios
+- 5 QMCO questions test strategic risk mitigation strategy selection
+- 3 QANA questions test quantitative FMEA/RPN assessment and decision rules
+- Questions demonstrate trade-off analysis: cost vs. resilience, efficiency vs. redundancy
+- Advanced questions require executive-level judgment (regulatory compliance, multi-objective optimization)
+- Complete 2×2 matrix: Internal Finance (F) + Internal Strategy (G) + External Analysis (B) + External Risk (H)
 
 ---
 
@@ -253,16 +330,16 @@ method: "NotebookLM Content Generation"
 
 ### Module 1: Strategic Management of Resources (SMR) - 8 Sections
 
-| Section | Title | Phase A? | Questions | Status |
+| Section | Title | Phase B? | Questions | Status |
 |---------|-------|----------|-----------|--------|
 | A | Developing a Business Strategy | ⏸️ | TBD | Not Planned |
-| B | Gathering & Analyzing Information | ⏸️ | TBD | Not Planned |
+| B | Gathering & Analyzing Information | ✅ COMPLETE | 10 | Complete (Nov 3) |
 | C | Where Will We Compete? (Scope) | ⏸️ | TBD | Not Planned |
 | D | How Will We Compete? (Strategy) | ⏸️ | TBD | Not Planned |
 | E | Sustainability & Strategy | ⏸️ | TBD | Not Planned |
 | F | Business Planning & Finance | ✅ COMPLETE | 5 | Complete (Nov 3) |
 | G | Aligning Operations Strategy | ✅ COMPLETE | 10 | Complete (Nov 3) |
-| H | Infrastructure | ⏸️ | TBD | Not Planned |
+| H | Infrastructure (Topic 5: Risk Mgmt) | ✅ COMPLETE | 8 | Complete (Nov 3) |
 
 **Phase A Focus Rationale:**
 - **Section F:** Most significant new knowledge vs. Part 1 (financial integration)

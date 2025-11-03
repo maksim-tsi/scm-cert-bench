@@ -1721,6 +1721,348 @@ For each question, provide the necessary data, four numerical options, the corre
 
 ---
 
+## KB-CPIM-002 Specialized Prompts (Continued)
+
+### Strategic Analysis & Risk Management: Sections B and H
+
+**Context:** After covering the core internal alignment (Operations Strategy via Section G, and Finance via Section F), the next logical expansion is to focus on how a company interfaces with its external environment and manages strategic risks. Sections B and H add:
+
+1. **Section B: External Situational Analysis** - Tests ability to apply classic strategic frameworks (Porter's Five Forces, SWOT, PESTLE) to assess competitive and environmental dynamics
+2. **Section H (Topic 5): Risk Management** - Tests ability to identify supply chain vulnerabilities and design mitigation strategies in modern, resilience-focused contexts
+
+These sections have minimal overlap with CPIM Part 1 and focus on high-level analytical and strategic thinking that defines Part 2 certification.
+
+---
+
+### Prompt Suite: Module 1, Section B - "Gathering and Analyzing Internal/External Information"
+
+**Strategic Purpose:** Section B is foundational to all strategic thinking. It contains universally recognized frameworks (Porter's Five Forces, SWOT, PESTLE, Value Chain Analysis) that professionals use to assess business situations. Questions test an agent's ability to perform situational analysis, a core QEVAL and DR competency.
+
+#### **Prompt B1: The "Framework Selection" Prompt (for DR & QEVAL)**
+
+**Target CTTs:** Diagnostic Reasoning (DR), Qualitative Evaluation (QEVAL)  
+**Estimated Questions:** 5  
+**Difficulty Distribution:** 4 Intermediate, 1 Advanced
+
+```
+Act as a senior business strategist teaching a workshop on strategic analysis. Based *only* on 
+the frameworks described in the uploaded APICS CPIM Part 2 Manual, generate **5** 
+scenario-based, multiple-choice questions from Module 1, Section B ("Gathering and 
+Analyzing Internal/External Information").
+
+**Each scenario should:**
+1. Describe a specific business challenge or analytical goal (e.g., "A company needs to 
+   understand the competitive intensity of a new market it plans to enter," or "A leadership 
+   team wants to align its internal strengths with external opportunities").
+2. Ask the user to identify the **most appropriate strategic analysis tool** from the framework 
+   options: Porter's Five Forces, SWOT Analysis, PESTLE Analysis, or Value Chain Analysis.
+
+**For each question, provide:**
+1. The scenario and decision context.
+2. Four plausible framework options (A, B, C, D).
+3. The letter of the correct answer.
+4. A rationale explaining why that framework is the best fit for the specific situation, 
+   including what competitive or environmental insight it provides.
+
+**Quality Criteria:**
+- Each scenario should be realistic and represent a situation a supply chain executive 
+  might actually face.
+- Distractors should represent plausible but suboptimal framework choices (e.g., choosing 
+  PESTLE when SWOT would be more practical).
+- Rationales must reference specific concepts from the CPIM manual.
+```
+
+**Example Question Structure:**
+```
+Scenario: A manufacturing company plans to enter a new geographic market for industrial 
+equipment. The leadership team needs to assess whether their current capabilities and 
+competitive advantages are sufficient for success in this market, and they want to identify 
+specific market opportunities they can exploit.
+
+Question: Which strategic analysis framework would be MOST appropriate for this initial market 
+assessment?
+
+A) Porter's Five Forces—to analyze the competitive structure of the new market
+B) SWOT Analysis—to match internal strengths and weaknesses with market opportunities
+C) PESTLE Analysis—to evaluate macro-environmental factors in the new geography
+D) Value Chain Analysis—to optimize the cost structure of products for the new market
+
+Correct Answer: B
+Rationale: SWOT Analysis is the best starting framework for this scenario because it directly 
+aligns internal capabilities (Strengths/Weaknesses) with external conditions (Opportunities/
+Threats). Once the team understands their strategic position via SWOT, they can then use 
+Porter's Five Forces to analyze competitive dynamics more deeply. PESTLE would be useful for 
+understanding macro factors but is typically applied after SWOT to refine strategic direction.
+```
+
+---
+
+#### **Prompt B2: The "SWOT Analysis Application" Prompt (for DR & QEVAL)**
+
+**Target CTTs:** Diagnostic Reasoning (DR), Qualitative Evaluation (QEVAL)  
+**Estimated Questions:** 5  
+**Difficulty Distribution:** 3 Intermediate, 2 Advanced
+
+```
+Now focus on the application of SWOT analysis. Based *only* on the concepts in Module 1, 
+Section B, create **5** multiple-choice questions that require the user to correctly 
+categorize business facts as Strengths, Weaknesses, Opportunities, or Threats.
+
+**Each question should:**
+1. Provide a short business profile describing a company's internal and external situation 
+   (e.g., industry, core competencies, market position).
+2. Present a specific fact about the company (e.g., "The company holds a key patent on a 
+   new technology," or "A primary raw material is sourced from a politically unstable region").
+3. Ask the user to correctly categorize that fact as a **Strength, Weakness, Opportunity, 
+   or Threat**.
+
+**For each question, provide:**
+1. The company context and specific fact.
+2. Four SWOT options (A: Strength, B: Weakness, C: Opportunity, D: Threat).
+3. The letter of the correct answer.
+4. A clear rationale explaining the categorization logic and how it relates to the company's 
+   strategic position or competitive context.
+
+**Quality Criteria:**
+- Facts should be realistic and contextual (avoid obvious categorizations).
+- Distractors should represent common mistakes (e.g., confusing a Strength with an 
+  Opportunity, or a Weakness with a Threat).
+- Rationales should explain the distinction and reference relevant SWOT application 
+  principles from the CPIM manual.
+- Advanced-level questions should present ambiguous or context-dependent facts that require 
+  careful analysis (e.g., "The company has excess production capacity" could be a Weakness 
+  [inefficient asset utilization] or an Opportunity [capacity to capture new business], 
+  depending on market demand).
+```
+
+**Example Question Structure:**
+```
+Company Context: TechManufacture Inc. is a mid-size electronics contract manufacturer with 
+strong relationships in the automotive sector. Recently, the company invested in 
+next-generation automated assembly equipment that reduces labor costs significantly. However, 
+the automotive market is shifting toward electric vehicles, and TechManufacture has not yet 
+developed expertise in battery systems or EV power electronics.
+
+Fact: "The company's new automated assembly equipment is highly specialized for traditional 
+internal combustion engine components and has limited flexibility to pivot to EV components."
+
+Question: How should this fact be categorized in a SWOT analysis?
+
+A) Strength—the company has invested in modernized equipment
+B) Weakness—the equipment lacks flexibility for the emerging EV market
+C) Opportunity—the specialized equipment is a barrier to entry for competitors
+D) Threat—automation will eventually be required across the industry
+
+Correct Answer: B
+Rationale: This is a Weakness. While the investment in new equipment is positive (representing 
+a company strength in modernization), the specific fact presented is that the equipment is 
+SPECIALIZED for traditional ICE components and LACKS FLEXIBILITY for EV components. In SWOT 
+analysis, a Weakness is an internal capability gap or constraint. The company's inability to 
+quickly adapt its equipment to emerging technology represents a competitive disadvantage in 
+the context of the EV transition. Although modernization is a strength, this particular 
+constraint is a weakness relative to the company's strategic goal of adapting to market change.
+```
+
+---
+
+### Prompt Suite: Module 1, Section H (Topic 5) - "Risk Management"
+
+**Strategic Purpose:** Risk Management in modern SCM is not a secondary topic; it is a primary strategic imperative. This topic enables creation of highly realistic, scenario-based questions that test ability to identify vulnerabilities and recommend mitigation strategies—a critical QMCO (Multi-Criteria Optimization) and QANA (Quantitative Analysis) skill.
+
+#### **Prompt H1: The "Risk Mitigation Strategy" Prompt (for QMCO)**
+
+**Target CTTs:** Multi-Criteria Optimization (QMCO)  
+**Estimated Questions:** 5  
+**Difficulty Distribution:** 2 Intermediate, 3 Advanced
+
+```
+Act as a supply chain risk manager and resilience strategist. Based *only* on the principles 
+in the uploaded APICS CPIM Part 2 Manual, generate **5** scenario-based, multiple-choice 
+questions from the Risk Management topic in Module 1, Section H.
+
+**Each scenario should describe a specific, plausible supply chain vulnerability**, such as:
+- Reliance on a single-source supplier in a high-risk geographic region
+- A long supply chain with high lead-time variability
+- A product with a critical component facing potential obsolescence or supply disruption
+- A production facility concentrated in one location with exposure to natural disasters
+- Dependence on a specialized manufacturing technology with limited alternative sources
+
+**The question should ask the user to select the MOST EFFECTIVE risk mitigation strategy** 
+from options such as:
+- Implement dual-sourcing or multi-sourcing
+- Increase safety stock strategically
+- Negotiate quantity flexibility contracts or supplier agreements
+- Design the risk out of the product (redesign engineering)
+- Implement supply chain visibility and monitoring systems
+- Relocate or diversify production capacity
+
+**For each question, provide:**
+1. The scenario describing the vulnerability and business context.
+2. Four mitigation strategy options (A, B, C, D).
+3. The letter of the correct answer.
+4. A rationale explaining why this strategy is most effective, including:
+   - The trade-off being made (cost, complexity, capability, speed, resilience)
+   - Why alternative strategies are less effective in this context
+   - How the strategy aligns with modern supply chain resilience principles
+   - References to relevant concepts from the CPIM manual
+
+**Quality Criteria:**
+- Scenarios should be grounded in real supply chain challenges (semiconductor dependencies, 
+  geopolitical risk, single-source dependencies, lead time variability).
+- Distractors should represent defensible but suboptimal strategies (addressing a different 
+  risk dimension, or incurring unnecessary cost).
+- Rationales must demonstrate understanding of trade-offs (e.g., dual-sourcing increases cost 
+  but reduces disruption risk).
+- Advanced-level questions should involve competing priorities (e.g., cost minimization vs. 
+  resilience maximization).
+- All recommendations must be grounded in CPIM manual concepts, not external risk frameworks.
+
+**Difficulty Progression:**
+- Intermediate: Clear best strategy; distractors address wrong risk type
+- Advanced: Multiple plausible strategies; correct answer requires balancing competing 
+  priorities or understanding subtle risk trade-offs
+```
+
+**Example Question Structure (Advanced):**
+```
+Scenario: A consumer electronics manufacturer sources a specialized microprocessor from a 
+single supplier in Taiwan. The component represents 15% of total product cost. Recent supply 
+chain disruptions have highlighted the risk of this dependency. The company has identified 
+three potential mitigation strategies:
+1. Dual-source the component from a second Taiwanese supplier (adds 2% to component cost due 
+   to volume loss and certification effort)
+2. Increase safety stock from 2 weeks to 6 weeks of production (increases inventory carrying 
+   cost by ~$2M annually)
+3. Invest in an engineering redesign to specify an alternative processor available from five 
+   suppliers (one-time $3M investment, reduces component cost by 5%, adds 4 months to 
+   development timeline)
+
+Question: Given that the company wants to minimize near-term cost impact while still 
+significantly reducing supply chain risk, which strategy should the company prioritize?
+
+A) Dual-source immediately, and pursue redesign as a longer-term initiative
+B) Increase safety stock; it's the fastest way to reduce disruption risk
+C) Pursue the engineering redesign exclusively; long-term cost savings outweigh the timeline
+D) Maintain the current single-source strategy and increase supplier relationship management
+
+Correct Answer: A
+Rationale: This question tests QMCO (Multi-Criteria Optimization) by requiring the user to 
+balance competing priorities: cost minimization, timeline, and risk reduction. Dual-sourcing 
+offers a practical near-term risk reduction (2% cost adder) while the engineering redesign 
+(longer-term, higher one-time cost) is pursued in parallel. Strategy B (safety stock) is 
+reactive and expensive long-term. Strategy C sacrifices near-term cost control for uncertain 
+future savings. Strategy D ignores the identified vulnerability. The optimal approach leverages 
+both near-term mitigation (dual-source) and longer-term structural risk reduction (redesign), 
+reflecting modern supply chain resilience strategy.
+```
+
+---
+
+#### **Prompt H2: The "FMEA & Risk Quantification" Prompt (for QANA)**
+
+**Target CTTs:** Quantitative Analysis (QANA)  
+**Estimated Questions:** 3  
+**Difficulty Distribution:** 2 Intermediate, 1 Advanced
+
+```
+Let's create questions on specific risk quantification tools. Based *only* on the concept of 
+Failure Modes and Effects Analysis (FMEA) and Risk Priority Number (RPN) calculation as 
+mentioned in Module 1, Section H, generate **3** multiple-choice questions.
+
+**Each question should provide a data table** with potential failure modes, each with ratings 
+for Severity (S), Occurrence (O), and Detection (D) on a 1-10 scale.
+
+**The question should ask the user to either:**
+1. Calculate the **Risk Priority Number (RPN)** for a specific failure mode: RPN = S × O × D
+2. Identify which failure mode should be prioritized for action based on the highest RPN
+3. Determine the impact of a mitigation action that reduces the Occurrence or Detection rating
+
+**For each question, provide:**
+1. A brief supply chain context (e.g., supplier quality management, process failure analysis)
+2. A data table with 4-5 failure modes showing S, O, and D ratings
+3. Four numerical or descriptive options (A, B, C, D)
+4. The letter of the correct answer
+5. A rationale showing the RPN calculation (RPN = S × O × D) and explaining why the correct 
+   answer represents the appropriate priority or outcome
+
+**Quality Criteria:**
+- Data tables should be realistic and based on supply chain scenarios (supplier failures, 
+  production errors, quality escapes, logistics failures).
+- Calculations should be straightforward (no ambiguity in arithmetic).
+- Distractors should represent common errors (misidentifying the highest RPN, selecting by 
+  Severity only, confusing which mitigation reduces which rating).
+- Rationales must explain both the calculation AND the risk management principle (highest RPN 
+  = highest priority for mitigation).
+- Advanced-level questions should involve comparing RPN before and after mitigation, testing 
+  understanding of how different mitigation approaches (reducing Severity, Occurrence, or 
+  Detection) impact overall risk.
+
+**Difficulty Progression:**
+- Intermediate: Calculate RPN and identify the highest; all values are different
+- Advanced: Calculate RPN with decimal or strategic comparison; distractors are close in 
+  value; requires understanding nuances of risk mitigation (does it reduce S, O, or D?)
+```
+
+**Example Question Structure (Intermediate):**
+```
+Supply Chain Context: A manufacturer uses FMEA to assess risks in its supplier quality 
+management process. The FMEA team has identified five potential failure modes. Below is a 
+table with Severity (S), Occurrence (O), and Detection (D) ratings on a 1-10 scale (1 = low, 
+10 = high).
+
+| Failure Mode | Severity | Occurrence | Detection | RPN (S×O×D) |
+|---|---|---|---|---|
+| Supplier misses delivery deadline | 8 | 3 | 6 | ? |
+| Received product has defects | 9 | 2 | 7 | ? |
+| Supplier documentation is incomplete | 4 | 6 | 5 | ? |
+| Forecast-supplier mismatch | 6 | 5 | 4 | ? |
+| Supplier equipment failure | 7 | 2 | 8 | ? |
+
+Question: Based on RPN calculations, which failure mode should receive the HIGHEST priority 
+for mitigation action?
+
+A) Supplier misses delivery deadline (RPN = 144)
+B) Received product has defects (RPN = 126)
+C) Supplier documentation is incomplete (RPN = 120)
+D) Forecast-supplier mismatch (RPN = 120)
+
+Correct Answer: A
+Rationale: Calculating RPN = S × O × D for each failure mode:
+- Supplier misses delivery deadline: 8 × 3 × 6 = 144 (HIGHEST)
+- Received product has defects: 9 × 2 × 7 = 126
+- Supplier documentation: 4 × 6 × 5 = 120
+- Forecast-supplier mismatch: 6 × 5 × 4 = 120
+- Supplier equipment failure: 7 × 2 × 8 = 112
+
+The failure mode with the highest RPN (144) represents the greatest combined risk and should 
+be prioritized. Even though "Received product has defects" has higher Severity, the "Supplier 
+misses delivery deadline" mode has a higher overall RPN due to higher Occurrence and Detection 
+ratings, making it a more likely and harder-to-detect risk.
+```
+
+---
+
+### Expected CTT Distribution for KB-CPIM-002 (All Sections: F, G, B, H)
+
+| Section | Topic | QMCO | QANA | DR | QEVAL | Total | Focus |
+|---------|-------|------|------|----|----|-------|-------|
+| **F** | Financial Analysis | 0 | 5 | 0 | 0 | 5 | Financial literacy |
+| **G** | Operations Strategy | 5 | 0 | 3 | 2 | 10 | Strategic alignment |
+| **B** | Strategic Analysis | 0 | 0 | 5 | 5 | 10 | Situational assessment |
+| **H** | Risk Management | 5 | 3 | 0 | 0 | 8 | Risk mitigation |
+| **Total** | | **10** | **8** | **8** | **7** | **33** | **Balanced executive competency** |
+| **Percentage** | | **30%** | **24%** | **24%** | **21%** | **100%** | |
+
+**Strategic Rationale:**
+- **30% QMCO (10 questions):** Multi-criteria optimization for capacity strategy, competitive positioning, and risk mitigation
+- **24% QANA (8 questions):** Quantitative analysis for financial ratios and risk quantification
+- **24% DR (8 questions):** Diagnostic reasoning for framework selection and situational analysis
+- **21% QEVAL (7 questions):** Qualitative evaluation for competitive positioning and situational analysis
+
+This distribution reflects comprehensive executive-level supply chain competency assessment.
+
+---
+
 ### Expected CTT Distribution for KB-CPIM-002 (Module 1, Sections F & G)
 
 | CTT | Section F (Finance) | Section G (Strategy) | Total | Percentage |

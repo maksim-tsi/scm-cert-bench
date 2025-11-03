@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-03-kb-cpim-002-m1h",
+    "kb_id": "KB-CPIM-002",
+    "module": "Module 1",
+    "section": "H",
+    "section_title": "Supply Chain Risk Management",
+    "source": "NotebookLM Generation",
+    "generation_date": "2025-11-03",
+    "status": "Complete - Approved for Benchmark Integration"
+  },
+  "question_statistics": {
+    "total_questions": 8,
+    "ctt_distribution": {
+      "QMCO": 5,
+      "QANA": 3,
+      "DR": 0,
+      "QEVAL": 0
+    },
+    "difficulty_distribution": {
+      "intermediate": 5,
+      "advanced": 3
+    },
+    "topic_breakdown": {
+      "risk_mitigation_strategy": 5,
+      "fmea_rpn_calculation": 3
+    }
+  },
+  "mcqs": [
+    {
+      "id": "H-QMCO-001",
+      "question": "A manufacturer relies on a single-source supplier in a politically unstable global region for a highly specialized, custom-engineered subassembly. A PESTEL analysis indicates a high probability of supply interruption (e.g., riots or government collapse) that would cause immediate and catastrophic production shutdown. The organization has a low risk tolerance for production disruption. Which risk management strategy offers the most effective mitigation against the potential channel disruption?",
+      "options": [
+        "A. Risk Acceptance: Rely on the supplier's inventory buffer and accept the potential downtime, as finding an alternate supplier is costly.",
+        "B. Risk Transfer: Purchase an expensive business interruption insurance policy covering lost revenue from the supply disruption.",
+        "C. Risk Avoidance: Implement a dual-sourcing strategy by qualifying and onboarding a second supplier in a different, stable region.",
+        "D. Risk Mitigation: Increase the internal finished goods safety stock to buffer the variability in inbound lead time."
+      ],
+      "correct_answer": "C",
+      "explanation": "A high-impact, high-probability risk, such as total supply channel disruption due to external political events, often necessitates Risk Avoidance. Implementing a dual-sourcing strategy in a stable region effectively avoids reliance on the unstable source. This strategy incurs the cost and time of qualifying a new supplier but purchases redundancy to eliminate the single point of failure risk. While insurance (B) transfers the financial risk, it does not prevent the operational failure, and increasing finished goods inventory (D) primarily addresses demand variability, not catastrophic supply failure.",
+      "ctt": "QMCO",
+      "difficulty": "intermediate",
+      "apics_terminology": [
+        "Supply Chain Risk Management",
+        "Risk Avoidance",
+        "Dual-Sourcing Strategy",
+        "Single Point of Failure",
+        "Risk Tolerance"
+      ],
+      "learning_objectives": [
+        "Distinguish between risk management strategies (avoidance, acceptance, mitigation, transfer)",
+        "Apply risk assessment logic to determine appropriate response to catastrophic supply disruption"
+      ],
+      "topic_area": "Risk Mitigation Strategy - Geographic/Political Risk",
+      "supply_chain_context": "Global sourcing with single-source dependency creates vulnerability to geopolitical disruption; dual-sourcing is a primary avoidance strategy despite increased qualification costs."
+    },
+    {
+      "id": "H-QMCO-002",
+      "question": "A European electronics manufacturer sources complex components from a low-cost region via ocean freight, resulting in a 90-day lead time with high variability (due to port congestion and customs). This high lead-time variability necessitates excessive investment in safety stock, leading to high inventory carrying costs (a dominant concern for the financial team). What is the most effective supply chain design strategy to mitigate both the lead-time variability and the associated carrying cost?",
+      "options": [
+        "A. Increase Safety Stock: Increase the buffer stock quantity to cover the maximum possible lead-time demand variability.",
+        "B. Implement Multisourcing: Introduce multiple suppliers to secure lower prices and offset high carrying costs with lower acquisition costs.",
+        "C. Implement Postponement: Shift the final localization, assembly, or packaging steps closer to the customer market, maintaining generic inventory centrally.",
+        "D. Negotiate a Quantity Flexibility Contract: Agree to purchase a range of volumes from the current supplier to hedge against demand forecast inaccuracy."
+      ],
+      "correct_answer": "C",
+      "explanation": "The high carrying cost is a function of the long lead time requiring large safety stock quantities. Postponement (delaying the final assembly or customization of the product until a customer order is received) addresses this trade-off. It allows the firm to maintain generic components centrally, pooling risk and reducing the overall inventory investment, while the shorter final assembly lead time improves responsiveness and reduces the need for large finished goods safety stock, thereby cutting carrying costs. The strategy attempts to balance the costs of holding inventory against flexibility/speed. Increasing safety stock (A) directly conflicts with the goal of reducing inventory cost.",
+      "ctt": "QMCO",
+      "difficulty": "intermediate",
+      "apics_terminology": [
+        "Lead Time Variability",
+        "Safety Stock",
+        "Inventory Carrying Cost",
+        "Postponement Strategy",
+        "Risk Mitigation",
+        "Supply Chain Design"
+      ],
+      "learning_objectives": [
+        "Evaluate trade-offs between inventory investment and lead-time risk",
+        "Apply postponement strategy to reduce carrying costs while maintaining supply chain resilience"
+      ],
+      "topic_area": "Risk Mitigation Strategy - Lead Time and Carrying Cost",
+      "supply_chain_context": "Long-lead offshore sourcing creates inventory investment burden; postponement shifts production closer to demand, reducing safety stock requirements while maintaining responsiveness."
+    },
+    {
+      "id": "H-QMCO-003",
+      "question": "A company manufactures industrial equipment with an expected service life of 20 years. A crucial electronic component used in this equipment is nearing the end of its product life cycle, and its single-source supplier plans to discontinue production entirely within 18 months. The high cost of redesigning the equipment to accept a substitute component makes Risk Avoidance (redesigning the product) prohibitively expensive. Which risk mitigation strategy is the most cost-effective solution for securing long-term service and support?",
+      "options": [
+        "A. Risk Acceptance: Trust the aftermarket availability of the component, allowing procurement to cease all future sourcing activities.",
+        "B. Forward Integration: Acquire the supplier's production line to continue manufacturing the critical component in-house.",
+        "C. Lifetime Buy: Execute a final, large purchase order for a quantity of the component sufficient to cover the entire anticipated 20-year service and repair need.",
+        "D. Develop a Product Mix Hedge: Over-plan the production schedule for the product line to use up remaining existing inventory quickly, then transition to a new product."
+      ],
+      "correct_answer": "C",
+      "explanation": "When a critical component faces planned obsolescence, and redesign is too expensive, a common risk management response is to secure the necessary supply permanently through a Lifetime Buy. This strategy involves accepting the capital expense and the high inventory carrying cost (a trade-off against the future cost and impossibility of finding the component later) to ensure long-term product service and maintenance, thereby upholding the Dependability objective for legacy customers. Acquiring the production line (B) involves significantly greater capital commitment and complexity than simply purchasing the materials (C).",
+      "ctt": "QMCO",
+      "difficulty": "intermediate",
+      "apics_terminology": [
+        "Component Obsolescence",
+        "Lifetime Buy Strategy",
+        "Risk Mitigation",
+        "Service Life Management",
+        "Trade-off Analysis",
+        "Dependability Objective"
+      ],
+      "learning_objectives": [
+        "Recognize obsolescence as a critical supply chain risk",
+        "Evaluate lifetime buy strategy as risk mitigation for long-life products"
+      ],
+      "topic_area": "Risk Mitigation Strategy - Component Obsolescence",
+      "supply_chain_context": "Single-source component nearing end-of-life creates long-term service vulnerability; lifetime buy trades inventory carrying cost against future unavailability for durable products."
+    },
+    {
+      "id": "H-QMCO-004",
+      "question": "Our organization frequently engages in strategic alliances and collaborative supply chain partnerships, sharing proprietary design specifications and future demand forecasts with key suppliers. A recent external audit identified that our network perimeter is vulnerable to penetration, creating a high risk of loss of intellectual property (IP) and critical internal data. Which internal risk mitigation strategy is most appropriate for protecting proprietary information while maintaining necessary collaboration?",
+      "options": [
+        "A. Risk Transfer: Purchase cybersecurity insurance to cover financial losses associated with a data breach.",
+        "B. Risk Acceptance: Rely on legal agreements and non-disclosure clauses with suppliers to deter intellectual property theft.",
+        "C. Technological Mitigation: Invest in a new Enterprise Resource Planning (ERP) system designed with enhanced security and controls specifically for integrating with external supply partners.",
+        "D. Process Avoidance: Cease all information sharing with external supply chain partners, restricting collaboration to transactional data only."
+      ],
+      "correct_answer": "C",
+      "explanation": "Information systems, such as ERPs, are vital infrastructure systems. Technical problems, like information system failure or breach, are a major source of risk. Since collaboration and information sharing (like forecast data) are necessary for effective supply chain management (e.g., CPFR), shutting down sharing (D) severely diminishes operational performance. The best mitigation approach is a Technological Mitigation strategy (C) that secures the collaborative system by implementing security controls and infrastructure systems (like a new ERP) designed to manage this specific vulnerability, thus maintaining the competitive advantage gained through collaboration.",
+      "ctt": "QMCO",
+      "difficulty": "advanced",
+      "apics_terminology": [
+        "Intellectual Property Risk",
+        "Information System Security",
+        "ERP Implementation",
+        "Technological Mitigation",
+        "Collaborative Supply Chain",
+        "CPFR (Collaborative Planning, Forecasting, and Replenishment)"
+      ],
+      "learning_objectives": [
+        "Identify information system security as critical infrastructure risk",
+        "Balance collaboration requirements against IP protection through technological solutions"
+      ],
+      "topic_area": "Risk Mitigation Strategy - Information Security",
+      "supply_chain_context": "Modern supply chain collaboration requires information sharing; ERP-based security solutions enable collaborative advantage (CPFR) while protecting proprietary data through enhanced system architecture."
+    },
+    {
+      "id": "H-QMCO-005",
+      "question": "A company uses a Level Production Strategy to maintain a stable workforce (minimizing HR change costs) for a product with significant seasonal demand swings (high peak, low trough). However, the operation frequently faces severe capacity overload during peak season, leading to stockouts, emergency expediting costs, and customer service failures. Which production management adjustment best addresses the capacity risk during peak season while attempting to preserve workforce stability?",
+      "options": [
+        "A. Subcontracting/Outsourcing: Use external suppliers to handle the volume that exceeds internal capacity during peak periods.",
+        "B. Chase Production Strategy: Immediately adjust the workforce size (hiring and firing) to match the seasonal demand rate perfectly.",
+        "C. Tracking Capacity Strategy: Adjust capacity in small increments, timed to approximately match demand increases, using built-up inventory to buffer small fluctuations.",
+        "D. Risk Acceptance: Accept the seasonal stockouts as an unavoidable consequence of maintaining stable employment (Level Strategy)."
+      ],
+      "correct_answer": "A",
+      "explanation": "The problem is capacity overload during peak demand within a Level Production strategy framework. A key goal of the Level Strategy is workforce stability, which avoids high hiring/layoff costs. Subcontracting or Outsourcing is a mitigation technique used to utilize other suppliers as supplemental resources to handle load imbalances and short-term demand increases, thereby preserving the stable internal workforce (Level Strategy objective) while addressing the capacity constraint and minimizing the risk of lost sales. The trade-off is often higher unit costs for the outsourced volume versus the high HR change costs of the Chase strategy (B).",
+      "ctt": "QMCO",
+      "difficulty": "advanced",
+      "apics_terminology": [
+        "Level Production Strategy",
+        "Chase Production Strategy",
+        "Seasonal Demand",
+        "Capacity Overload",
+        "Subcontracting/Outsourcing",
+        "Workforce Stability",
+        "Production Risk Mitigation"
+      ],
+      "learning_objectives": [
+        "Understand trade-offs between workforce stability and production capacity strategies",
+        "Apply subcontracting as risk mitigation to preserve level production while addressing peak demand"
+      ],
+      "topic_area": "Risk Mitigation Strategy - Production Capacity and Workforce",
+      "supply_chain_context": "Level strategy provides workforce stability but creates peak-season capacity risk; subcontracting flexibly supplements internal capacity without destabilizing core workforce."
+    },
+    {
+      "id": "H-QANA-001",
+      "question": "During a quarterly FMEA review of a new production line, the risk management team assigns the following ratings (on a 1 to 10 scale, where 10 is the worst rating) to two identified failure modes:\n\n| Failure Mode | Severity (S) | Occurrence (O) | Detection (D) |\n| :--- | :--- | :--- | :--- |\n| A: Component Failure (High impact) | 8 | 4 | 5 |\n| B: Documentation Error (Low impact) | 3 | 7 | 2 |\n\nWhat is the Risk Priority Number (RPN) for Failure Mode A?",
+      "options": [
+        "A. 64",
+        "B. 160",
+        "C. 140",
+        "D. 80"
+      ],
+      "correct_answer": "B",
+      "explanation": "The Risk Priority Number (RPN) is calculated by multiplying the three scores: Severity (S), Occurrence (O), and Detection (D). For Failure Mode A: RPN = S × O × D = 8 × 4 × 5 = 160. This calculation prioritizes risks based on the combined impact of how severe the failure consequence is, how likely the failure is to occur, and how difficult it is to detect the failure before it reaches the customer. The RPN provides a quantitative basis for risk prioritization.",
+      "ctt": "QANA",
+      "difficulty": "intermediate",
+      "apics_terminology": [
+        "FMEA (Failure Modes and Effects Analysis)",
+        "Risk Priority Number (RPN)",
+        "Severity",
+        "Occurrence",
+        "Detection",
+        "Risk Quantification"
+      ],
+      "learning_objectives": [
+        "Calculate Risk Priority Number using standard FMEA formula",
+        "Understand the multiplicative relationship between severity, occurrence, and detection in risk assessment"
+      ],
+      "topic_area": "FMEA and Risk Priority Number Calculation",
+      "supply_chain_context": "FMEA is a quantitative risk assessment tool; RPN calculation enables objective comparison and prioritization of process/product failure modes."
+    },
+    {
+      "id": "H-QANA-002",
+      "question": "The operations team has identified three distinct supply chain failure modes. Using FMEA principles, the team rates each mode (1-10 scale) to prioritize which process requires the most immediate resource allocation for mitigation.\n\n| Failure Mode | Severity (S) | Occurrence (O) | Detection (D) |\n| :--- | :--- | :--- | :--- |\n| C: Late Supplier Delivery | 5 | 8 | 4 |\n| D: Assembly Error (High cost of rework) | 7 | 3 | 9 |\n| E: Software Glitch (Non-critical system) | 9 | 2 | 8 |\n\nWhich failure mode should be prioritized for action based on the highest Risk Priority Number (RPN)?",
+      "options": [
+        "A. Failure Mode C",
+        "B. Failure Mode D",
+        "C. Failure Mode E",
+        "D. Failure Modes C and D (tie)"
+      ],
+      "correct_answer": "B",
+      "explanation": "Prioritization in FMEA is based on the magnitude of the risk, determined by the highest RPN. Calculate each: RPN (Mode C) = 5 × 8 × 4 = 160; RPN (Mode D) = 7 × 3 × 9 = 189; RPN (Mode E) = 9 × 2 × 8 = 144. Failure Mode D has the highest RPN (189) and therefore represents the highest aggregated risk requiring the most immediate attention and resource application for mitigation. Note that Mode E has high severity but low occurrence and high detection difficulty, while Mode D combines moderate-to-high severity with difficulty in detection, creating the highest overall risk priority.",
+      "ctt": "QANA",
+      "difficulty": "intermediate",
+      "apics_terminology": [
+        "FMEA Prioritization",
+        "Risk Priority Number Comparison",
+        "Failure Mode Ranking",
+        "Resource Allocation Priority"
+      ],
+      "learning_objectives": [
+        "Compare RPN values across multiple failure modes to prioritize mitigation efforts",
+        "Recognize that highest severity alone does not determine priority without considering occurrence and detection"
+      ],
+      "topic_area": "FMEA Risk Prioritization",
+      "supply_chain_context": "RPN prioritization enables operations teams to allocate limited resources to the risks with highest aggregate impact, balancing multiple dimensions of risk."
+    },
+    {
+      "id": "H-QANA-003",
+      "question": "A company operating in a highly regulated industry has set an internal FMEA standard that any potential failure mode with an RPN exceeding 220 requires mandatory redesign or immediate risk avoidance measures. The quality team analyzes two modes:\n\n| Failure Mode | Severity (S) | Occurrence (O) | Detection (D) |\n| :--- | :--- | :--- | :--- |\n| F: Packaging Failure (Leads to customer safety risk) | 10 | 6 | 4 |\n| G: Mislabeling Component (Easily detected internally) | 4 | 5 | 1 |\n\nWhat is the RPN for Failure Mode F, and what action is mandated by the company standard?",
+      "options": [
+        "A. 100; Risk acceptance",
+        "B. 240; Requires mandatory redesign/avoidance",
+        "C. 140; Risk mitigation (reducing occurrence)",
+        "D. 240; Below the organizational risk tolerance limit"
+      ],
+      "correct_answer": "B",
+      "explanation": "The goal of risk assessment is to determine the impact and likelihood of potential failures, often comparing the result against a defined risk tolerance. Calculate the RPN for Failure Mode F: RPN = S × O × D = 10 × 6 × 4 = 240. Since 240 exceeds the mandated RPN threshold of 220, the failure mode is deemed a high impact, high probability risk that should be managed by measures such as Risk Avoidance (mandatory redesign or elimination of the cause) to protect plan objectives from its impact. This illustrates how FMEA thresholds establish organizational risk tolerance and trigger decision rules for risk response.",
+      "ctt": "QANA",
+      "difficulty": "advanced",
+      "apics_terminology": [
+        "RPN Threshold",
+        "Risk Tolerance",
+        "Mandatory Risk Response",
+        "Safety-Critical Failure Mode",
+        "Regulatory Compliance Risk"
+      ],
+      "learning_objectives": [
+        "Calculate and interpret RPN in context of organizational risk tolerance standards",
+        "Understand how FMEA decision thresholds trigger mandatory risk avoidance actions"
+      ],
+      "topic_area": "FMEA and Regulatory Risk Compliance",
+      "supply_chain_context": "Regulated industries use FMEA with established RPN thresholds to ensure safety-critical failures are managed with mandatory redesign/avoidance rather than mitigation or acceptance."
+    }
+  ]
+}

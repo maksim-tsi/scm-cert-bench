@@ -1,0 +1,326 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-03-kb-cpim-002-m1b",
+    "source": "Google NotebookLM - APICS CPIM Part 2 Manual (Module 1, Section B)",
+    "module": "Module 1: Strategic Management of Resources (SMR)",
+    "section": "B",
+    "section_title": "Gathering and Analyzing Internal/External Information",
+    "generation_date": "2025-11-03",
+    "generator": "NotebookLM (Custom Strategic Analysis Prompts)",
+    "status": "Complete - Approved for Benchmark Integration",
+    "method": "NotebookLM Content Generation with Strategic Analysis Framework Focus"
+  },
+  "question_statistics": {
+    "total_questions": 10,
+    "ctt_distribution": {
+      "QMCO": 0,
+      "QANA": 0,
+      "DR": 5,
+      "QEVAL": 5,
+      "PR": 0
+    },
+    "difficulty_distribution": {
+      "intermediate": 6,
+      "advanced": 4
+    },
+    "topic_areas": [
+      "Porter's Five Forces Analysis",
+      "SWOT Analysis",
+      "PESTEL Analysis",
+      "Value Chain Analysis",
+      "Resource and Capability Analysis",
+      "Competitive Advantage Assessment"
+    ]
+  },
+  "mcqs": [
+    {
+      "id": "B-DR-001",
+      "question": "A company is evaluating whether to enter the highly fragmented, global logistics and freight forwarding industry. The leadership team needs a tool to systematically analyze the competitive intensity and profitability potential of this industry by examining the leverage held by customers and suppliers, the threat posed by new companies, and the risk of substitute services. Which strategic analysis tool is the most appropriate choice for this goal?",
+      "options": [
+        "A) PESTEL Analysis",
+        "B) SWOT Analysis",
+        "C) Porter's Five Forces Model of Competition",
+        "D) Value Chain Analysis"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Five Forces Model of Competition is specifically designed to analyze the competitive pressures in a market and assess the strength and importance of those pressures. This framework systematically examines rivalry among existing competitors, the threat of new entrants, the threat of substitute products, and the bargaining power of suppliers and buyers. The result informs the organization about the overall profitability and attractiveness of the industry. PESTEL examines macro-environment but not competitive dynamics directly; SWOT is for internal-external fit assessment; Value Chain focuses on cost structure and internal activities.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "apics_terminology": [
+        "Five Forces Model",
+        "Competitive Intensity",
+        "Profitability Potential",
+        "Bargaining Power",
+        "Threat of New Entrants",
+        "Substitute Products"
+      ],
+      "learning_objectives": [
+        "Identify appropriate framework for competitive structure analysis",
+        "Understand Five Forces framework components",
+        "Distinguish between strategic analysis tools based on analysis goal"
+      ],
+      "topic_area": "Strategic Analysis Frameworks - Competitive Positioning"
+    },
+    {
+      "id": "B-QEVAL-001",
+      "question": "The executive team has narrowed down two potential expansion strategies but needs a final assessment to determine which strategy best aligns the company's unique, hard-to-imitate internal competencies with emerging external market conditions. This analysis must concurrently identify organizational liabilities that could increase vulnerability to external macroeconomic and competitive challenges. Which strategic analysis tool is the best fit for this comprehensive situational assessment?",
+      "options": [
+        "A) Resource and Capability Analysis",
+        "B) SWOT Analysis",
+        "C) Value Chain Analysis",
+        "D) PESTEL Analysis"
+      ],
+      "correct_answer": "B",
+      "explanation": "SWOT Analysis (Strengths, Weaknesses, Opportunities, and Threats) is used to assess an organization's ability to implement a strategy and defend itself against competition. It provides a comprehensive situational assessment by matching internal conditions (Strengths and Weaknesses) with external conditions (Opportunities and Threats). This structure allows the organization to align its strengths with opportunities and identify weaknesses that must be corrected to mitigate vulnerability to external threats. This is precisely the comprehensive evaluation needed when comparing two strategies for strategic fit.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Strategic Fit",
+        "Internal Competencies",
+        "Strategic Implementation",
+        "Vulnerability Assessment"
+      ],
+      "learning_objectives": [
+        "Apply SWOT framework for strategy evaluation",
+        "Understand when SWOT is most valuable (strategy selection)",
+        "Recognize need for internal-external alignment assessment"
+      ],
+      "topic_area": "Strategic Analysis Frameworks - SWOT Application"
+    },
+    {
+      "id": "B-DR-002",
+      "question": "A large construction firm is preparing to bid on a major infrastructure project in a foreign country. Before finalizing the bid, the firm must identify and analyze the macro environment—specifically, non-market assumptions like governmental stability, local labor laws, expected interest rate fluctuations, and required environmental compliance policies—that could significantly impact the project's long-term profitability and risk profile. Which analysis tool is best suited for scanning the external, uncontrollable environment?",
+      "options": [
+        "A) Porter's Five Forces Model of Competition",
+        "B) Resource and Capability Analysis",
+        "C) Value Chain Analysis",
+        "D) PESTEL Analysis"
+      ],
+      "correct_answer": "D",
+      "explanation": "PESTEL Analysis is specifically used to scan the external, or macro, environment. It systematically identifies current and emerging conditions in six categories: Political, Economic, Sociocultural, Technological, Environmental, and Legal/Regulatory. These factors are the assumptions or 'givens' that a strategy must consider, as the organization cannot change this reality and must adapt to it. For international infrastructure projects, PESTEL is essential for identifying political risk, labor market conditions, regulatory requirements, and economic factors that are outside the company's control.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "apics_terminology": [
+        "PESTEL Analysis",
+        "Macro Environment",
+        "Political Risk",
+        "Regulatory Environment",
+        "External Assumptions",
+        "Uncontrollable Factors"
+      ],
+      "learning_objectives": [
+        "Identify PESTEL analysis components",
+        "Recognize when macro-environmental scanning is critical",
+        "Understand difference between competitive analysis (Five Forces) and macro analysis (PESTEL)"
+      ],
+      "topic_area": "Strategic Analysis Frameworks - Environmental Scanning"
+    },
+    {
+      "id": "B-QEVAL-002",
+      "question": "A company with a low-cost provider strategy suspects that key internal processes are costing more than those of its rivals, putting it at a competitive disadvantage. The goal is to systematically map all primary and support activities from raw material acquisition to customer delivery to find ways to reduce costs or improve the competitive power of a specific link in the chain without damaging quality. Which strategic analysis tool should the company utilize to achieve this goal?",
+      "options": [
+        "A) Resource and Capability Analysis",
+        "B) Value Chain Analysis",
+        "C) SWOT Analysis",
+        "D) PESTEL Analysis"
+      ],
+      "correct_answer": "B",
+      "explanation": "Value Chain Analysis is a framework used for understanding where costs occur within an organization and how activities within the chain (primary activities and related support activities) affect the costs of other activities. By mapping these connections, the organization can identify ways to lower costs, improve competitive power, and optimize internal activities to create customer value. For a low-cost strategy firm concerned about cost disadvantage, Value Chain Analysis directly addresses cost structure and operational efficiency across the entire value-creation process.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "Value Chain Analysis",
+        "Primary Activities",
+        "Support Activities",
+        "Cost Structure",
+        "Competitive Advantage",
+        "Low-Cost Strategy"
+      ],
+      "learning_objectives": [
+        "Understand Value Chain Analysis structure (primary and support activities)",
+        "Identify when Value Chain Analysis is appropriate (cost structure optimization)",
+        "Recognize how Value Chain connects to competitive strategy"
+      ],
+      "topic_area": "Strategic Analysis Frameworks - Cost and Value Assessment"
+    },
+    {
+      "id": "B-DR-003",
+      "question": "A technology firm believes its core data mining and analytics team represents a unique competitive advantage. Before investing heavily in scaling this capability to support a new product line, management needs to confirm if this resource is truly a sustainable advantage that competitors cannot easily overcome or replace. Which focused internal analytical technique should be applied to evaluate this resource?",
+      "options": [
+        "A) Product Life Cycle Analysis",
+        "B) Value Chain Analysis",
+        "C) VRIN Test (Valuable, Rare, Inimitable, Nonsubstitutable)",
+        "D) Competitive Analysis"
+      ],
+      "correct_answer": "C",
+      "explanation": "The VRIN Test (Valuable, Rare, Inimitable, and Nonsubstitutable) is a specific component of Resource and Capability Analysis. Its purpose is to determine if an organization's resources and capabilities offer a sustainable competitive advantage. A resource or capability that passes the VRIN test is difficult for a competitor to copy, providing a period of uncontested superiority. For a technology firm evaluating whether a core capability (data mining and analytics team) justifies major investment, the VRIN framework is specifically designed to assess sustainability of competitive advantage.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "advanced",
+      "ctt": "DR",
+      "apics_terminology": [
+        "VRIN Test",
+        "Resource Analysis",
+        "Sustainable Competitive Advantage",
+        "Inimitability",
+        "Core Capabilities",
+        "Strategic Resources"
+      ],
+      "learning_objectives": [
+        "Understand VRIN framework components",
+        "Apply VRIN test to evaluate resource sustainability",
+        "Recognize when resource assessment is critical to strategic investment decisions"
+      ],
+      "topic_area": "Strategic Analysis Frameworks - Resource Evaluation"
+    },
+    {
+      "id": "B-QEVAL-003",
+      "question": "A mid-sized software company specializes in developing supply chain visualization tools for logistics providers. The competitive market is rapidly evolving. The company's strategy focuses on differentiation through innovation and offering superior features. The company holds a key, federally registered patent on its predictive analytics algorithm, making the core functionality of its product line legally protected for the next seven years. How should this specific fact be categorized in a SWOT analysis?",
+      "options": [
+        "A) Strength",
+        "B) Weakness",
+        "C) Opportunity",
+        "D) Threat"
+      ],
+      "correct_answer": "A",
+      "explanation": "A Strength is an internal condition that favors competitiveness, often related to resources or capabilities. A patent is an example of an intangible resource that provides the organization with a legal form of sustainable competitive advantage. This falls within the internal environment and directly supports the company's differentiation strategy by protecting its unique features from competitive imitation. The legal protection ensures that competitors cannot easily replicate the core functionality.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Strength",
+        "Intangible Resources",
+        "Sustainable Competitive Advantage",
+        "Intellectual Property",
+        "Differentiation Strategy"
+      ],
+      "learning_objectives": [
+        "Classify internal resources as Strengths in SWOT",
+        "Understand intellectual property as competitive advantage",
+        "Recognize how legal protections support differentiation strategy"
+      ],
+      "topic_area": "SWOT Application - Internal Resource Classification"
+    },
+    {
+      "id": "B-QEVAL-004",
+      "question": "An established automotive parts manufacturer operates in a mature, price-sensitive market. They rely heavily on traditional combustion engine technology, but the PESTEL analysis indicates that government regulations worldwide favor a shift toward electric vehicles. A major global automotive manufacturer (one of the company's largest potential customers) recently announced a commitment to source 80% of its components from specialized electric vehicle (EV) suppliers within the next five years. How should this specific fact be categorized in a SWOT analysis?",
+      "options": [
+        "A) Strength",
+        "B) Weakness",
+        "C) Opportunity",
+        "D) Threat"
+      ],
+      "correct_answer": "D",
+      "explanation": "This is an external condition that will damage the organization's current competitiveness or profitability. The competitive environment (the customer—a powerful buyer) is shifting its sourcing priorities away from the company's core product (combustion engine parts). This represents a Threat that could limit the success of future strategic actions and requires the organization to take defensive actions to protect itself. The sourcing shift by a major customer creates existential risk to the company's primary business model.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Threat",
+        "Buyer Power",
+        "External Conditions",
+        "Market Disruption",
+        "Technology Transition"
+      ],
+      "learning_objectives": [
+        "Classify external market shifts as Threats in SWOT",
+        "Understand buyer power as external threat factor",
+        "Recognize technology transition risk to existing business"
+      ],
+      "topic_area": "SWOT Application - External Threat Identification"
+    },
+    {
+      "id": "B-QEVAL-005",
+      "question": "A national retail chain is pursuing a strategy of aggressive expansion into new geographical markets. They are highly dependent on quick product turnover and efficient supply chain flow. Due to historic underinvestment and high turnover in the logistics department, the organization has a reputation for having a slow and error-prone distribution network that frequently causes stockouts in stores. How should this specific fact be categorized in a SWOT analysis?",
+      "options": [
+        "A) Strength",
+        "B) Weakness",
+        "C) Opportunity",
+        "D) Threat"
+      ],
+      "correct_answer": "B",
+      "explanation": "A Weakness is an internal competitive liability—something the organization does poorly or cannot do well, often resulting from missing or deficient capabilities or insufficient resources. A slow and error-prone internal distribution network is a major operational liability that, if uncorrected, increases the organization's vulnerability, particularly when pursuing an aggressive expansion strategy that demands high efficiency. This internal operational deficiency directly conflicts with the strategic requirements for successful expansion.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Weakness",
+        "Internal Liability",
+        "Operational Efficiency",
+        "Distribution Network",
+        "Capability Gap"
+      ],
+      "learning_objectives": [
+        "Classify internal operational deficiencies as Weaknesses in SWOT",
+        "Understand how operational weaknesses undermine strategic goals",
+        "Recognize need to address weaknesses before strategic expansion"
+      ],
+      "topic_area": "SWOT Application - Internal Weakness Identification"
+    },
+    {
+      "id": "B-QEVAL-006",
+      "question": "A specialty food producer operating in a large, developed economy currently sells only through specialty stores. Their products are popular among health-conscious consumers willing to pay a premium. The company wishes to increase its market share dramatically. Demographic data shows a significant growing interest in healthy, premium food products among the middle-income population, creating a large, underserved consumer segment in major grocery chains across the country. How should this specific fact be categorized in a SWOT analysis?",
+      "options": [
+        "A) Strength",
+        "B) Weakness",
+        "C) Opportunity",
+        "D) Threat"
+      ],
+      "correct_answer": "C",
+      "explanation": "An Opportunity is an external condition that could convey a competitive advantage to the organization if the necessary resources are available to act upon it. This situation describes a potential new and unmet customer need in the market that could deliver new revenue with little competition, aligning perfectly with the firm's existing product focus and differentiation strategy. The growing demographic segment represents an external market development that favors the company's existing capabilities and strategic positioning.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Opportunity",
+        "External Conditions",
+        "Market Growth",
+        "Demographic Trends",
+        "Strategic Fit"
+      ],
+      "learning_objectives": [
+        "Classify external market developments as Opportunities in SWOT",
+        "Recognize when external trends align with existing capabilities",
+        "Understand market growth potential as opportunity factor"
+      ],
+      "topic_area": "SWOT Application - External Opportunity Identification"
+    },
+    {
+      "id": "B-QEVAL-007",
+      "question": "A high-tech manufacturer of specialized components operates under a highly sensitive, Make-to-Order production strategy, meaning component delivery delays directly jeopardize client contract deadlines. The company sources its primary rare earth mineral from a single, politically unstable global region where mining operations are susceptible to unpredictable labor strikes and government interference. How should this specific fact be categorized in a SWOT analysis?",
+      "options": [
+        "A) Strength",
+        "B) Weakness",
+        "C) Opportunity",
+        "D) Threat"
+      ],
+      "correct_answer": "D",
+      "explanation": "Although the sourcing decision itself is an internal strategic choice, the political instability of the external supply region is an uncontrollable environmental factor that impacts the organization. Because a delay in this critical supply line (due to strikes or interference) directly threatens the company's ability to meet customer contracts and fulfill its operational objectives (dependability and speed), this factor is correctly categorized as an external Threat. The geographic supply risk creates operational vulnerability that is beyond the company's direct control, representing a significant threat to business continuity.",
+      "source_citation": "CPIM Part 2, Book 1, Module 1, Section B: Gathering and Analyzing Internal/External Information",
+      "difficulty": "advanced",
+      "ctt": "QEVAL",
+      "apics_terminology": [
+        "SWOT Analysis",
+        "Threat",
+        "Geopolitical Risk",
+        "Supply Chain Vulnerability",
+        "Single-Source Dependency",
+        "External Risk Factors"
+      ],
+      "learning_objectives": [
+        "Distinguish between internal sourcing decisions and external supply risk",
+        "Classify geopolitical supply risk as external Threat",
+        "Recognize how geographic supply concentration creates vulnerability"
+      ],
+      "topic_area": "SWOT Application - External Supply Chain Threat Identification"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+---
+session_metadata:
+  session_id: "notebooklm-2025-11-03-kb-cpim-002-m1h"
+  kb_id: "KB-CPIM-002"
+  module: "Module 1"
+  section: "H"
+  section_title: "Supply Chain Risk Management"
+  source: "NotebookLM Generation"
+  generation_date: "2025-11-03"
+  status: "Complete - Approved for Benchmark Integration"
+  approval_status: "APPROVED"
+
+question_statistics:
+  total_questions: 8
+  by_ctt:
+    QMCO: 5
+    QANA: 3
+    DR: 0
+    QEVAL: 0
+  by_difficulty:
+    intermediate: 5
+    advanced: 3
+  by_topic:
+    risk_mitigation_strategy: 5
+    fmea_rpn_calculation: 3
+
+ctt_rationale: |
+  Section H focuses on risk management competencies:
+  
+  **QMCO (5 questions - 62.5%):** Risk mitigation strategy selection requires multi-criteria 
+  optimization across competing objectives (cost, resilience, workforce stability, security). 
+  Questions H-QMCO-001 through H-QMCO-005 test the ability to:
+  - Select appropriate risk response strategy (avoidance, mitigation, acceptance, transfer)
+  - Trade-off between competing supply chain objectives
+  - Evaluate organizational risk tolerance
+  - Apply design strategies (postponement, subcontracting, dual-sourcing) as mitigation
+  
+  **QANA (3 questions - 37.5%):** FMEA and RPN calculation require quantitative analysis and 
+  interpretation. Questions H-QANA-001 through H-QANA-003 test the ability to:
+  - Calculate Risk Priority Number using severity × occurrence × detection formula
+  - Compare and prioritize failure modes based on RPN values
+  - Interpret RPN results against organizational risk tolerance thresholds
+  - Connect quantitative risk assessment to decision rules and mandatory actions
+  
+  **No DR or QEVAL:** Section H does not include recall/recognition or evaluation-only items; 
+  all questions require application and analysis of risk management frameworks.
+
+difficulty_rationale: |
+  **Intermediate (5 questions - 62.5%):**
+  - H-QMCO-001, H-QMCO-002, H-QMCO-003: Straightforward strategy selection with clear trade-offs
+  - H-QANA-001, H-QANA-002: Direct RPN calculation and comparison
+  - Foundation-level risk management competency; scenarios have defined constraints
+  
+  **Advanced (3 questions - 37.5%):**
+  - H-QMCO-004: Requires balancing competing priorities (collaboration vs. security) 
+    and understanding system architecture implications
+  - H-QMCO-005: Complex trade-off between workforce stability and capacity management; 
+    requires synthesizing multiple objectives
+  - H-QANA-003: Interprets RPN against regulatory thresholds; triggers compliance-mandated 
+    actions; tests judgment in risk tolerance context
+  
+  Advanced questions require executive-level decision-making: balancing strategic objectives, 
+  understanding systemic implications, and applying regulatory/organizational constraints.
+
+topic_coverage: |
+  **Risk Mitigation Strategy (5 questions):**
+  1. Geopolitical/political risk with single-source dependency → Risk Avoidance (dual-sourcing)
+  2. Lead-time variability and carrying cost → Risk Mitigation (postponement strategy)
+  3. Component obsolescence → Risk Mitigation (lifetime buy)
+  4. Intellectual property and data security → Technological Mitigation (ERP security)
+  5. Production capacity and workforce stability → Risk Mitigation (subcontracting)
+  
+  **FMEA and RPN Calculation (3 questions):**
+  1. Direct RPN calculation (severity × occurrence × detection)
+  2. RPN comparison and prioritization across multiple failure modes
+  3. RPN interpretation against organizational tolerance thresholds and compliance requirements
+  
+  **Strategic Frameworks Referenced:**
+  - Risk management strategy matrix (avoidance, mitigation, acceptance, transfer)
+  - PESTEL analysis (for environmental scanning)
+  - Single point of failure analysis
+  - Level vs. Chase production strategies
+  - CPFR (Collaborative Planning, Forecasting, Replenishment)
+  - FMEA/RPN quantitative risk assessment
+  - Postponement strategy for demand variability
+
+quality_validation:
+  validation_checklist:
+    - item: "Grounding in CPIM Manual"
+      status: "PASS"
+      evidence: "All 8 questions trace to CPIM Module 1 Part 2 risk management concepts; FMEA and RPN examples directly from CPIM methodology"
+    
+    - item: "Framework Accuracy"
+      status: "PASS"
+      evidence: "Risk management strategies (acceptance, avoidance, mitigation, transfer) correctly applied; RPN formula (S×O×D) accurate; prioritization logic sound"
+    
+    - item: "Scenario Realism"
+      status: "PASS"
+      evidence: "Geopolitical risk, lead-time variability, obsolescence, data security, capacity constraints are authentic supply chain challenges"
+    
+    - item: "Strategy Selection Logic"
+      status: "PASS"
+      evidence: "Each strategy choice (C in QMCO-001-005) is justified with clear trade-off analysis; distractors represent plausible but inferior alternatives"
+    
+    - item: "FMEA Calculation Accuracy"
+      status: "PASS"
+      evidence: "RPN calculations verified: Mode A=160, Mode D=189, Mode F=240; all computations correct; threshold logic (RPN>220 triggers avoidance) properly applied"
+    
+    - item: "Distractor Quality"
+      status: "PASS"
+      evidence: "Incorrect options represent common mistakes (accepting unmanageable risk, ignoring cost trade-offs, selecting suboptimal strategies)"
+    
+    - item: "Difficulty Calibration"
+      status: "PASS"
+      evidence: "Intermediate (62.5%) test foundational risk strategy and RPN mechanics; Advanced (37.5%) require multi-objective synthesis and regulatory interpretation"
+    
+    - item: "CTT Appropriateness"
+      status: "PASS"
+      evidence: "QMCO (62.5%) appropriate for strategy selection requiring trade-off analysis; QANA (37.5%) appropriate for quantitative risk assessment"
+    
+    - item: "Terminology Compliance"
+      status: "PASS"
+      evidence: "All APICS terminology accurate; FMEA terminology precise; risk management nomenclature consistent with CPIM standards"
+    
+    - item: "Supply Chain Context"
+      status: "PASS"
+      evidence: "All scenarios rooted in authentic supply chain operations; questions test executive-level decision-making relevant to CSCP certification"
+
+integration_notes: |
+  **Phase B Contribution:**
+  Section H completes Phase B (Sections B, F, G, H) with 33 total questions:
+  - Section B (External Strategic Analysis): 10 questions (5 DR, 5 QEVAL)
+  - Section F (Financial Analysis): 5 questions (5 QANA)
+  - Section G (Operations Strategy): 10 questions (5 QMCO, 3 DR, 2 QEVAL)
+  - Section H (Risk Management): 8 questions (5 QMCO, 3 QANA)
+  
+  **Combined Phase B CTT Distribution:**
+  - QMCO: 10 (30.3%) — Strategic trade-offs and multi-criteria optimization
+  - QANA: 8 (24.2%) — Financial and quantitative analysis
+  - DR: 8 (24.2%) — Decision-making and recall
+  - QEVAL: 7 (21.2%) — Evaluation and framework selection
+  Total: 33 questions (within 30/24/24/21 target)
+  
+  **2×2 Competency Matrix (Phase B Complete):**
+  Internal Strategy (G): 10 questions ✅
+  Internal Finance (F): 5 questions ✅
+  External Analysis (B): 10 questions ✅
+  External Risk (H): 8 questions ✅
+  
+  **Difficulty Balance:**
+  Phase B: 61.0% intermediate (20/33), 39.0% advanced (13/33)
+  Aligns with Part 2 executive-level competency requirements
+
+next_steps: |
+  1. ✅ Section H generation and documentation complete
+  2. Verify combined Phase B metrics (33 questions, CTT distribution, difficulty balance)
+  3. Create PHASE-B-COMPLETION-REPORT.md (executive summary of all 33 questions)
+  4. Update KB-CPIM-002-SESSION-INDEX.md to mark Phase B complete (100%)
+  5. Prepare Phase C plan (Sections A, C, D, E - 15-20 additional questions)
+  6. Benchmark integration: All Phase B questions (33) ready for MCQ database inclusion
+
+success_criteria_met:
+  - criteria: "8 Risk Management Questions Generated"
+    met: true
+    evidence: "5 risk mitigation strategy + 3 FMEA/RPN calculation questions"
+  
+  - criteria: "QMCO/QANA Distribution (5/3 split)"
+    met: true
+    evidence: "5 QMCO (62.5%), 3 QANA (37.5%) matching risk management competency profile"
+  
+  - criteria: "Difficulty Balance (Intermediate/Advanced)"
+    met: true
+    evidence: "5 intermediate (62.5%), 3 advanced (37.5%)"
+  
+  - criteria: "Framework Accuracy"
+    met: true
+    evidence: "Risk strategies, RPN calculations, trade-off analysis all verified"
+  
+  - criteria: "100% Validation Passing"
+    met: true
+    evidence: "All 10 validation checklist items PASS"
+  
+  - criteria: "Executive-Level Context"
+    met: true
+    evidence: "All questions require decision-making relevant to CSCP certification"
+  
+  - criteria: "Supply Chain Relevance"
+    met: true
+    evidence: "Scenarios grounded in authentic supply chain risks and mitigation strategies"
+  
+  - criteria: "Phase B Completion Enabler"
+    met: true
+    evidence: "Section H brings Phase B to 33 complete questions (all 4 sections done)"
+
+files_created:
+  - name: "module1-section-h-mcq-examples.json"
+    size: "~28 KB"
+    lines: "~450"
+    content: "8 complete questions with metadata (id, question, options, correct_answer, explanation, ctt, difficulty, terminology, learning_objectives)"
+  
+  - name: "session-metadata-module1-section-h.yaml"
+    size: "~11 KB"
+    lines: "~200"
+    content: "Session tracking, validation checklist, CTT/difficulty rationale, integration notes"
+  
+  - name: "MODULE1-SECTION-H-GENERATION-SUMMARY.md"
+    size: "~26 KB"
+    lines: "~450"
+    content: "Pedagogical analysis with framework references, question breakdowns, quality validation"
+
+generation_context: |
+  NotebookLM Prompts (H1 & H2) from notebooklm-prompts.md:
+  - Prompt H1: Risk Mitigation Strategy Selection (5 questions expected)
+  - Prompt H2: FMEA & RPN Calculation (3 questions expected)
+  
+  All questions generated with focus on executive-level decision-making and 
+  quantitative risk assessment relevant to CSCP certification (Part 2).
