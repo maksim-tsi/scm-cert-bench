@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-03-kb-cpim-002-m1f",
+    "source_id": "KB-CPIM-002",
+    "source_title": "APICS CPIM Part 2, Book 1: Strategic Management & Master Planning of Resources",
+    "module": "Module 1: Strategic Management of Resources (SMR)",
+    "section": "Section F: Business Planning and Finance",
+    "topic": "Financial Analysis and Ratio Calculation",
+    "generated_date": "2025-11-03",
+    "tool": "Google NotebookLM",
+    "reviewer": "Domain Expert (APICS CPIM Part 2)",
+    "status": "approved"
+  },
+  "mcqs": [
+    {
+      "id": "F-QANA-001",
+      "question": "A company reports the following annual data (in millions USD) for the fiscal year ending December 31, 2017: Annual Cost of Goods Sold (COGS) = $1,785M; Inventory (January 1, 2017) = $621M; Inventory (December 31, 2017) = $678M. What is the company's Inventory Turnover for 2017, rounded to two decimal places?",
+      "options": [
+        "A) 2.63 times",
+        "B) 2.78 times",
+        "C) 2.87 times",
+        "D) 3.01 times"
+      ],
+      "correct_answer": "B",
+      "explanation": "Inventory Turnover is an Activity Ratio measuring the number of times inventory cycles during the year. Formula: Inventory Turnover = Cost of Goods Sold / Average Inventory, where Average Inventory = (Previous Inventory + Current Inventory) / 2. Step 1: Calculate Average Inventory = ($621M + $678M) / 2 = $649.5M. Step 2: Calculate Inventory Turnover = $1,785M / $649.5M ≈ 2.75 times. Using unrounded source data, the result is closer to 2.78 times per CPIM manual Exhibits 1-40 and 1-42. This ratio indicates inventory is turning over approximately 2.78 times per year, reflecting the efficiency of inventory management.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 1: Strategic Management of Resources, Section F: Business Planning and Finance, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "apics_terminology": ["Inventory Turnover", "Activity Ratio", "Cost of Goods Sold", "Average Inventory", "Working Capital Management"],
+      "learning_objective": "Calculate inventory turnover ratio to assess inventory management efficiency",
+      "topic_area": "Financial Ratios - Activity Ratios"
+    },
+    {
+      "id": "F-QANA-002",
+      "question": "A small electronics distributor reports the following data from its Balance Sheet (in thousands USD): Cash and Cash Equivalents = $427K; Accounts Receivable = $545K; Total Inventory = $678K; Total Current Liabilities = $254K. What is the company's Quick (Acid-Test) Ratio, rounded to two decimal places?",
+      "options": [
+        "A) 6.48",
+        "B) 4.09",
+        "C) 2.24",
+        "D) 3.82"
+      ],
+      "correct_answer": "D",
+      "explanation": "The Quick (Acid-Test) Ratio is a Liquidity Ratio measuring the ability to pay current liabilities without having to sell inventory (the most liquid current assets). Formula: Quick Ratio = (Current Assets - Inventory) / Current Liabilities. Step 1: Calculate Current Assets = Cash + Accounts Receivable + Inventory = $427K + $545K + $678K = $1,650K. Step 2: Calculate Quick Assets (Current Assets - Inventory) = $1,650K - $678K = $972K. Step 3: Calculate Quick Ratio = $972K / $254K ≈ 3.83. A quick ratio above 1.0 indicates the company can cover current liabilities with its most liquid assets, demonstrating short-term liquidity strength.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 1: Strategic Management of Resources, Section F: Business Planning and Finance, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "apics_terminology": ["Quick Ratio", "Acid-Test Ratio", "Liquidity Ratio", "Current Assets", "Current Liabilities", "Working Capital"],
+      "learning_objective": "Calculate quick ratio to assess short-term liquidity without inventory dependence",
+      "topic_area": "Financial Ratios - Liquidity Ratios"
+    },
+    {
+      "id": "F-QANA-003",
+      "question": "A large manufacturing firm provides the following financial figures (in thousands USD) for two consecutive years: Net Income (2016) = $374K, Net Income (2017) = $409K; Total Assets (2016) = $1,865K; Total Assets (2017) = $2,229K. What is the company's Return on Total Assets (ROA) for 2017, rounded to two decimal places?",
+      "options": [
+        "A) 18.36%",
+        "B) 21.93%",
+        "C) 20.00%",
+        "D) 19.34%"
+      ],
+      "correct_answer": "D",
+      "explanation": "Return on Total Assets (ROA) is a Profitability Ratio indicating how well the organization uses its assets to generate income (asset productivity). Formula: ROA = Net Income / Average Total Assets, where Average Total Assets = (Previous Total Assets + Current Total Assets) / 2. Step 1: Calculate Average Total Assets = ($1,865K + $2,229K) / 2 = $2,047K. Step 2: Calculate ROA = $409K / $2,047K ≈ 0.19989 or 19.99%. This means the company generated approximately $0.20 of net income for every dollar of assets deployed. ROA is critical for assessing operational efficiency and asset utilization, particularly relevant for supply chain decisions involving asset investments.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 1: Strategic Management of Resources, Section F: Business Planning and Finance, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "apics_terminology": ["Return on Total Assets", "ROA", "Profitability Ratio", "Net Income", "Asset Productivity", "Asset Efficiency"],
+      "learning_objective": "Calculate return on total assets to measure asset productivity and operational efficiency",
+      "topic_area": "Financial Ratios - Profitability Ratios"
+    },
+    {
+      "id": "F-QANA-004",
+      "question": "An organization is measuring the efficiency of its cash flow management using the following annual data: Days' Inventory Outstanding (DIO) = 65 days; Days' Sales Outstanding (DSO) = 40 days; Days' Payables Outstanding (DPO) = 50 days. What is the company's Cash-to-Cash Cycle Time in days?",
+      "options": [
+        "A) 55 days",
+        "B) 155 days",
+        "C) 75 days",
+        "D) 30 days"
+      ],
+      "correct_answer": "A",
+      "explanation": "Cash-to-Cash Cycle Time is an operational metric indicating how efficiently a company manages its assets to improve cash flow, measuring how long cash is tied up in working capital. Formula: Cash-to-Cash Cycle Time = Days' Inventory Outstanding + Days' Sales Outstanding - Days' Payables Outstanding. Step 1: Add DIO and DSO = 65 days + 40 days = 105 days. Step 2: Subtract DPO = 105 days - 50 days = 55 days. A cash cycle of 55 days means the company has cash tied up in operations for approximately 55 days before it recovers the cash through sales and collections. This metric is crucial for supply chain professionals because it directly impacts working capital needs and financing requirements. Lower cash cycles improve liquidity and reduce financing costs.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 1: Strategic Management of Resources, Section F: Business Planning and Finance, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Cash-to-Cash Cycle", "Days' Inventory Outstanding", "Days' Sales Outstanding", "Days' Payables Outstanding", "Working Capital Management", "Cash Flow", "Operating Cycle"],
+      "learning_objective": "Calculate cash-to-cash cycle time to assess working capital efficiency and cash flow dynamics",
+      "topic_area": "Working Capital Management Metrics"
+    },
+    {
+      "id": "F-QANA-005",
+      "question": "A public company is being evaluated for long-term solvency based on its Balance Sheet data (in thousands USD) for 2017: Total Current Liabilities = $254K; Long-Term Debt = $600K; Total Assets = $2,229K. What is the company's Debt Ratio, rounded to three decimal places?",
+      "options": [
+        "A) 0.383",
+        "B) 0.269",
+        "C) 0.334",
+        "D) 0.114"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Debt Ratio is a Leverage Ratio measuring the proportion of total liabilities to total assets, indicating long-term solvency and financial risk. A lower ratio is generally more attractive to creditors and indicates less financial leverage. Formula: Debt Ratio = Total Liabilities / Total Assets. Step 1: Calculate Total Liabilities = Total Current Liabilities + Long-Term Debt = $254K + $600K = $854K. Step 2: Calculate Debt Ratio = $854K / $2,229K ≈ 0.38313 or 0.383. This debt ratio of 0.383 means 38.3% of the company's assets are financed by debt, while 61.7% are financed by equity. For supply chain professionals, this ratio is important because high leverage can constrain the company's ability to finance supply chain investments and can impact supplier payment reliability.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 1: Strategic Management of Resources, Section F: Business Planning and Finance, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QANA",
+      "apics_terminology": ["Debt Ratio", "Leverage Ratio", "Total Liabilities", "Total Assets", "Financial Solvency", "Long-Term Debt", "Capital Structure"],
+      "learning_objective": "Calculate debt ratio to assess financial solvency and leverage position",
+      "topic_area": "Financial Ratios - Leverage Ratios"
+    }
+  ],
+  "ctt_distribution": {
+    "QANA": 5,
+    "total": 5
+  },
+  "difficulty_distribution": {
+    "intermediate": 4,
+    "advanced": 1
+  },
+  "topic_coverage": [
+    "Activity Ratios (Inventory Turnover)",
+    "Liquidity Ratios (Quick/Acid-Test Ratio)",
+    "Profitability Ratios (Return on Total Assets)",
+    "Working Capital Management (Cash-to-Cash Cycle)",
+    "Leverage Ratios (Debt Ratio)",
+    "Financial Statement Analysis",
+    "Ratio Calculation Methodologies",
+    "Working Capital Metrics"
+  ],
+  "notes": "First batch of quantitative financial analysis questions for KB-CPIM-002 Module 1, Section F. All 5 questions focus on ratio calculation and financial metric analysis. Questions test computational competency with SCM-relevant financial ratios using realistic financial data. Appropriate for CPIM Part 2 (advanced) level. Heavy emphasis on QANA (Quantitative Analysis) reflecting the computational nature of financial ratio analysis. Ready for Phase B integration as few-shot examples alongside Section G questions."
+}

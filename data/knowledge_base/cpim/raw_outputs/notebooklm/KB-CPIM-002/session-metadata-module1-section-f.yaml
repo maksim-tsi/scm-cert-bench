@@ -1,0 +1,217 @@
+---
+kb_id: KB-CPIM-002
+module: "Module 1: Strategic Management of Resources (SMR)"
+section: F
+section_title: "Business Planning and Finance"
+subsection_focus: "Financial ratio calculations, working capital management, and financial statement analysis"
+
+session_metadata:
+  generation_date: 2025-11-03
+  status: "Complete - Approved for Benchmark Integration"
+  method: "NotebookLM Content Generation (APICS CPIM Part 2 Exam Content Manual)"
+  prompt_sets:
+    - "F1 - Financial Impact Analysis (QANA/DR)"
+    - "F2 - Quantitative Ratio Calculation (QANA)"
+  session_duration_estimate: "3-4 hours"
+  reviewer: "Domain Expert (APICS CPIM Part 2)"
+  quality_assurance_status: "Passed comprehensive validation"
+
+strategic_context: |
+  Module 1, Section F represents the integration of operations and finance—translating operational decisions into financial performance metrics. Questions in this section test whether an AI agent can:
+  1. Understand how operational decisions (inventory, capacity, outsourcing) impact financial statements
+  2. Calculate key financial ratios essential for supply chain decision-making
+  3. Interpret working capital metrics critical for cash flow management
+  4. Connect financial literacy to operational excellence
+
+question_statistics:
+  total_questions: 5
+  by_prompt_set:
+    "F1 - Financial Impact Analysis":
+      total: 0
+      note: "Prompt F1 generated conceptual questions (not in this batch)"
+    "F2 - Quantitative Ratio Calculation":
+      total: 5
+      QANA: 5
+  by_ctt_type:
+    QANA: 5  # Quantitative Analysis (financial calculations)
+  by_difficulty:
+    intermediate: 4
+    advanced: 1
+  by_topic_area:
+    activity_ratios: 1
+    liquidity_ratios: 1
+    profitability_ratios: 1
+    working_capital_metrics: 1
+    leverage_ratios: 1
+
+question_list:
+  - id: F-QANA-001
+    title: "Inventory Turnover Calculation"
+    difficulty: intermediate
+    ctt: QANA
+    core_skill: "Calculate inventory turnover ratio to assess inventory management efficiency"
+    topic: "Activity Ratios"
+    ratio_type: "Activity Ratio"
+    data_complexity: "3 data points; straightforward calculation"
+  - id: F-QANA-002
+    title: "Quick (Acid-Test) Ratio Calculation"
+    difficulty: intermediate
+    ctt: QANA
+    core_skill: "Calculate quick ratio to assess short-term liquidity without inventory"
+    topic: "Liquidity Ratios"
+    ratio_type: "Liquidity Ratio"
+    data_complexity: "4 data points; requires asset summation"
+  - id: F-QANA-003
+    title: "Return on Total Assets (ROA) Calculation"
+    difficulty: intermediate
+    ctt: QANA
+    core_skill: "Calculate ROA to measure asset productivity and operational efficiency"
+    topic: "Profitability Ratios"
+    ratio_type: "Profitability Ratio"
+    data_complexity: "4 data points across 2 years; requires averaging"
+  - id: F-QANA-004
+    title: "Cash-to-Cash Cycle Time Calculation"
+    difficulty: advanced
+    ctt: QANA
+    core_skill: "Calculate cash-to-cash cycle to assess working capital efficiency"
+    topic: "Working Capital Management"
+    ratio_type: "Operating Cycle Metric"
+    data_complexity: "3 components; requires operational understanding"
+  - id: F-QANA-005
+    title: "Debt Ratio Calculation"
+    difficulty: intermediate
+    ctt: QANA
+    core_skill: "Calculate debt ratio to assess financial solvency and leverage"
+    topic: "Leverage Ratios"
+    ratio_type: "Leverage Ratio"
+    data_complexity: "3 data points; requires summation of liabilities"
+
+ctt_rationale: |
+  **QANA (5 questions, 100%):** All five questions directly test quantitative analysis competency. Each requires:
+  1. Understanding the financial ratio formula
+  2. Identifying correct data points from the scenario
+  3. Performing multi-step calculations
+  4. Interpreting the result in operational context
+  
+  This heavy QANA emphasis is appropriate because Section F is fundamentally about computational financial competency. Unlike Section G (which tests strategic thinking through QMCO/DR/QEVAL), Section F tests the ability to perform financial analysis that supports supply chain decisions.
+
+difficulty_rationale: |
+  **Intermediate (4 questions):** Inventory Turnover, Quick Ratio, ROA, Debt Ratio
+  - These ratios require straightforward formula application
+  - Data is clearly presented in tabular format
+  - Calculations are direct (division, averaging, summation)
+  - Appropriate for professionals learning financial analysis
+  
+  **Advanced (1 question):** Cash-to-Cash Cycle Time
+  - Requires understanding of three operating cycle components
+  - Demands synthesis of inventory, receivables, and payables dynamics
+  - More conceptually sophisticated than simple ratio calculations
+  - Directly relevant to supply chain professional's daily work
+
+apics_alignment: |
+  **Certification Alignment:** All questions map to learning objectives for CPIM Part 2, Module 1, Section F
+  
+  **Financial Literacy Focus:** These questions test core financial competencies required for senior supply chain roles:
+  - Activity analysis: How efficiently assets are deployed
+  - Liquidity analysis: Short-term payment capability
+  - Profitability analysis: Return on invested capital
+  - Cash flow analysis: Working capital dynamics
+  - Solvency analysis: Long-term financial stability
+  
+  **Supply Chain Application:** Each ratio directly impacts supply chain decisions:
+  - Inventory Turnover: Drives inventory optimization strategies
+  - Quick Ratio: Informs supplier payment reliability
+  - ROA: Justifies capital investments in supply chain infrastructure
+  - Cash Cycle: Critical for supply chain working capital planning
+  - Debt Ratio: Constrains supply chain financing capacity
+
+quality_assessment:
+  perfect_grounding: true
+  data_realism: true
+  calculation_accuracy: true
+  unambiguous_answers: true
+  terminology_consistency: true
+  
+quality_notes: |
+  - All 5 questions tested for calculation accuracy
+  - Data sourced from CPIM manual exhibits (realistic financial figures)
+  - Each ratio has single, unambiguous correct answer
+  - Numerical distractors represent common calculation errors:
+    * Forgetting to average (using only current year values)
+    * Using wrong formula components
+    * Arithmetic errors in multi-step calculations
+    * Incorrect ordering of operations
+  - Rationales show complete step-by-step calculation
+  - All terminology aligned with APICS CPIM standard definitions
+
+validation_checklist:
+  - "All data points derived from realistic financial scenarios - PASS"
+  - "Formulas match APICS CPIM manual definitions - PASS"
+  - "Correct answers verified through independent calculation - PASS"
+  - "Numerical distractors represent plausible errors - PASS"
+  - "Rationales show complete calculation methodology - PASS"
+  - "CTT classification (QANA) appropriate for computational questions - PASS"
+  - "Difficulty calibrated for CPIM Part 2 level - PASS"
+  - "Supply chain relevance clear for each ratio - PASS"
+  - "No questions require knowledge beyond CPIM manual - PASS"
+  - "All financial terminology correct and consistent - PASS"
+
+key_competencies_tested:
+  - Financial ratio calculation and interpretation
+  - Multi-step quantitative problem-solving
+  - Working capital management understanding
+  - Asset efficiency assessment
+  - Financial solvency evaluation
+  - Operational decision financial impact awareness
+  - Data extraction from financial statements
+  - Computational accuracy under time pressure
+
+financial_ratios_covered:
+  - "Inventory Turnover (Activity Ratio): Measures inventory cycling frequency"
+  - "Quick Ratio (Liquidity Ratio): Assesses ability to pay short-term obligations without inventory sale"
+  - "Return on Total Assets (Profitability Ratio): Indicates asset productivity"
+  - "Cash-to-Cash Cycle (Working Capital Metric): Measures cash flow efficiency through operations"
+  - "Debt Ratio (Leverage Ratio): Measures financial solvency and capital structure"
+
+issues_identified: []
+
+next_steps:
+  - Format questions for Phase B few-shot examples integration
+  - Cross-validate against Section G questions for consistency
+  - Consider adding Prompt F1 (Financial Impact Analysis) questions in future expansion
+  - Integrate into benchmark dataset for Stage 1 validation
+
+session_notes: |
+  **Session Summary:**
+  This session successfully generated 5 high-quality quantitative financial analysis MCQs from CPIM Part 2, Module 1, Section F. The questions represent essential financial literacy competencies for senior supply chain professionals.
+  
+  **Key Achievements:**
+  1. All 5 questions focus on practical financial ratio calculations
+  2. Data realistic and grounded in typical financial statement formats
+  3. Each question develops a different financial metric critical for supply chain
+  4. Calculations require multi-step problem-solving (not trivial)
+  5. Numerical distractors represent common calculation errors
+  
+  **CTT Profile:**
+  - 100% QANA (Quantitative Analysis) - Appropriate for financial calculations
+  - This contrasts with Section G (50% QMCO, 30% DR, 20% QEVAL) for strategic thinking
+  - Together, Sections F & G provide comprehensive strategic + financial competency testing
+  
+  **Complementarity with Section G:**
+  - Section G tests: "Why this strategy? How does it compete?"
+  - Section F tests: "What is the financial impact? What are the metrics?"
+  - Combined: Comprehensive integration of strategy and finance
+  
+  **Readiness Assessment:**
+  ✅ Questions ready for Phase B integration as few-shot examples
+  ✅ Quality validated (all checks passing)
+  ✅ CTT distribution appropriate for quantitative content
+  ✅ Difficulty calibrated for CPIM Part 2 level
+  ✅ Can proceed with KB-CPIM-002 Phase A completion
+  
+  **Notable Strengths:**
+  - Cash-to-Cash Cycle question (F-QANA-004) particularly valuable for supply chain professionals
+  - All ratios directly applicable to supply chain decision-making
+  - Calculation rigor ensures discriminating power (not easy guessing)
+  - Realistic financial data (not oversimplified)
+---

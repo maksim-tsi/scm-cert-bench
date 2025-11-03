@@ -1411,3 +1411,384 @@ Section G: Inventory Management (Stock Policies)
 ---
 
 **Note:** This prompt suite represents the operationalization of ADR-003's Phase A strategy. It is a core methodological asset that ensures reproducibility and quality consistency across all textbook and certification-based MCQ generation efforts.
+
+---
+
+## KB-CPIM-002 Specialized Prompts (CPIM Part 2, Book 1: Strategic Management & Master Planning)
+
+**Target Source:** APICS CPIM Exam Content Manual - Part 2, Book 1 (Version 6.0, 2018)  
+**Focus:** Strategic thinking, financial integration, and executive-level supply chain decision-making  
+**Key Topics:** Business strategy, operations strategy alignment, financial analysis, S&OP, advanced planning  
+**Target CTTs:** QDES (Design), QEVAL (Evaluation), QMCO (Multi-Criteria Optimization), QANA (Analysis), DR (Diagnostic Reasoning)
+
+### Overview
+
+CPIM Part 2, Book 1 represents the strategic apex of APICS certification, elevating professionals from tactical execution to strategic leadership. This manual introduces financial literacy, executive-level decision frameworks, and the integration of operations strategy with business strategy—competencies completely absent from Part 1.
+
+**Critical Distinction from Part 1:**
+- Part 1 answers **"How do we execute the plan?"** (MPS, MRP, CRP mechanics)
+- Part 2 answers **"Why this strategy?"** and **"How does it impact the business?"** (strategic rationale, financial impact)
+
+### Strategic Rationale
+
+By focusing on **Module 1, Section G (Operations Strategy Alignment)** and **Module 1, Section F (Business Planning & Finance)**, we generate questions that:
+
+1. **Test Strategic Competence:** Move beyond operational mechanics to strategic trade-offs
+2. **Integrate Financial Literacy:** Connect operational decisions to financial statement impacts
+3. **Evaluate Executive Judgment:** Test ability to align operations with competitive priorities
+4. **Assess Business Acumen:** Require understanding of how SCM decisions affect business performance
+
+These sections are **uniquely Part 2** and do not retread Part 1 ground. They enable us to test whether an AI agent can think like a COO or CFO, not just a production planner.
+
+---
+
+### Module 1, Section G: "Aligning the Operations Strategy"
+
+**Section Focus:** Translating business strategy into operational decisions about capacity, supply networks, technology, and competitive priorities  
+**Target CTTs:** QMCO (Multi-Criteria Optimization), QDES (Design), DR (Diagnostic), QEVAL (Evaluation)  
+**Strategic Importance:** This is where "strategy becomes real"—the bridge between boardroom vision and factory floor execution
+
+---
+
+#### Prompt 1: The "Strategic Trade-Off" Prompt (for QMCO)
+
+**Target CTT:** Quantitative Multi-Criteria Optimization (QMCO)  
+**Output:** 5 questions per session
+
+```
+Act as a Chief Operations Officer (COO) presenting to the executive board. Based *only* on the principles in the uploaded **APICS CPIM Part 2 Manual**, generate **5** strategic, multiple-choice questions from **Module 1, Section G: Aligning the Operations Strategy**.
+
+**Each question must present a scenario that requires a decision based on a key strategic trade-off, such as:**
+- Choosing between a 'lead' vs. a 'lag' capacity strategy in a growing market.
+- Deciding whether to optimize the supply network for 'cost' vs. 'flexibility'.
+- Evaluating the trade-off between investing in process technology for efficiency vs. maintaining a flexible, less automated system.
+
+For each question, provide the scenario, four plausible strategic choices, the correct answer letter, and a rationale explaining the best decision based on the company's stated competitive priorities.
+```
+
+**Design Notes:**
+- Tests executive-level capacity strategy decisions (lead/lag/match)
+- Requires understanding of operations performance objectives and their trade-offs
+- Scenarios must present genuine competing objectives with contextual constraints
+- Options should represent valid strategic choices with different risk/reward profiles
+- Rationales must explain how competitive priorities drive optimal choice
+- Focus on decisions that impact multi-year strategic plans and capital investments
+
+**Key Strategic Trade-Offs to Test:**
+- **Capacity Strategy:** Lead (growth-oriented, risky) vs. Lag (conservative, foregoes opportunities) vs. Match (balanced)
+- **Supply Network:** Cost efficiency vs. Flexibility vs. Resilience
+- **Process Technology:** Automation/efficiency vs. Flexibility/responsiveness
+- **Make-or-Buy:** Control/capability vs. Cost/focus
+- **Vertical Integration:** Control/margin vs. Flexibility/capital efficiency
+
+**Expected Question Distribution:**
+- 2 questions on capacity strategy (lead/lag/match decisions)
+- 2 questions on supply network optimization (cost/flexibility/resilience)
+- 1 question on process technology investment (automation vs. flexibility)
+
+---
+
+#### Prompt 2: The "Order Winners & Qualifiers" Prompt (for DR & QEVAL)
+
+**Target CTTs:** Diagnostic Reasoning (DR), Qualitative Evaluation (QEVAL)  
+**Output:** 5 questions per session
+
+```
+Now, focus on competitive positioning. Based *only* on the concepts in **Module 1, Section G**, create **5** multiple-choice questions that test the understanding of 'Order Qualifiers' and 'Order Winners'.
+
+**Each scenario should:**
+1. Describe a company operating in a specific market (e.g., a low-cost commodity market, a high-service B2B market).
+2. Ask the user to identify which operational performance objective (Quality, Speed, Dependability, Flexibility, or Cost) is most likely the **Order Winner** for that market.
+
+For each question, provide the scenario, four options (each being a different performance objective), the correct answer letter, and a clear rationale explaining the link between the market environment and the identified Order Winner.
+```
+
+**Design Notes:**
+- Tests strategic understanding of competitive priorities framework
+- Requires diagnosis of market dynamics to identify winning competitive factors
+- Scenarios must clearly signal market characteristics (commodity vs. differentiated, B2B vs. B2C, etc.)
+- Options represent the five operations performance objectives: Quality, Speed, Dependability, Flexibility, Cost
+- Rationales must explain the distinction between order qualifiers (table stakes) and order winners (differentiators)
+- Critical for testing whether AI understands strategic positioning, not just operational execution
+
+**Order Winners vs. Qualifiers Framework:**
+- **Order Qualifiers:** Minimum standards required to compete (e.g., ISO 9001 certification)
+- **Order Winners:** Dimensions that actually win customer orders (e.g., fastest delivery in industry)
+- **Relationship to Strategy:** Order winners drive operations strategy priorities
+
+**Market Context Examples:**
+- **Low-cost commodity market:** Cost is order winner, quality is qualifier
+- **Fashion/fast-moving market:** Speed and flexibility are order winners
+- **Critical safety components:** Quality and dependability are order winners
+- **High-service B2B market:** Dependability and flexibility are order winners
+- **Price-sensitive consumer goods:** Cost is order winner
+
+**Expected Question Distribution:**
+- 5 questions covering different market contexts
+- Each question tests ability to diagnose market-appropriate competitive priority
+- Mix of manufacturing and service contexts
+- International and domestic market scenarios
+
+---
+
+### Module 1, Section F: "Business Planning and Finance"
+
+**Section Focus:** Financial literacy for supply chain professionals—reading financial statements, understanding operational impacts on financial performance, calculating key ratios  
+**Target CTTs:** QANA (Analysis), DR (Diagnostic), PR (Recall)  
+**Strategic Importance:** Enables supply chain professionals to "speak CFO"—connecting operational decisions to business outcomes
+
+**Why This Section is Critical:**
+- **Unique to Part 2:** Financial integration is completely new content vs. Part 1
+- **Executive Competency:** Senior SCM roles require understanding of financial impact
+- **Cross-Functional:** Tests ability to bridge operations and finance domains
+- **Business Acumen:** Differentiates strategic thinkers from tactical executors
+
+---
+
+#### Prompt 1: The "Financial Impact Analysis" Prompt (for QANA & DR)
+
+**Target CTTs:** Quantitative Analysis (QANA), Diagnostic Reasoning (DR)  
+**Output:** 5 questions per session
+
+```
+Act as a Supply Chain Financial Analyst. Based *only* on the concepts in the uploaded **APICS CPIM Part 2 Manual**, generate **5** multiple-choice questions from **Module 1, Section F: Business Planning and Finance**.
+
+**Each question must describe an operational change and ask the user to identify the most likely impact on a specific financial statement.** For example:
+- "A company successfully implements a program to reduce its inventory levels by 30%. Which of the following would be the most direct and significant impact on its financial statements?" (Correct Answer: An increase in the Cash Flow from Operations).
+- "A company invests in a new automated warehouse. How would this investment be primarily reflected on the Balance Sheet?" (Correct Answer: An increase in Assets).
+
+For each question, provide the scenario, four plausible financial impacts, the correct answer letter, and a rationale explaining the accounting logic.
+```
+
+**Design Notes:**
+- Tests causal understanding of operational → financial impacts
+- Requires knowledge of all three financial statements (Income, Balance Sheet, Cash Flow)
+- Scenarios must be realistic SCM operational changes (inventory reduction, capacity investment, supplier payment terms, etc.)
+- Options should span different financial statement categories to test precise understanding
+- Rationales must explain accounting mechanics (e.g., inventory reduction → working capital release → cash flow increase)
+- Critical for testing business-level thinking vs. purely operational thinking
+
+**Key Operational → Financial Relationships to Test:**
+1. **Inventory Reduction:**
+   - Balance Sheet: Decrease in Current Assets (Inventory)
+   - Cash Flow Statement: Increase in Cash Flow from Operations (working capital release)
+   - Income Statement: Potentially lower COGS if obsolescence avoided
+
+2. **Capital Investment (equipment, facilities):**
+   - Balance Sheet: Increase in Fixed Assets
+   - Cash Flow Statement: Decrease in Cash Flow from Investing Activities
+   - Income Statement: Future depreciation expense increases
+
+3. **Supplier Payment Terms Extension:**
+   - Balance Sheet: Increase in Accounts Payable (Current Liabilities)
+   - Cash Flow Statement: Increase in Cash Flow from Operations (delayed payment)
+   - Income Statement: No direct impact
+
+4. **Customer Payment Terms Reduction:**
+   - Balance Sheet: Decrease in Accounts Receivable (Current Assets)
+   - Cash Flow Statement: Increase in Cash Flow from Operations (faster collection)
+   - Income Statement: No direct impact
+
+5. **Outsourcing Decision:**
+   - Income Statement: COGS changes (fixed → variable cost structure)
+   - Balance Sheet: Decrease in Fixed Assets if selling equipment
+   - Cash Flow Statement: Potentially improved cash flow from asset sale
+
+**Expected Question Distribution:**
+- 2 questions on inventory-related impacts (most common SCM financial lever)
+- 1 question on capital investment
+- 1 question on working capital management (payables/receivables)
+- 1 question on cost structure changes (outsourcing, automation)
+
+---
+
+#### Prompt 2: The "Ratio Calculation" Prompt (for QANA)
+
+**Target CTT:** Quantitative Analysis (QANA)  
+**Output:** 5 questions per session
+
+```
+Now, let's create quantitative questions. Based *only* on the formulas and definitions in **Module 1, Section F**, generate **5** multiple-choice questions that require the calculation of a key financial or operational ratio.
+
+**Each question must provide a simplified financial statement snippet** (e.g., values for Revenue, Cost of Goods Sold, Average Inventory, Accounts Receivable).
+
+**The question should ask the user to calculate a specific metric, such as:**
+- Inventory Turns
+- Days of Supply
+- Cash-to-Cash Cycle Time
+
+For each question, provide the necessary data, four numerical options, the correct answer letter, and a rationale showing the formula and step-by-step calculation.
+```
+
+**Design Notes:**
+- Tests computational competency with SCM-relevant financial ratios
+- Requires step-by-step calculation in rationale for validation
+- Numerical distractors should represent common calculation errors
+- Formulas must match APICS standard definitions from CPIM manual
+- Data presentation should be clear and realistic (simplified but not trivial)
+- Critical for testing whether AI can perform quantitative analysis beyond pure operational metrics
+
+**Key Ratios to Test:**
+
+1. **Inventory Turns (Inventory Turnover Ratio):**
+   - Formula: `Cost of Goods Sold / Average Inventory`
+   - Interpretation: Higher = more efficient inventory management
+   - Typical range: 4-12 turns/year (varies by industry)
+
+2. **Days of Supply (Days Inventory Outstanding):**
+   - Formula: `(Average Inventory / Cost of Goods Sold) × 365`
+   - Interpretation: Lower = less inventory held
+   - Typical range: 30-90 days (varies by industry)
+
+3. **Cash-to-Cash Cycle Time:**
+   - Formula: `Days Inventory Outstanding + Days Sales Outstanding - Days Payable Outstanding`
+   - Interpretation: Lower = better working capital efficiency
+   - Components: DIO (inventory), DSO (receivables), DPO (payables)
+
+4. **Return on Assets (ROA):**
+   - Formula: `Net Income / Total Assets`
+   - Interpretation: Higher = better asset utilization
+   - Supply chain impact: Inventory reduction improves ROA
+
+5. **Asset Turnover:**
+   - Formula: `Revenue / Total Assets`
+   - Interpretation: Higher = more efficient asset use
+   - Supply chain impact: Lean operations increase turnover
+
+**Expected Question Distribution:**
+- 2 questions on Inventory Turns / Days of Supply (core SCM metrics)
+- 1 question on Cash-to-Cash Cycle Time (advanced working capital metric)
+- 1 question on ROA or Asset Turnover (business performance metrics)
+- 1 question on profitability ratios (Gross Margin, Operating Margin)
+
+**Calculation Complexity Guidelines:**
+- Use realistic but simplified numbers (avoid excessive decimals)
+- Provide all necessary data in clear tabular format
+- Ensure one unambiguous correct answer
+- Create distractors that reflect common errors:
+  - Wrong formula applied (e.g., Revenue instead of COGS)
+  - Arithmetic error (e.g., forgot to multiply by 365 for days)
+  - Inverted ratio (e.g., Inventory/COGS instead of COGS/Inventory)
+  - Incomplete calculation (e.g., forgot one component of Cash-to-Cash cycle)
+
+---
+
+### Execution Workflow for KB-CPIM-002
+
+#### Session 1: Module 1, Section G - Operations Strategy (Strategic Trade-Offs)
+
+1. **Upload Source:** Load `cpim-part-2-1.md` to NotebookLM
+2. **Focus Area:** Module 1, Section G: Aligning the Operations Strategy
+3. **Run Prompts:**
+   - Prompt 1: Strategic Trade-Off (QMCO) → 5 questions
+   - Prompt 2: Order Winners & Qualifiers (DR/QEVAL) → 5 questions
+4. **Expected Output:** ~10 questions testing strategic decision-making
+5. **CTT Distribution:** 5 QMCO, 3 DR, 2 QEVAL
+
+#### Session 2: Module 1, Section F - Business Planning & Finance (Financial Impact)
+
+1. **Upload Source:** Same `cpim-part-2-1.md` file
+2. **Focus Area:** Module 1, Section F: Business Planning and Finance
+3. **Run Prompts:**
+   - Prompt 1: Financial Impact Analysis (QANA/DR) → 5 questions
+   - Prompt 2: Ratio Calculation (QANA) → 5 questions
+4. **Expected Output:** ~10 questions testing financial literacy
+5. **CTT Distribution:** 8 QANA, 2 DR
+
+#### Curation Process
+
+**Quality Criteria (All must be met):**
+- ✅ Strategic-level complexity (not tactical Part 1 rehash)
+- ✅ Clear competitive priorities or financial logic in rationale
+- ✅ Realistic executive/senior manager decision context
+- ✅ Plausible distractors representing valid but suboptimal choices
+- ✅ APICS terminology and framework alignment
+- ✅ No external knowledge required beyond CPIM manual
+- ✅ Unambiguous correct answer with strong rationale
+
+**Target Curation:**
+- Review all ~20 questions generated
+- Select best 12-15 for inclusion in benchmark
+- Ensure balanced CTT distribution
+- Verify strategic vs. tactical distinction is clear
+- Validate financial calculations are correct
+
+**Format and Store:**
+- Convert to JSON schema: `data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-002/`
+- Naming convention: `module1-section-X-mcq-examples.json`
+- Create session summaries: `MODULE1-SECTION-X-GENERATION-SUMMARY.md`
+- Update metadata: `session-metadata-module1-section-X.yaml`
+
+---
+
+### Expected CTT Distribution for KB-CPIM-002 (Module 1, Sections F & G)
+
+| CTT | Section F (Finance) | Section G (Strategy) | Total | Percentage |
+|-----|---------------------|----------------------|-------|------------|
+| QMCO | 0 | 5 | 5 | 25% |
+| QANA | 8 | 0 | 8 | 40% |
+| DR | 2 | 3 | 5 | 25% |
+| QEVAL | 0 | 2 | 2 | 10% |
+| **Total** | **10** | **10** | **20** | **100%** |
+
+**Rationale:** This distribution reflects the dual nature of Part 2 content:
+- **Strategic Decision-Making (QMCO, DR, QEVAL):** 60% - Tests executive judgment and competitive positioning
+- **Financial/Quantitative Analysis (QANA):** 40% - Tests financial literacy and calculation competency
+
+**Complementarity with KB-CPIM-001:**
+- Part 1 (Sections C, D, E, G): Heavy QOPT (operational calculations), tactical planning
+- Part 2 (Sections F, G): Heavy QMCO/QANA (strategic trade-offs), financial integration
+- **Together:** Complete coverage of tactical execution + strategic thinking
+
+---
+
+### Integration Notes: Elevating the Benchmark to Executive Level
+
+**Why Sections F & G are Critical:**
+
+By adding CPIM Part 2 content, we transform SCM-Cert-Bench from testing **"Can the AI execute a supply chain plan?"** to testing **"Can the AI think like a supply chain executive?"**
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│  STRATEGIC SCM COMPETENCY PYRAMID (KB-CPIM-002)                │
+└─────────────────────────────────────────────────────────────────┘
+
+                    Executive Judgment
+                   (QDES, QEVAL, QMCO)
+                  /                    \
+        Section G:                    Section F:
+    Operations Strategy            Financial Integration
+    - Capacity strategy           - Financial statements
+    - Supply network design       - Ratio analysis
+    - Technology investment       - Operational → financial impact
+    - Competitive priorities      - Working capital management
+                 |                          |
+                 └──────────┬───────────────┘
+                            |
+                 Tactical Execution (KB-CPIM-001)
+                 - MPS, MRP, CRP mechanics
+                 - Inventory calculations
+                 - Capacity analysis
+```
+
+**Coverage Impact:**
+- **Strategic Layer Added:** Tests ability to make trade-offs and design strategies
+- **Financial Literacy Added:** Tests cross-functional business acumen
+- **Executive Context:** Questions framed at COO/VP Supply Chain level
+- **Integrated Thinking:** Links strategy → operations → financial outcomes
+
+**Benchmark Differentiation:**
+This positions SCM-Cert-Bench as the **only benchmark** that tests AI agents on:
+1. **Operational Excellence** (Part 1: MPS, MRP, CRP, Inventory)
+2. **Strategic Competence** (Part 2: Capacity strategy, competitive priorities)
+3. **Financial Acumen** (Part 2: Reading statements, calculating ratios, understanding impacts)
+
+**Next Steps for KB-CPIM-002:**
+1. ✅ Execute Session 1 (Section G) with NotebookLM
+2. ✅ Execute Session 2 (Section F) with NotebookLM
+3. ⏸️ Optional: Module 2 (Master Planning of Resources) for advanced S&OP and DRP content
+4. ⏸️ Optional: Module 1, Sections B-E for strategic analysis frameworks (SWOT, Porter's Five Forces)
+
+---
+
+**Methodological Note:** These prompts represent the strategic apex of our Phase A gold standard generation. They ensure that SCM-Cert-Bench tests not just for operational competence, but for the integrated strategic and financial thinking required of senior supply chain leaders.
