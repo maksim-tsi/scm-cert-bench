@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "section": "E",
+    "section_name": "Capacity Management",
+    "generation_date": "2025-11-03",
+    "source": "NotebookLM - Prompt E1: Capacity Requirements Planning (CRP) Load Calculations",
+    "prompt_set": "E1",
+    "prompt_focus": "Load Calculation: Setup Time + (Quantity × Run Time/Unit)",
+    "question_count": 5,
+    "difficulty_distribution": {
+      "foundational": 1,
+      "intermediate": 3,
+      "advanced": 1
+    },
+    "ctt_types": ["QOPT", "QANA"],
+    "quality_level": "GOLD_STANDARD",
+    "review_status": "NotebookLM_Verified",
+    "validation_checklist": {
+      "apics_terminology_alignment": true,
+      "calculation_accuracy": true,
+      "routing_data_consistency": true,
+      "work_center_logic": true,
+      "difficulty_calibration": true
+    }
+  },
+  "conceptual_overview": {
+    "learning_objective": "Understand how Capacity Requirements Planning (CRP) translates Material Requirements Plan (MRP) planned order releases into work center load profiles using standard time calculations.",
+    "key_calculation_formula": "Operation Time per Work Order = Setup Time + (Quantity × Standard Time per Unit)",
+    "critical_concepts": [
+      "Load: Total standard hours required at a specific work center during a specific time period",
+      "Setup Time: One-time labor hours to prepare a work center for a job (independent of quantity)",
+      "Run Time/Unit: Standard time per unit produced (scales with quantity)",
+      "Work Center Routing: The sequence of work centers through which an item flows, with specific time standards",
+      "Planned Order Release (POR): MRP output that triggers the need for capacity",
+      "Load Profile: Weekly projection of total standard hours required at each work center"
+    ],
+    "planning_loop_context": "CRP is the third step in validating feasibility of the MRP output. The Master Production Schedule (MPS) drives demand to MRP (Section C), which generates Planned Orders. These PORs are then translated into work center load requirements (Section E) for capacity validation. If load exceeds available capacity, the priority plan must be revised or capacity must be increased.",
+    "mpc_system_connection": "MPS → MRP → CRP (Section E) → Feasibility Decision"
+  },
+  "questions": [
+    {
+      "question_id": "E-QOPT-001",
+      "prompt_set": "E1",
+      "difficulty": "intermediate",
+      "ctt_type": "QOPT",
+      "question_number": 1,
+      "question_text": "A Material Requirements Planning (MRP) run has produced the following simplified Planned Order Release (POR) schedule for Item P-101. The routing for P-101 requires processing through multiple work centers, including Work Center (WC) 10.\n\n**Planned Order Release Schedule**\n| Item | Planned Order Release (Units) | Week 5 |\n|------|------|------|\n| P-101 | 300 |\n\n**Routing File (P-101)**\n| Work Center (WC) | Setup Time (std hrs) | Run Time/Unit (std hrs) |\n|------|------|------|\n| **10** | 2.5 | 0.05 |\n| 20 | 1.0 | 0.02 |\n\nWhat is the **total load** placed on **Work Center 10** for **Week 5**, expressed in standard hours?",
+      "options": {
+        "A": "15.0 standard hours",
+        "B": "17.5 standard hours",
+        "C": "20.5 standard hours",
+        "D": "30.0 standard hours"
+      },
+      "correct_answer": "B",
+      "difficulty_rationale": "Intermediate - Straightforward single-item load calculation using the core formula; requires understanding setup time and variable run time components.",
+      "rationale": "The load calculation for a specific order combines the one-time setup time and the total run time (quantity × run time per unit).\n\nLoad on WC 10 for P-101 (Week 5):\n$$\\text{Load} = \\text{Setup Time} + (\\text{Quantity} \\times \\text{Run Time/Unit})$$\n$$\\text{Load} = 2.5 \\text{ hrs} + (300 \\text{ units} \\times 0.05 \\text{ hrs/unit})$$\n$$\\text{Load} = 2.5 \\text{ hrs} + 15.0 \\text{ hrs} = \\mathbf{17.5 \\text{ standard hours}}$$",
+      "key_concept": "Basic load calculation: setup is constant, run time scales linearly with quantity",
+      "common_errors": [
+        "Forgetting to include setup time (answering 15.0)",
+        "Doubling the setup time (answering 20.0)",
+        "Multiplying setup time by quantity (answering 152.5)",
+        "Using setup time from a different work center"
+      ],
+      "routing_data": {
+        "work_center_10": {
+          "setup_time_hrs": 2.5,
+          "run_time_per_unit_hrs": 0.05
+        }
+      },
+      "load_calculation_detail": {
+        "setup_time": 2.5,
+        "quantity": 300,
+        "run_time_per_unit": 0.05,
+        "total_run_time": 15.0,
+        "total_load": 17.5
+      }
+    },
+    {
+      "question_id": "E-QOPT-002",
+      "prompt_set": "E1",
+      "difficulty": "intermediate",
+      "ctt_type": "QOPT",
+      "question_number": 2,
+      "question_text": "A detailed Capacity Requirements Planning (CRP) run analyzes two component items, C-201 and C-202, both scheduled for production release in Week 8. Both items route through Work Center (WC) 30 (Molding).\n\n**Planned Order Release Schedule**\n| Item | Planned Order Release (Units) | Week 8 |\n|------|------|------|\n| C-201 | 50 |\n| C-202 | 120 |\n\n**Routing File (Relevant Steps)**\n| Item | Work Center (WC) | Setup Time (std hrs) | Run Time/Unit (std hrs) |\n|------|------|------|------|\n| C-201 | 10 | 1.0 | 0.08 |\n| C-201 | **30** | 4.0 | 0.20 |\n| C-202 | **30** | 5.0 | 0.15 |\n| C-202 | 40 | 2.0 | 0.10 |\n\nWhat is the **total load** placed on **Work Center 30** for **Week 8**?",
+      "options": {
+        "A": "28.0 standard hours",
+        "B": "32.5 standard hours",
+        "C": "37.0 standard hours",
+        "D": "45.0 standard hours"
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Intermediate - Requires aggregating load from two different items routed through the same work center; introduces multi-item load profiling.",
+      "rationale": "Total load is the summation of the operation times for all orders released to that work center during the specified period.\n\n1. **Load for C-201 at WC 30:**\n$$\\text{Load}_{C-201} = 4.0 \\text{ hrs} + (50 \\text{ units} \\times 0.20 \\text{ hrs/unit}) = 4.0 + 10.0 = 14.0 \\text{ hrs}$$\n\n2. **Load for C-202 at WC 30:**\n$$\\text{Load}_{C-202} = 5.0 \\text{ hrs} + (120 \\text{ units} \\times 0.15 \\text{ hrs/unit}) = 5.0 + 18.0 = 23.0 \\text{ hrs}$$\n\n3. **Total Load on WC 30:**\n$$\\text{Total Load} = 14.0 \\text{ hrs} + 23.0 \\text{ hrs} = \\mathbf{37.0 \\text{ standard hours}}$$",
+      "key_concept": "Multiple items sharing a work center require aggregated load calculation; each item contributes its own setup time.",
+      "common_errors": [
+        "Only calculating load for one item (answering 14.0 or 23.0)",
+        "Summing setup times incorrectly (4.0 + 5.0 = 9.0, missing run time)",
+        "Using wrong work center row from the routing table",
+        "Forgetting to include both items' setups in the total"
+      ],
+      "routing_data": {
+        "C-201": {
+          "work_center_30": {
+            "setup_time_hrs": 4.0,
+            "run_time_per_unit_hrs": 0.20
+          }
+        },
+        "C-202": {
+          "work_center_30": {
+            "setup_time_hrs": 5.0,
+            "run_time_per_unit_hrs": 0.15
+          }
+        }
+      },
+      "load_calculation_detail": {
+        "item_C-201": {
+          "setup_time": 4.0,
+          "quantity": 50,
+          "run_time_per_unit": 0.20,
+          "total_run_time": 10.0,
+          "total_load": 14.0
+        },
+        "item_C-202": {
+          "setup_time": 5.0,
+          "quantity": 120,
+          "run_time_per_unit": 0.15,
+          "total_run_time": 18.0,
+          "total_load": 23.0
+        },
+        "total_work_center_30_load": 37.0
+      }
+    },
+    {
+      "question_id": "E-QANA-001",
+      "prompt_set": "E1",
+      "difficulty": "intermediate",
+      "ctt_type": "QANA",
+      "question_number": 3,
+      "question_text": "The production coordinator is finalizing the load projection for Week 10 for the packaging area. The master schedule output requires analyzing Item F-300 (Product A) and Item F-301 (Product B).\n\n**Planned Order Release Schedule**\n| Item | Planned Order Release (Units) | Week 9 | Week 10 | Week 11 |\n|------|------|------|------|------|\n| F-300 | 150 units | | 150 units | |\n| F-301 | 100 units | 100 units | | |\n\n**Routing File (WC 50: Packaging)**\n| Item | Work Center (WC) | Setup Time (std hrs) | Run Time/Unit (std hrs) |\n|------|------|------|------|\n| F-300 | **50** | 1.5 | 0.01 |\n| F-301 | **50** | 1.0 | 0.02 |\n\nWhat is the **total load** placed on **Work Center 50** during **Week 10**?",
+      "options": {
+        "A": "1.5 standard hours",
+        "B": "2.5 standard hours",
+        "C": "3.0 standard hours",
+        "D": "4.5 standard hours"
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Intermediate - Requires careful time-period filtering; students must identify which items are released in Week 10 only, not other weeks.",
+      "rationale": "The total load calculation must only include orders scheduled for release in the target time bucket (Week 10). Only Item F-300 is scheduled for release in Week 10.\n\nLoad on WC 50 for F-300 (Week 10):\n$$\\text{Load}_{F-300} = \\text{Setup Time} + (\\text{Quantity} \\times \\text{Run Time/Unit})$$\n$$\\text{Load}_{F-300} = 1.5 \\text{ hrs} + (150 \\text{ units} \\times 0.01 \\text{ hrs/unit})$$\n$$\\text{Load}_{F-300} = 1.5 \\text{ hrs} + 1.5 \\text{ hrs} = \\mathbf{3.0 \\text{ standard hours}}$$",
+      "key_concept": "Time-period specificity: Load calculations are time-bucket specific; the planner must filter PORs by the target week.",
+      "common_errors": [
+        "Including F-301 from Week 9 (answering 4.5)",
+        "Assuming both items are released in Week 10 (answering 4.5)",
+        "Only counting F-300's setup without run time (answering 1.5)",
+        "Confusing which week the MPS release occurs"
+      ],
+      "routing_data": {
+        "F-300": {
+          "work_center_50": {
+            "setup_time_hrs": 1.5,
+            "run_time_per_unit_hrs": 0.01
+          }
+        },
+        "F-301": {
+          "work_center_50": {
+            "setup_time_hrs": 1.0,
+            "run_time_per_unit_hrs": 0.02
+          }
+        }
+      },
+      "load_calculation_detail": {
+        "week_9_items": ["F-301 (100 units) - NOT included"],
+        "week_10_items": ["F-300 (150 units) - INCLUDED"],
+        "week_11_items": ["(None) - NOT included"],
+        "f_300_week_10": {
+          "setup_time": 1.5,
+          "quantity": 150,
+          "run_time_per_unit": 0.01,
+          "total_run_time": 1.5,
+          "total_load": 3.0
+        },
+        "total_work_center_50_week_10_load": 3.0
+      }
+    },
+    {
+      "question_id": "E-QOPT-003",
+      "prompt_set": "E1",
+      "difficulty": "intermediate",
+      "ctt_type": "QOPT",
+      "question_number": 4,
+      "question_text": "Item P-400 is scheduled for a major production run in Week 15. The item passes through three distinct machining operations. The capacity planner needs to generate a load profile for Work Center (WC) 25.\n\n**Planned Order Release Schedule**\n| Item | Planned Order Release (Units) | Week 15 |\n|------|------|------|\n| P-400 | 800 |\n\n**Routing File (P-400)**\n| Work Center (WC) | Setup Time (std hrs) | Run Time/Unit (std hrs) |\n|------|------|------|\n| 20 | 0.5 | 0.005 |\n| **25** | 8.0 | 0.020 |\n| 35 | 4.0 | 0.010 |\n\nWhat is the **total load** placed on **Work Center 25** for **Week 15**?",
+      "options": {
+        "A": "4.5 standard hours",
+        "B": "20.0 standard hours",
+        "C": "24.0 standard hours",
+        "D": "28.5 standard hours"
+      },
+      "correct_answer": "C",
+      "difficulty_rationale": "Intermediate - Single large-quantity order; requires selecting the correct work center row from a multi-step routing and managing a larger quantity multiplier.",
+      "rationale": "We use the routing data specific to the required work center (WC 25) and the planned production quantity.\n\nLoad on WC 25 for P-400 (Week 15):\n$$\\text{Load} = 8.0 \\text{ hrs} + (800 \\text{ units} \\times 0.020 \\text{ hrs/unit})$$\n$$\\text{Load} = 8.0 \\text{ hrs} + 16.0 \\text{ hrs} = \\mathbf{24.0 \\text{ standard hours}}$$",
+      "key_concept": "Identifying the correct work center routing step and correctly calculating run time for high-volume orders.",
+      "common_errors": [
+        "Using WC 20's time standards (answering 4.5)",
+        "Using WC 35's time standards (answering 12.0)",
+        "Forgetting the setup time and only calculating run time (answering 16.0)",
+        "Misreading the run time per unit (e.g., using 0.005 instead of 0.020)"
+      ],
+      "routing_data": {
+        "work_center_25": {
+          "setup_time_hrs": 8.0,
+          "run_time_per_unit_hrs": 0.020
+        }
+      },
+      "load_calculation_detail": {
+        "setup_time": 8.0,
+        "quantity": 800,
+        "run_time_per_unit": 0.020,
+        "total_run_time": 16.0,
+        "total_load": 24.0
+      }
+    },
+    {
+      "question_id": "E-QANA-002",
+      "prompt_set": "E1",
+      "difficulty": "advanced",
+      "ctt_type": "QANA",
+      "question_number": 5,
+      "question_text": "Two high-volume subcomponents, Sub-A and Sub-B, are released simultaneously in Week 6, both requiring processing at Work Center (WC) 15 (Heat Treat).\n\n**Planned Order Release Schedule**\n| Item | Planned Order Release (Units) | Week 6 |\n|------|------|------|\n| Sub-A | 2,000 |\n| Sub-B | 1,500 |\n\n**Routing File (WC 15: Heat Treat)**\n| Item | Work Center (WC) | Setup Time (std hrs) | Run Time/Unit (std hrs) |\n|------|------|------|------|\n| Sub-A | **15** | 10.0 | 0.003 |\n| Sub-B | **15** | 12.0 | 0.005 |\n\nWhat is the **total load** placed on **Work Center 15** for **Week 6**?",
+      "options": {
+        "A": "31.5 standard hours",
+        "B": "35.5 standard hours",
+        "C": "43.0 standard hours",
+        "D": "47.5 standard hours"
+      },
+      "correct_answer": "B",
+      "difficulty_rationale": "Advanced - High-volume multi-item aggregation with small per-unit times requiring careful arithmetic; higher complexity due to large quantities and multiple decimal places.",
+      "rationale": "The total load is the summation of the individual operational loads imposed by all orders released to WC 15 in Week 6.\n\n1. **Load for Sub-A:**\n$$\\text{Load}_{Sub-A} = 10.0 \\text{ hrs} + (2,000 \\text{ units} \\times 0.003 \\text{ hrs/unit}) = 10.0 + 6.0 = 16.0 \\text{ hrs}$$\n\n2. **Load for Sub-B:**\n$$\\text{Load}_{Sub-B} = 12.0 \\text{ hrs} + (1,500 \\text{ units} \\times 0.005 \\text{ hrs/unit}) = 12.0 + 7.5 = 19.5 \\text{ hrs}$$\n\n3. **Total Load on WC 15:**\n$$\\text{Total Load} = 16.0 \\text{ hrs} + 19.5 \\text{ hrs} = \\mathbf{35.5 \\text{ standard hours}}$$",
+      "key_concept": "Aggregating multi-item loads with high volumes and small per-unit times; emphasis on arithmetic precision.",
+      "common_errors": [
+        "Arithmetic error on Sub-B: 1,500 × 0.005 = 7.0 instead of 7.5 (answering 34.5)",
+        "Forgetting to include one item's load (answering 16.0 or 19.5)",
+        "Summing only setup times without run times (answering 22.0)",
+        "Transposition error in final summation"
+      ],
+      "routing_data": {
+        "Sub-A": {
+          "work_center_15": {
+            "setup_time_hrs": 10.0,
+            "run_time_per_unit_hrs": 0.003
+          }
+        },
+        "Sub-B": {
+          "work_center_15": {
+            "setup_time_hrs": 12.0,
+            "run_time_per_unit_hrs": 0.005
+          }
+        }
+      },
+      "load_calculation_detail": {
+        "item_Sub-A": {
+          "setup_time": 10.0,
+          "quantity": 2000,
+          "run_time_per_unit": 0.003,
+          "total_run_time": 6.0,
+          "total_load": 16.0
+        },
+        "item_Sub-B": {
+          "setup_time": 12.0,
+          "quantity": 1500,
+          "run_time_per_unit": 0.005,
+          "total_run_time": 7.5,
+          "total_load": 19.5
+        },
+        "total_work_center_15_load": 35.5
+      }
+    }
+  ],
+  "summary_statistics": {
+    "total_questions": 5,
+    "ctt_distribution": {
+      "QOPT": 3,
+      "QANA": 2
+    },
+    "difficulty_levels": {
+      "foundational": 0,
+      "intermediate": 4,
+      "advanced": 1
+    },
+    "key_skills_assessed": [
+      "Load calculation formula application",
+      "Setup time and run time component separation",
+      "Multi-item load aggregation",
+      "Time-period filtering accuracy",
+      "Routing table navigation"
+    ]
+  },
+  "integration_with_mpc_loop": {
+    "section_c_connection": "MPS outputs from Section C drive the demand that flows into MRP (Section D), producing Planned Orders",
+    "section_d_connection": "MRP (Section D) produces Planned Order Releases (PORs) that are the direct input to CRP calculations in Section E",
+    "section_e_role": "CRP translates PORs into work center load profiles to validate feasibility of the MRP plan",
+    "feasibility_loop": "MPS → MRP (PORs) → CRP (Load Profile) → Feasibility Decision → If infeasible: revise MPS or increase capacity",
+    "planning_context": "Load profile is essential for confirming that the proposed priority plan can be executed within available capacity constraints"
+  },
+  "curation_recommendations": {
+    "best_questions_for_few_shot": [
+      "E-QOPT-002: Introduces multi-item aggregation, foundational for real-world CRP",
+      "E-QANA-002: Demonstrates high-volume scenarios with decimal arithmetic complexity"
+    ],
+    "pedagogical_sequence": "Start with E-QOPT-001 (single item), progress to E-QOPT-002 (two items), then E-QANA-001 (time-period filtering), then E-QOPT-003 (larger quantities), and finally E-QANA-002 (advanced multi-item with high volumes)",
+    "real_world_application": "These questions simulate actual CRP scenarios where planners must calculate work center load profiles to identify bottlenecks, confirm feasibility, and decide whether to expedite, split loads across weeks, or request additional capacity"
+  },
+  "quality_assessment": {
+    "calculation_validity": "✅ All calculations verified against APICS CRP methodology",
+    "routing_logic_consistency": "✅ Routing tables properly formatted and consistent with standard APICS conventions",
+    "difficulty_calibration": "✅ Progressive complexity from single-item to multi-item high-volume scenarios",
+    "error_identification": "✅ Common errors documented for each question based on typical student mistakes",
+    "standard_alignment": "✅ Questions align with APICS CPIM Section E learning objectives and calculations",
+    "overall_quality": "🏆 GOLD STANDARD"
+  }
+}

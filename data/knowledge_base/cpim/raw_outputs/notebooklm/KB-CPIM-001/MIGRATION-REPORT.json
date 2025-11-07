@@ -1,0 +1,43 @@
+{
+  "migration_date": "2025-11-07T14:31:28.035287",
+  "total_questions_migrated": 77,
+  "files_processed": [
+    {
+      "file": "section-c-complete-mcq-set.json",
+      "status": "SUCCESS",
+      "questions_migrated": 10,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-c-complete-mcq-set.json"
+    },
+    {
+      "file": "section-c-master-planning-questions.json",
+      "status": "SUCCESS",
+      "questions_migrated": 5,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-c-master-planning-questions.json"
+    },
+    {
+      "file": "section-d-material-requirements-planning-questions.json",
+      "status": "SUCCESS",
+      "questions_migrated": 20,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-d-material-requirements-planning-questions.json"
+    },
+    {
+      "file": "section-e-capacity-management-questions.json",
+      "status": "SUCCESS",
+      "questions_migrated": 5,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-e-capacity-management-questions.json"
+    },
+    {
+      "file": "section-e-complete-mcq-set.json",
+      "status": "SUCCESS",
+      "questions_migrated": 5,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-e-complete-mcq-set.json"
+    },
+    {
+      "file": "section-g-inventory-management-questions.json",
+      "status": "SUCCESS",
+      "questions_migrated": 32,
+      "backup": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128/section-g-inventory-management-questions.json"
+    }
+  ],
+  "backup_directory": "data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-001/backup_20251107_143128"
+}

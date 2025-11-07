@@ -23,417 +23,295 @@
       "foundational": 7,
       "intermediate": 9,
       "advanced": 4
-    }
+    },
+    "mcqs_generated": 20,
+    "migration_date": "2025-11-07",
+    "migration_note": "Migrated from multi-category format to 'mcqs' array"
   },
-  "conceptual_questions": [
-    {
-      "id": "D-CONCEPT-001",
-      "question_number": 1,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "MRP Primary Inputs",
-      "scenario": "A planner is preparing to run the Material Requirements Planning (MRP) system for the upcoming planning cycle. This process translates independent demand into time-phased dependent demand for components.",
-      "question": "Which three essential and primary sources of data are required to initiate the MRP planning process?",
-      "options": {
-        "A": "Resource requirements plan, Rough-cut capacity plan, and Routing files.",
-        "B": "Sales and operations plan (S&OP), Bill of labor, and Financial statements.",
-        "C": "Master Production Schedule (MPS), Bills of Material (BOMs), and Inventory Records.",
-        "D": "Distribution Requirements Plan (DRP), Kanban signals, and Historical forecast error data."
-      },
-      "correct_answer": "C",
-      "rationale": "The three basic sources of information used as inputs to Material Requirements Planning (MRP) are the Master Production Schedule (MPS) (providing end-item quantities and due dates), Bills of Material (BOMs) (providing product structure), and Inventory Records (providing planning factors and inventory status like on-hand balances and scheduled receipts).",
-      "grounded_in": "APICS CPIM ECM - Section D: Material Requirements Planning system inputs"
-    },
-    {
-      "id": "D-CONCEPT-002",
-      "question_number": 2,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Pegging",
-      "scenario": "A component used in three different finished products is facing a severe shortage. The material planner needs to immediately identify which released customer orders for the finished products will be impacted by this shortage to communicate delivery delays accurately.",
-      "question": "Which MRP report or mechanism should the planner utilize to trace the component's gross requirements back to its specific demand sources (parent items)?",
-      "options": {
-        "A": "Requirements Explosion",
-        "B": "Where-Used List",
-        "C": "Pegging Report",
-        "D": "Low-Level Code Analysis"
-      },
-      "correct_answer": "C",
-      "rationale": "Pegging in MRP relates, or traces, a component to its current sources of demand (for example, to all of its parents for which there is current demand). This allows the planner to understand which specific top-level requirements drive the gross requirements for a lower-level item, enabling informed priority control. A Where-Used List typically lists all parent items that ever use a component, not just those currently required to fulfill demand.",
-      "grounded_in": "APICS CPIM ECM - Section D: Pegging and priority control mechanisms"
-    },
-    {
-      "id": "D-CONCEPT-003",
-      "question_number": 3,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Lead-Time Offset",
-      "scenario": "The MRP calculation determines that a planned order receipt for 500 units of a subassembly is required at the beginning of Week 12. The planning factors for this subassembly indicate a cumulative manufacturing lead time of four weeks.",
-      "question": "In which time bucket should the MRP system schedule the corresponding planned order release?",
-      "options": {
-        "A": "Week 8",
-        "B": "Week 9",
-        "C": "Week 11",
-        "D": "Week 12"
-      },
-      "correct_answer": "A",
-      "rationale": "Lead-time offset is a technique used in MRP where a planned order receipt in one time period requires the release of that order in an earlier time period based on the lead time for the item. Since the lead time is four weeks, the planned order release must be offset backward: Week 12 minus 4 weeks equals Week 8.",
-      "grounded_in": "APICS CPIM ECM - Section D: Lead-time offset calculation"
-    },
-    {
-      "id": "D-CONCEPT-004",
-      "question_number": 4,
-      "ctt_type": "QMCO",
-      "difficulty": "intermediate",
-      "concept": "Planned Order vs. Scheduled Receipt",
-      "scenario": "An MRP grid shows 100 units of a component scheduled for receipt in Week 5 (a Scheduled Receipt). A planner notes that an identical order for 100 units is shown as a Planned Order Receipt in Week 10.",
-      "question": "What is the defining difference between these two order types in the MRP system?",
-      "options": {
-        "A": "The Planned Order Receipt is dependent demand, while the Scheduled Receipt is independent demand.",
-        "B": "The Scheduled Receipt has passed the capacity requirements planning (CRP) check, while the Planned Order Receipt has not.",
-        "C": "The Planned Order Receipt has been released to purchasing or production, while the Scheduled Receipt has not.",
-        "D": "The Scheduled Receipt is an open (released) order that the MRP system tracks but cannot automatically change, while the Planned Order Receipt is a computer-generated suggestion subject to automated changes."
-      },
-      "correct_answer": "D",
-      "rationale": "A Planned Order is a suggested order quantity, release date, and due date created by the planning system's logic and exists only within the computer, subject to change or deletion during subsequent processing. A Scheduled Receipt (or Released Order) is an open order that has already been committed to purchasing or manufacturing, and the MRP system tracks its timing but cannot automatically change or cancel it.",
-      "grounded_in": "APICS CPIM ECM - Section D: MRP order types and status"
-    },
-    {
-      "id": "D-CONCEPT-005",
-      "question_number": 5,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "concept": "MRP Logic - Net Requirements",
-      "scenario": "Part X has a Gross Requirement of 220 units in Week 4. There are currently 0 units on hand, but a Scheduled Receipt of 100 units is due to arrive in Week 4. Safety stock is 0 units.",
-      "question": "What are the Net Requirements calculated by the MRP system for Part X in Week 4?",
-      "options": {
-        "A": "320 units",
-        "B": "220 units",
-        "C": "120 units",
-        "D": "0 units"
-      },
-      "correct_answer": "C",
-      "rationale": "Net Requirements are calculated by taking the Gross Requirements and subtracting the available supply (Scheduled Receipts + Projected Available Balance from the prior period). Assuming the prior Projected Available Balance is 0: Net Requirements = Gross Requirements - Scheduled Receipts - Prior Projected Available = 220 units - 100 units - 0 units = 120 units. The remaining 120 units are needed to meet demand.",
-      "grounded_in": "APICS CPIM ECM - Section D: Net requirements calculation"
-    },
-    {
-      "id": "D-CONCEPT-006",
-      "question_number": 6,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "MRP Output and Execution",
-      "scenario": "After the MRP run is complete and the material plan is validated by Capacity Requirements Planning (CRP), the outputs are communicated to the factory floor and external suppliers.",
-      "question": "What are the two primary execution functions that receive the finalized output of the Material Requirements Plan?",
-      "options": {
-        "A": "Master Production Scheduling (MPS) and Inventory Management",
-        "B": "Sales and Operations Planning (S&OP) and Finance",
-        "C": "Production Activity Control (PAC) and Purchasing",
-        "D": "Quality Control and Logistics"
-      },
-      "correct_answer": "C",
-      "rationale": "The output of MRP is provided to Production Activity Control (PAC) for internally manufactured items, and to Purchasing for externally sourced materials, to build or buy products and perform services. PAC and Purchasing are the two execution activities that transform the MRP requirements into released orders.",
-      "grounded_in": "APICS CPIM ECM - Section D: MRP output and execution functions"
-    },
-    {
-      "id": "D-CONCEPT-007",
-      "question_number": 7,
-      "ctt_type": "QEVAL",
-      "difficulty": "advanced",
-      "concept": "Closed-Loop MRP",
-      "scenario": "A conventional Manufacturing Planning and Control (MPC) system is defined as 'closed-loop.'",
-      "question": "What essential feature does the 'closed-loop' function provide to the Material Requirements Planning process?",
-      "options": {
-        "A": "It ensures continuous improvement of the shop floor layout.",
-        "B": "It provides a feedback mechanism so that capacity constraints are considered before material plans are executed.",
-        "C": "It limits order changes to only the firm planned order (FPO) zone.",
-        "D": "It guarantees that all forecasted independent demand is met precisely."
-      },
-      "correct_answer": "B",
-      "rationale": "Closed-loop MRP is an information system that includes planning functions (Production Planning, MPS, MRP, and CRP) and execution functions. The 'closed-loop' designation means that capacity constraints are considered when planning and controlling manufacturing, specifically through the link between MRP and Capacity Requirements Planning (CRP).",
-      "grounded_in": "APICS CPIM ECM - Section D: Closed-loop MRP systems"
-    },
-    {
-      "id": "D-CONCEPT-008",
-      "question_number": 8,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Planning Bill of Material",
-      "scenario": "To simplify the master scheduling process for a product family that has numerous final assembly options (e.g., color, accessories), the master scheduler creates a specialized BOM that aggregates the options based on the historical percentage of demand for each.",
-      "question": "This specialized bill used for master scheduling purposes is known as a:",
-      "options": {
-        "A": "Single-level bill of material",
-        "B": "Multilevel bill of material",
-        "C": "Planning bill of material",
-        "D": "Phantom bill of material"
-      },
-      "correct_answer": "C",
-      "rationale": "A planning bill of material is an artificial grouping of items or events in BOM format used to facilitate master scheduling and material planning. It may include the historical average of demand expressed as a percentage of total demand for all options within a feature or product family.",
-      "grounded_in": "APICS CPIM ECM - Section D: Planning bill of material types"
-    },
-    {
-      "id": "D-CONCEPT-009",
-      "question_number": 9,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Action Message",
-      "scenario": "A planner reviews the MRP output for the current time period (the action bucket). The system displays a notification suggesting that a specific planned order for component Z, which has been carried in the system for several weeks, is now scheduled to be released to the shop floor.",
-      "question": "The system message advising the planner to convert this planned order into a released order is known as a(n):",
-      "options": {
-        "A": "Exception message",
-        "B": "Action message",
-        "C": "Scheduled receipt",
-        "D": "Projected available balance"
-      },
-      "correct_answer": "B",
-      "rationale": "Action messages (or planned order reports) are notifications generated by the MRP system to prompt planners for action. When planned order releases roll into the action bucket (the current period), the system will provide an action message indicating that the planned order is due for release.",
-      "grounded_in": "APICS CPIM ECM - Section D: MRP action messages and reports"
-    },
-    {
-      "id": "D-CONCEPT-010",
-      "question_number": 10,
-      "ctt_type": "QMCO",
-      "difficulty": "advanced",
-      "concept": "Replanning/Priority Control",
-      "scenario": "A material planner receives an Exception Message from the MRP system indicating that component Q, currently scheduled for receipt next week, will arrive two weeks late due to a supplier delay.",
-      "question": "According to APICS principles regarding priority control, what action should the planner typically consider first?",
-      "options": {
-        "A": "Releasing a Firm Planned Order (FPO) to freeze the production schedule.",
-        "B": "Expediting component Q or de-expediting related downstream orders to synchronize timing with the new arrival date.",
-        "C": "Immediately changing the lot size and lead time planning factors for component Q.",
-        "D": "Negotiating a new Master Production Schedule (MPS) with the sales department."
-      },
-      "correct_answer": "B",
-      "rationale": "When the due date and the need date are out of phase, the MRP system makes recommendations to reschedule open orders. The planner must exercise control to ensure synchronization. Maintaining priorities refers to any action that does not affect the end item due date, including expediting or de-expediting items. Expediting (moving an order up in priority) should always be the first option considered when dealing with shortages or delays.",
-      "grounded_in": "APICS CPIM ECM - Section D: Priority control and replanning"
-    }
-  ],
-  "quantitative_questions": [
-    {
-      "id": "D-QUANT-001",
-      "question_number": 11,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Projected Available Balance - PAB",
-      "scenario": "An MRP record for Component X shows the following status at the start of Week 3: Prior Projected Available Balance (PAB, end of Week 2): 150 units. Gross Requirements for Week 3: 300 units. Scheduled Receipts due in Week 3: 0 units. Planned Order Receipt needed in Week 3 (Lot Size 200): 200 units.",
-      "question": "What is the Projected Available Balance (PAB) at the end of Week 3?",
-      "options": {
-        "A": "10 units",
-        "B": "50 units",
-        "C": "150 units",
-        "D": "250 units"
-      },
-      "correct_answer": "B",
-      "formula": "PAB = Prior Period PAB + Scheduled Receipts + Planned Order Receipts - Gross Requirements",
-      "solution_steps": [
-        "PAB (Week 3) = 150 units + 0 units + 200 units - 300 units = 50 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Projected available balance calculation"
-    },
-    {
-      "id": "D-QUANT-002",
-      "question_number": 12,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Net Requirements Calculation",
-      "scenario": "Item M has a Fixed Order Quantity (FOQ) of 50 units. The MRP process evaluates Week 4, where the Gross Requirements are 450 units. Scheduled Receipts total 200 units due in Week 4, and the Projected Available Balance carried over from Week 3 is 100 units.",
-      "question": "What are the initial Net Requirements calculated for Item M in Week 4, before lot-sizing rules are applied?",
-      "options": {
-        "A": "50 units",
-        "B": "150 units",
-        "C": "200 units",
-        "D": "350 units"
-      },
-      "correct_answer": "B",
-      "formula": "Net Requirements = Gross Requirements - Scheduled Receipts - Prior Projected Available",
-      "solution_steps": [
-        "Net Requirements (Week 4) = 450 units - 200 units - 100 units = 150 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Net requirements calculation"
-    },
-    {
-      "id": "D-QUANT-003",
-      "question_number": 13,
-      "ctt_type": "QOPT",
-      "difficulty": "foundational",
-      "metric": "Lead-Time Offset",
-      "scenario": "The MRP system calculates that a Planned Order Receipt for 80 units of Component K is required in the beginning of Week 10 to satisfy Net Requirements. The Item Master file specifies that Component K has a manufacturing lead time of 3 weeks.",
-      "question": "In which week should the corresponding Planned Order Release be scheduled?",
-      "options": {
-        "A": "Week 7",
-        "B": "Week 8",
-        "C": "Week 9",
-        "D": "Week 10"
-      },
-      "correct_answer": "A",
-      "formula": "Release Week = Receipt Week - Lead Time",
-      "solution_steps": [
-        "Release Week = 10 weeks - 3 weeks = 7 weeks"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Lead-time offset in MRP"
-    },
-    {
-      "id": "D-QUANT-004",
-      "question_number": 14,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Bill of Material Explosion - Single Level",
-      "scenario": "An MPS requires the production of 50 units of finished Product A in the upcoming period. According to the Bill of Material (BOM), Product A requires 3 units of Subassembly B, and each Subassembly B requires 4 units of Raw Material C.",
-      "question": "What is the total Gross Requirement for Raw Material C generated by this MPS requirement?",
-      "options": {
-        "A": "150 units",
-        "B": "200 units",
-        "C": "600 units",
-        "D": "750 units"
-      },
-      "correct_answer": "C",
-      "formula": "Gross Requirement (C) = Demand (A) × Usage (B) × Usage (C)",
-      "solution_steps": [
-        "Gross Requirement (C) = 50 units × 3 units/A × 4 units/B = 600 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: BOM explosion and requirements calculation"
-    },
-    {
-      "id": "D-QUANT-005",
-      "question_number": 15,
-      "ctt_type": "QANA",
-      "difficulty": "advanced",
-      "metric": "Net Requirements Including Safety Stock",
-      "scenario": "Item J has a required safety stock level of 50 units. In Week 5, the Gross Requirements are 400 units, Scheduled Receipts are 0, and the Prior Projected Available Balance is 150 units.",
-      "question": "What are the Net Requirements calculated for Item J in Week 5, ensuring the Projected Available Balance does not dip below the safety stock threshold?",
-      "options": {
-        "A": "200 units",
-        "B": "300 units",
-        "C": "350 units",
-        "D": "400 units"
-      },
-      "correct_answer": "B",
-      "formula": "Net Requirements = Gross Requirements - Scheduled Receipts - (Prior PAB - Safety Stock)",
-      "solution_steps": [
-        "Available Inventory Above SS = 150 units - 50 units = 100 units",
-        "Net Requirements = 400 units - 0 units - 100 units = 300 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Safety stock in net requirements calculation"
-    },
-    {
-      "id": "D-QUANT-006",
-      "question_number": 16,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Projected Available Balance with Fixed Order Quantity",
-      "scenario": "Item T uses a Fixed Order Quantity (FOQ) of 100 units. The MRP plan shows the following for Week 6: Gross Requirements are 180 units, Scheduled Receipts are 0, and the Prior Projected Available Balance is 50 units. The system requires two Planned Order Receipts (200 units total) in Week 6 to cover the shortfall.",
-      "question": "What is the resulting Projected Available Balance (PAB) at the end of Week 6?",
-      "options": {
-        "A": "30 units",
-        "B": "50 units",
-        "C": "70 units",
-        "D": "100 units"
-      },
-      "correct_answer": "C",
-      "formula": "PAB = Prior PAB + Scheduled Receipts + Planned Order Receipts - Gross Requirements",
-      "solution_steps": [
-        "PAB (Week 6) = 50 units + 0 units + 200 units - 180 units = 70 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Projected available balance with lot sizing"
-    },
-    {
-      "id": "D-QUANT-007",
-      "question_number": 17,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "Total Planned Order Releases - Lot-for-Lot",
-      "scenario": "Item P utilizes a Lot-for-Lot (L4L) lot-sizing technique, meaning the order quantity equals the net requirement. Item P has a lead time of 2 weeks. The MRP output requires the following Net Requirements: Week 5 Net Requirements: 90 units. Week 7 Net Requirements: 150 units.",
-      "question": "What is the total quantity of Planned Order Releases that must be scheduled for Item P in the current plan?",
-      "options": {
-        "A": "90 units in Week 3",
-        "B": "150 units in Week 5",
-        "C": "240 units total",
-        "D": "300 units total"
-      },
-      "correct_answer": "C",
-      "formula": "Total PORs = Sum of (Net Requirements with lead time offset)",
-      "solution_steps": [
-        "Week 5 receipt (90 units) requires a release in Week 3 (5 - 2 weeks)",
-        "Week 7 receipt (150 units) requires a release in Week 5 (7 - 2 weeks)",
-        "Total Planned Order Releases = 90 units + 150 units = 240 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Lot-for-lot lot sizing with lead time"
-    },
-    {
-      "id": "D-QUANT-008",
-      "question_number": 18,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Net Requirements Check - Two Periods",
-      "scenario": "Item Z has a lot size of 50 units. The inventory records show 40 units on hand at the start of Week 1. There are no Scheduled Receipts. Week 1 Gross Requirements: 80 units. Week 2 Gross Requirements: 30 units. Assuming the lead time is 1 week.",
-      "question": "How many units of Planned Order Releases will occur in Week 1?",
-      "options": {
-        "A": "50 units",
-        "B": "60 units",
-        "C": "80 units",
-        "D": "110 units"
-      },
-      "correct_answer": "A",
-      "solution_steps": [
-        "Week 1 Net Requirements: 80 - 40 = 40 units",
-        "Week 1 POR (lot size 50): 50 units generated",
-        "Week 1 PAB: 40 + 50 - 80 = 10 units",
-        "Week 2 Net Requirements: 30 - 10 = 20 units",
-        "Week 2 POR: 50 units generated",
-        "Since lead time is 1 week, Week 2 POR requires Week 1 release of 50 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Sequential MRP calculations with lot sizing"
-    },
-    {
-      "id": "D-QUANT-009",
-      "question_number": 19,
-      "ctt_type": "QANA",
-      "difficulty": "advanced",
-      "metric": "Cumulative Planned Order Receipts - FOQ",
-      "scenario": "Item L uses a Fixed Order Quantity (FOQ) of 300 units. The On-Hand Balance is 100 units. Scheduled Receipts are 0. The Gross Requirements over the next four periods are: Week 1: 150 units, Week 2: 50 units, Week 3: 200 units, Week 4: 150 units.",
-      "question": "What is the total quantity of Planned Order Receipts generated over these four weeks?",
-      "options": {
-        "A": "300 units",
-        "B": "600 units",
-        "C": "900 units",
-        "D": "1,000 units"
-      },
-      "correct_answer": "B",
-      "solution_steps": [
-        "Week 1: GR=150, Prior PAB=100, Net Req=50, POR=300, Ending PAB=250",
-        "Week 2: GR=50, Prior PAB=250, Net Req=0, POR=0, Ending PAB=200",
-        "Week 3: GR=200, Prior PAB=200, Net Req=0, POR=0, Ending PAB=0",
-        "Week 4: GR=150, Prior PAB=0, Net Req=150, POR=300, Ending PAB=150",
-        "Total PORs = 300 (Week 1) + 300 (Week 4) = 600 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Multi-period MRP planning with FOQ"
-    },
-    {
-      "id": "D-QUANT-010",
-      "question_number": 20,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "BOM Explosion - Multi-Level",
-      "scenario": "Product X has a two-level structure: Level 0: Product X (MPS = 10 units), Level 1: Subassembly Y (3 units required per X), Level 2: Component Z (4 units required per Y). If the lead time for Subassembly Y is 1 week, and the lead time for Component Z is 2 weeks, and given 0 inventory for Y and Z, assuming Product X requires delivery in Week 5.",
-      "question": "When are the Gross Requirements for Component Z needed (required for use) in the MRP schedule?",
-      "options": {
-        "A": "Week 2",
-        "B": "Week 3",
-        "C": "Week 4",
-        "D": "Week 5"
-      },
-      "correct_answer": "C",
-      "solution_steps": [
-        "Product X (Level 0) Receipt: Week 5",
-        "Subassembly Y (Parent): Must be assembled to meet X requirement",
-        "Since lead time for Y is 1 week, Planned Order Release for Y is Week 4 (5 - 1 week)",
-        "This release in Week 4 drives the Gross Requirements for Component Z",
-        "Therefore, Gross Requirements for Z are needed in Week 4"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section D: Multi-level BOM explosion and gross requirements"
-    }
-  ],
-  "note": "This comprehensive question set for Section D: Material Requirements Planning contains 20 questions (10 conceptual, 10 quantitative) strictly grounded in the APICS CPIM Exam Content Manual. Each question is mapped to a Cognitive Task Template (CTT) type for proper assessment alignment. The questions are arranged by difficulty level (foundational → intermediate → advanced) and include detailed rationales with mathematical solutions where applicable. This set is designed for Phase A NotebookLM evaluation and potential inclusion in the few-shot example corpus.",
+  "note": "This comprehensive question set for Section D: Material Requirements Planning contains 20 questions (10 conceptual, 10 quantitative) strictly grounded in the APICS CPIM Exam Content Manual. Each question is mapped to a Cognitive Task Template (CTT) type for proper assessment alignment. The questions are arranged by difficulty level (foundational \u2192 intermediate \u2192 advanced) and include detailed rationales with mathematical solutions where applicable. This set is designed for Phase A NotebookLM evaluation and potential inclusion in the few-shot example corpus.",
   "revision_history": {
     "v1.0": "Initial generation of 20 questions from Section D: Material Requirements Planning - 2025-11-02"
-  }
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "Which three essential and primary sources of data are required to initiate the MRP planning process?",
+      "options": [
+        "A) Resource requirements plan, Rough-cut capacity plan, and Routing files.",
+        "B) Sales and operations plan (S&OP), Bill of labor, and Financial statements.",
+        "C) Master Production Schedule (MPS), Bills of Material (BOMs), and Inventory Records.",
+        "D) Distribution Requirements Plan (DRP), Kanban signals, and Historical forecast error data."
+      ],
+      "correct_answer": "C",
+      "explanation": "The three basic sources of information used as inputs to Material Requirements Planning (MRP) are the Master Production Schedule (MPS) (providing end-item quantities and due dates), Bills of Material (BOMs) (providing product structure), and Inventory Records (providing planning factors and inventory status like on-hand balances and scheduled receipts).",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-002",
+      "question": "Which MRP report or mechanism should the planner utilize to trace the component's gross requirements back to its specific demand sources (parent items)?",
+      "options": [
+        "A) Requirements Explosion",
+        "B) Where-Used List",
+        "C) Pegging Report",
+        "D) Low-Level Code Analysis"
+      ],
+      "correct_answer": "C",
+      "explanation": "Pegging in MRP relates, or traces, a component to its current sources of demand (for example, to all of its parents for which there is current demand). This allows the planner to understand which specific top-level requirements drive the gross requirements for a lower-level item, enabling informed priority control. A Where-Used List typically lists all parent items that ever use a component, not just those currently required to fulfill demand.",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-003",
+      "question": "In which time bucket should the MRP system schedule the corresponding planned order release?",
+      "options": [
+        "A) Week 8",
+        "B) Week 9",
+        "C) Week 11",
+        "D) Week 12"
+      ],
+      "correct_answer": "A",
+      "explanation": "Lead-time offset is a technique used in MRP where a planned order receipt in one time period requires the release of that order in an earlier time period based on the lead time for the item. Since the lead time is four weeks, the planned order release must be offset backward: Week 12 minus 4 weeks equals Week 8.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-004",
+      "question": "What is the defining difference between these two order types in the MRP system?",
+      "options": [
+        "A) The Planned Order Receipt is dependent demand, while the Scheduled Receipt is independent demand.",
+        "B) The Scheduled Receipt has passed the capacity requirements planning (CRP) check, while the Planned Order Receipt has not.",
+        "C) The Planned Order Receipt has been released to purchasing or production, while the Scheduled Receipt has not.",
+        "D) The Scheduled Receipt is an open (released) order that the MRP system tracks but cannot automatically change, while the Planned Order Receipt is a computer-generated suggestion subject to automated changes."
+      ],
+      "correct_answer": "D",
+      "explanation": "A Planned Order is a suggested order quantity, release date, and due date created by the planning system's logic and exists only within the computer, subject to change or deletion during subsequent processing. A Scheduled Receipt (or Released Order) is an open order that has already been committed to purchasing or manufacturing, and the MRP system tracks its timing but cannot automatically change or cancel it.",
+      "ctt": "QMCO",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-005",
+      "question": "What are the Net Requirements calculated by the MRP system for Part X in Week 4?",
+      "options": [
+        "A) 320 units",
+        "B) 220 units",
+        "C) 120 units",
+        "D) 0 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "Net Requirements are calculated by taking the Gross Requirements and subtracting the available supply (Scheduled Receipts + Projected Available Balance from the prior period). Assuming the prior Projected Available Balance is 0: Net Requirements = Gross Requirements - Scheduled Receipts - Prior Projected Available = 220 units - 100 units - 0 units = 120 units. The remaining 120 units are needed to meet demand.",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-006",
+      "question": "What are the two primary execution functions that receive the finalized output of the Material Requirements Plan?",
+      "options": [
+        "A) Master Production Scheduling (MPS) and Inventory Management",
+        "B) Sales and Operations Planning (S&OP) and Finance",
+        "C) Production Activity Control (PAC) and Purchasing",
+        "D) Quality Control and Logistics"
+      ],
+      "correct_answer": "C",
+      "explanation": "The output of MRP is provided to Production Activity Control (PAC) for internally manufactured items, and to Purchasing for externally sourced materials, to build or buy products and perform services. PAC and Purchasing are the two execution activities that transform the MRP requirements into released orders.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-007",
+      "question": "What essential feature does the 'closed-loop' function provide to the Material Requirements Planning process?",
+      "options": [
+        "A) It ensures continuous improvement of the shop floor layout.",
+        "B) It provides a feedback mechanism so that capacity constraints are considered before material plans are executed.",
+        "C) It limits order changes to only the firm planned order (FPO) zone.",
+        "D) It guarantees that all forecasted independent demand is met precisely."
+      ],
+      "correct_answer": "B",
+      "explanation": "Closed-loop MRP is an information system that includes planning functions (Production Planning, MPS, MRP, and CRP) and execution functions. The 'closed-loop' designation means that capacity constraints are considered when planning and controlling manufacturing, specifically through the link between MRP and Capacity Requirements Planning (CRP).",
+      "ctt": "QEVAL",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-008",
+      "question": "This specialized bill used for master scheduling purposes is known as a:",
+      "options": [
+        "A) Single-level bill of material",
+        "B) Multilevel bill of material",
+        "C) Planning bill of material",
+        "D) Phantom bill of material"
+      ],
+      "correct_answer": "C",
+      "explanation": "A planning bill of material is an artificial grouping of items or events in BOM format used to facilitate master scheduling and material planning. It may include the historical average of demand expressed as a percentage of total demand for all options within a feature or product family.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-009",
+      "question": "The system message advising the planner to convert this planned order into a released order is known as a(n):",
+      "options": [
+        "A) Exception message",
+        "B) Action message",
+        "C) Scheduled receipt",
+        "D) Projected available balance"
+      ],
+      "correct_answer": "B",
+      "explanation": "Action messages (or planned order reports) are notifications generated by the MRP system to prompt planners for action. When planned order releases roll into the action bucket (the current period), the system will provide an action message indicating that the planned order is due for release.",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-010",
+      "question": "According to APICS principles regarding priority control, what action should the planner typically consider first?",
+      "options": [
+        "A) Releasing a Firm Planned Order (FPO) to freeze the production schedule.",
+        "B) Expediting component Q or de-expediting related downstream orders to synchronize timing with the new arrival date.",
+        "C) Immediately changing the lot size and lead time planning factors for component Q.",
+        "D) Negotiating a new Master Production Schedule (MPS) with the sales department."
+      ],
+      "correct_answer": "B",
+      "explanation": "When the due date and the need date are out of phase, the MRP system makes recommendations to reschedule open orders. The planner must exercise control to ensure synchronization. Maintaining priorities refers to any action that does not affect the end item due date, including expediting or de-expediting items. Expediting (moving an order up in priority) should always be the first option considered when dealing with shortages or delays.",
+      "ctt": "QMCO",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-011",
+      "question": "What is the Projected Available Balance (PAB) at the end of Week 3?",
+      "options": [
+        "A) 10 units",
+        "B) 50 units",
+        "C) 150 units",
+        "D) 250 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-012",
+      "question": "What are the initial Net Requirements calculated for Item M in Week 4, before lot-sizing rules are applied?",
+      "options": [
+        "A) 50 units",
+        "B) 150 units",
+        "C) 200 units",
+        "D) 350 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-013",
+      "question": "In which week should the corresponding Planned Order Release be scheduled?",
+      "options": [
+        "A) Week 7",
+        "B) Week 8",
+        "C) Week 9",
+        "D) Week 10"
+      ],
+      "correct_answer": "A",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-014",
+      "question": "What is the total Gross Requirement for Raw Material C generated by this MPS requirement?",
+      "options": [
+        "A) 150 units",
+        "B) 200 units",
+        "C) 600 units",
+        "D) 750 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-015",
+      "question": "What are the Net Requirements calculated for Item J in Week 5, ensuring the Projected Available Balance does not dip below the safety stock threshold?",
+      "options": [
+        "A) 200 units",
+        "B) 300 units",
+        "C) 350 units",
+        "D) 400 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-016",
+      "question": "What is the resulting Projected Available Balance (PAB) at the end of Week 6?",
+      "options": [
+        "A) 30 units",
+        "B) 50 units",
+        "C) 70 units",
+        "D) 100 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-017",
+      "question": "What is the total quantity of Planned Order Releases that must be scheduled for Item P in the current plan?",
+      "options": [
+        "A) 90 units in Week 3",
+        "B) 150 units in Week 5",
+        "C) 240 units total",
+        "D) 300 units total"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-018",
+      "question": "How many units of Planned Order Releases will occur in Week 1?",
+      "options": [
+        "A) 50 units",
+        "B) 60 units",
+        "C) 80 units",
+        "D) 110 units"
+      ],
+      "correct_answer": "A",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-019",
+      "question": "What is the total quantity of Planned Order Receipts generated over these four weeks?",
+      "options": [
+        "A) 300 units",
+        "B) 600 units",
+        "C) 900 units",
+        "D) 1,000 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-020",
+      "question": "When are the Gross Requirements for Component Z needed (required for use) in the MRP schedule?",
+      "options": [
+        "A) Week 2",
+        "B) Week 3",
+        "C) Week 4",
+        "D) Week 5"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    }
+  ]
 }

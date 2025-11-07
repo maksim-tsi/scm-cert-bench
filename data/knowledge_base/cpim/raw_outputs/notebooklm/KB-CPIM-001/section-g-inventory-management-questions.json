@@ -24,651 +24,463 @@
       "foundational": 10,
       "intermediate": 12,
       "advanced": 8
-    }
+    },
+    "mcqs_generated": 32,
+    "migration_date": "2025-11-07",
+    "migration_note": "Migrated from multi-category format to 'mcqs' array"
   },
-  "conceptual_questions": [
-    {
-      "id": "G-CONCEPT-001",
-      "question_number": 1,
-      "ctt_type": "QMCO",
-      "difficulty": "foundational",
-      "concept": "ABC Classification",
-      "scenario": "A component manufacturing facility conducts an annual analysis of its 10,000 inventory items. The analysis reveals that 15% of the items account for 72% of the total annual dollar usage, 30% account for 20% of the usage, and the remaining 55% account for 8% of the usage.",
-      "question": "Which inventory control policy is most appropriate for the 15% item group?",
-      "options": {
-        "A": "Apply looser controls, carry ample safety stock, and review inventory accuracy annually.",
-        "B": "Implement tight physical and system controls, calculate precise (low) safety stock levels, and perform daily cycle counting.",
-        "C": "Order infrequently in large quantities to minimize ordering costs, and accept lower inventory accuracy targets.",
-        "D": "Use a visual review system for replenishment, and only perform system updates upon receipt of replenishment orders."
-      },
-      "correct_answer": "B",
-      "rationale": "The 15% group, accounting for 72% of the dollar usage, represents the A class items according to ABC classification principles. A class items usually represent 10% to 20% of the items and 50% to 70% of the projected dollar volume. For these high-value items, the highest degree of control is required, including tight control of inventory levels, carefully calculated (low) safety stock levels, and frequent inventory counting for accuracy, such as through daily cycle counting.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory Management, ABC Classification methodology"
-    },
-    {
-      "id": "G-CONCEPT-002",
-      "question_number": 2,
-      "ctt_type": "DR",
-      "difficulty": "foundational",
-      "concept": "Cycle Counting Objectives",
-      "scenario": "A distribution warehouse transitions from a single annual physical inventory audit to a continuous program of counting small amounts of stock daily using dedicated staff.",
-      "question": "What is the key purpose of implementing this continuous inventory auditing technique?",
-      "options": {
-        "A": "To minimize the total annual value of the inventory investment by reducing obsolete stock.",
-        "B": "To avoid the need for external auditors by having a continuous internal verification system.",
-        "C": "To identify items in error, which triggers research to identify and eliminate the underlying causes of those errors.",
-        "D": "To ensure that the physical inventory count exactly matches the theoretical perpetual inventory record every month."
-      },
-      "correct_answer": "C",
-      "rationale": "The method described is cycle counting. The key purpose of cycle counting is to identify items in error, thus triggering research, identification, and elimination of the cause of the errors. While it helps maintain inventory accuracy and may provide auditors with confidence, the primary goal is root cause identification and elimination.",
-      "grounded_in": "APICS CPIM ECM - Section G: Cycle Counting methodology and objectives"
-    },
-    {
-      "id": "G-CONCEPT-003",
-      "question_number": 3,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Inventory Carrying Costs",
-      "scenario": "A production manager needs to calculate the annual expense associated with holding inventory. The organization holds an average inventory of $600,000. The annual cost components are summarized as: Capital Costs (8%), Storage Costs (7%), and Risk Costs (5%).",
-      "question": "What is the total annual inventory carrying cost?",
-      "options": {
-        "A": "$120,000",
-        "B": "$108,000",
-        "C": "$90,000",
-        "D": "$60,000"
-      },
-      "correct_answer": "A",
-      "rationale": "Inventory carrying costs are typically composed of capital costs, storage costs, and risk costs. To find the total annual cost, the total carrying cost rate must be calculated and multiplied by the average inventory value. Total Carrying Cost Rate: 8% + 7% + 5% = 20% or 0.20. Annual Carrying Cost: $600,000 × 0.20 = $120,000.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory carrying cost components"
-    },
-    {
-      "id": "G-CONCEPT-004",
-      "question_number": 4,
-      "ctt_type": "QOPT",
-      "difficulty": "intermediate",
-      "concept": "Economic Order Quantity",
-      "scenario": "An inventory planner uses the Economic Order Quantity (EOQ) model to determine the optimal lot size for a non-critical component.",
-      "question": "The main objective of using the EOQ calculation is to determine the order quantity that achieves which of the following?",
-      "options": {
-        "A": "Minimizes the total annual carrying cost and maximizes the total annual ordering cost.",
-        "B": "Maximizes the flexibility of manufacturing operations by allowing for smaller lot sizes.",
-        "C": "Minimizes the required safety stock level to meet the desired service level.",
-        "D": "Minimizes the combined annual costs of ordering (acquiring) and carrying inventory."
-      },
-      "correct_answer": "D",
-      "rationale": "The Economic Order Quantity (EOQ) is a type of fixed order quantity model intended to minimize the combined costs of acquiring and carrying inventory. It represents the intersection point of the ordering cost curve and the carrying cost curve on a total cost curve diagram.",
-      "grounded_in": "APICS CPIM ECM - Section G: Economic Order Quantity model and objectives"
-    },
-    {
-      "id": "G-CONCEPT-005",
-      "question_number": 5,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Days of Supply",
-      "scenario": "A company has 10,950 units of raw material on hand. Based on the material usage plan, the annual consumption is expected to be 40,000 units. Assume 365 working days per year.",
-      "question": "How many days of supply does the company currently have?",
-      "options": {
-        "A": "90.0 days",
-        "B": "99.7 days",
-        "C": "100.0 days",
-        "D": "104.5 days"
-      },
-      "correct_answer": "C",
-      "rationale": "Days of supply is an inventory-on-hand metric converted to how long the units will last. It is calculated by dividing the inventory on hand by the average daily usage rate. Average Daily Usage: 40,000 units / 365 days ≈ 109.589 units/day. Days of Supply: 10,950 units / 109.589 units/day ≈ 100.0 days.",
-      "grounded_in": "APICS CPIM ECM - Section G: Days of supply calculation"
-    },
-    {
-      "id": "G-CONCEPT-006",
-      "question_number": 6,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "concept": "Reorder Point Logic",
-      "scenario": "A maintenance, repair, and operating (MRO) item is tracked using a perpetual inventory system. The average daily usage is 25 units, the procurement lead time is 4 days, and management requires a safety stock level of 50 units.",
-      "question": "What is the reorder point (ROP) for this MRO item?",
-      "options": {
-        "A": "100 units",
-        "B": "150 units",
-        "C": "175 units",
-        "D": "200 units"
-      },
-      "correct_answer": "B",
-      "rationale": "The order point (or reorder point) for an independent demand item is calculated as the demand during the lead time plus the safety stock quantity. Demand During Lead Time: 25 units/day × 4 days = 100 units. Order Point: 100 units (DDLT) + 50 units (Safety Stock) = 150 units.",
-      "grounded_in": "APICS CPIM ECM - Section G: Reorder point calculation"
-    },
-    {
-      "id": "G-CONCEPT-007",
-      "question_number": 7,
-      "ctt_type": "QMCO",
-      "difficulty": "foundational",
-      "concept": "Inventory Functions",
-      "scenario": "A beverage bottler utilizes a level production method throughout the year to maximize efficiency and maintain a stable workforce, resulting in excess inventory during the low-demand winter months to satisfy peak summer demand.",
-      "question": "This temporarily accumulated inventory, built up for a peak seasonal demand, is categorized as which type of inventory?",
-      "options": {
-        "A": "Hedge inventory",
-        "B": "Cycle stock",
-        "C": "Transportation inventory",
-        "D": "Anticipation inventory"
-      },
-      "correct_answer": "D",
-      "rationale": "Anticipation inventories are defined as additional inventory held to cover projected trends of increasing sales, seasonal fluctuations, planned sales promotions, or plant shutdowns. Inventory built up to smooth production in anticipation of peak seasonal demand is specifically defined as seasonal inventory, a form of anticipation inventory.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory function types and classifications"
-    },
-    {
-      "id": "G-CONCEPT-008",
-      "question_number": 8,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Inventory Valuation - FIFO",
-      "scenario": "A furniture manufacturer prepares its income statement using the First-In, First-Out (FIFO) method for valuing its finished goods inventory. Inflationary pressures have caused the cost of materials and labor to rise significantly throughout the reporting period.",
-      "question": "What financial impact will this FIFO valuation have on the income statement compared to actual current replacement costs?",
-      "options": {
-        "A": "Cost of goods sold (COGS) will be understated, resulting in a higher reported gross profit.",
-        "B": "COGS will be overstated, resulting in a lower reported gross profit.",
-        "C": "Inventory value on the balance sheet will be understated, resulting in lower total assets.",
-        "D": "The recorded COGS will match the current costs because FIFO accurately tracks the physical flow of goods."
-      },
-      "correct_answer": "A",
-      "rationale": "Under the FIFO inventory valuation method, the oldest, lowest-cost inventory is assumed to be sold first. In a period of rising costs, this results in the cost of goods sold (COGS) being less than the current replacement cost, which, in turn, artificially inflates the reported gross margin (gross profit).",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory valuation methods and their impacts"
-    },
-    {
-      "id": "G-CONCEPT-009",
-      "question_number": 9,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Independent Demand Ordering Systems",
-      "scenario": "A process control specialist is setting up inventory replenishment for low-cost hardware used on the assembly floor. The goal is to eliminate the perpetual record keeping requirement and simplify the replenishment trigger to ensure the items are always available.",
-      "question": "Which ordering system is most appropriate for this objective?",
-      "options": {
-        "A": "Min-max system",
-        "B": "Periodic review system",
-        "C": "Two-bin inventory system",
-        "D": "Material requirements planning (MRP)"
-      },
-      "correct_answer": "C",
-      "rationale": "The two-bin inventory system is a visual review system, often used for low-value items (C items), which requires no record keeping other than to indicate when the first bin (containing the order point quantity) is accessed, triggering a replenishment order. This is a simpler alternative to a perpetual inventory record.",
-      "grounded_in": "APICS CPIM ECM - Section G: Independent demand ordering systems"
-    },
-    {
-      "id": "G-CONCEPT-010",
-      "question_number": 10,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "concept": "Inventory Turnover",
-      "scenario": "A retail company is evaluating its asset utilization metrics. Over the last fiscal year, the Cost of Goods Sold (COGS) was recorded as $8,000,000, and the average inventory investment during the period was $1,600,000.",
-      "question": "What is the organization's inventory turnover ratio for the year?",
-      "options": {
-        "A": "3.5 times",
-        "B": "5.0 times",
-        "C": "6.4 times",
-        "D": "7.5 times"
-      },
-      "correct_answer": "B",
-      "rationale": "Inventory turnover is a financial performance measure indicating asset utilization. It is calculated by dividing the annual cost of goods sold by the average inventory in dollars. Inventory Turnover: $8,000,000 / $1,600,000 = 5.0 times.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory turnover calculation and interpretation"
-    }
-  ],
-  "quantitative_questions": [
-    {
-      "id": "G-QUANT-001",
-      "question_number": 11,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Inventory Turnover",
-      "scenario": "A company records its annual Cost of Goods Sold (COGS) as $10,192,000. The inventory value reported on last year's balance sheet was $2,400,000, and the inventory value on this year's balance sheet is $2,800,000.",
-      "question": "What is the organization's inventory turnover ratio for the current year (rounded to two decimal places)?",
-      "options": {
-        "A": "3.50 times",
-        "B": "3.92 times",
-        "C": "4.08 times",
-        "D": "4.90 times"
-      },
-      "correct_answer": "B",
-      "formula": "Inventory Turnover = Annual COGS / Average Inventory in Dollars",
-      "solution_steps": [
-        "Calculate Average Inventory: ($2,400,000 + $2,800,000) / 2 = $2,600,000",
-        "Calculate Inventory Turnover: $10,192,000 / $2,600,000 = 3.92 times"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory turnover metric"
-    },
-    {
-      "id": "G-QUANT-002",
-      "question_number": 12,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "Economic Order Quantity - EOQ",
-      "scenario": "An inventory manager needs to calculate the optimal order quantity for a key raw material. Annual demand (A) is 12,000 units. The ordering cost (S) is $50 per order. The unit cost (c) is $15, and the inventory carrying cost rate (i) is 25 percent (0.25).",
-      "question": "What is the Economic Order Quantity (EOQ) for this raw material (rounded to the nearest whole unit)?",
-      "options": {
-        "A": "400 units",
-        "B": "566 units",
-        "C": "800 units",
-        "D": "1,000 units"
-      },
-      "correct_answer": "B",
-      "formula": "EOQ = √(2AS / ci)",
-      "solution_steps": [
-        "Identify variables: A = 12,000 units, S = $50, c = $15, i = 0.25",
-        "Calculate numerator (2 × A × S): 2 × 12,000 × $50 = $1,200,000",
-        "Calculate denominator (c × i): $15 × 0.25 = $3.75",
-        "Calculate EOQ: √($1,200,000 / $3.75) = √320,000 ≈ 565.68 units",
-        "Round to nearest whole unit: 566 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Economic Order Quantity model"
-    },
-    {
-      "id": "G-QUANT-003",
-      "question_number": 13,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Reorder Point - OP",
-      "scenario": "A perpetual inventory system is used to manage a component. The average demand for this component is 35 units per day. The replenishment lead time is 8 days, and management has established a safety stock level of 70 units.",
-      "question": "What is the Order Point (OP) for this component?",
-      "options": {
-        "A": "210 units",
-        "B": "280 units",
-        "C": "350 units",
-        "D": "390 units"
-      },
-      "correct_answer": "C",
-      "formula": "OP = DDLT + SS, where DDLT = Units per Period × Lead Time",
-      "solution_steps": [
-        "Calculate Demand During Lead Time (DDLT): 35 units/day × 8 days = 280 units",
-        "Calculate Order Point (OP): 280 units + 70 units = 350 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Reorder point calculation"
-    },
-    {
-      "id": "G-QUANT-004",
-      "question_number": 14,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "metric": "Days of Supply",
-      "scenario": "A warehouse has 8,760 units of a finished good currently on hand. The annual demand for this item is 320,000 units. Assume the organization operates 365 days per year.",
-      "question": "How many days of supply does the company currently have for this finished good (rounded to the nearest whole day)?",
-      "options": {
-        "A": "5 days",
-        "B": "8 days",
-        "C": "10 days",
-        "D": "12 days"
-      },
-      "correct_answer": "C",
-      "formula": "Days of Supply = Inventory on Hand / Average Daily Usage",
-      "solution_steps": [
-        "Calculate Average Daily Usage: 320,000 units / 365 days ≈ 876.71 units/day",
-        "Calculate Days of Supply: 8,760 units / 876.71 units/day ≈ 9.99 days",
-        "Round to nearest whole day: 10 days"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Days of supply metric"
-    },
-    {
-      "id": "G-QUANT-005",
-      "question_number": 15,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Total Annual Inventory Carrying Cost",
-      "scenario": "A manufacturer holds an average annual inventory valued at $850,000. The annual cost components are: Capital Cost (7%), Storage Cost (9%), and Risk Cost (6%).",
-      "question": "What is the total annual inventory carrying cost in dollars?",
-      "options": {
-        "A": "$170,000",
-        "B": "$178,500",
-        "C": "$187,000",
-        "D": "$204,000"
-      },
-      "correct_answer": "C",
-      "formula": "Total Annual Carrying Cost = Average Inventory Value × Total Carrying Cost Rate",
-      "solution_steps": [
-        "Calculate Total Carrying Cost Rate (i): 7% + 9% + 6% = 22% or 0.22",
-        "Calculate Total Annual Carrying Cost: $850,000 × 0.22 = $187,000"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory carrying cost calculation"
-    },
-    {
-      "id": "G-QUANT-006",
-      "question_number": 16,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "Safety Stock using Customer Service Level and MAD",
-      "scenario": "An organization is managing an independent demand item that must achieve a 97.72 percent customer service level. Historical forecast tracking shows the Mean Absolute Deviation (MAD) for demand during lead time is 25 units.",
-      "question": "Based on the safety factor table excerpt below, what safety stock quantity should be maintained for this item (rounded to the nearest whole unit)?",
-      "reference_table": {
-        "Percentile Customer Service Level": ["97.00", "97.72", "98.00"],
-        "MAD (Units x Factor Below)": ["2.35", "2.50", "2.56"]
-      },
-      "options": {
-        "A": "59 units",
-        "B": "63 units",
-        "C": "65 units",
-        "D": "70 units"
-      },
-      "correct_answer": "B",
-      "formula": "Safety Stock = MAD in Units × Appropriate Service Factor",
-      "solution_steps": [
-        "Identify desired Service Level: 97.72%",
-        "Identify MAD in units: 25 units",
-        "Identify Service Factor for 97.72% from table: 2.50",
-        "Calculate Safety Stock: 25 units × 2.50 = 62.5 units",
-        "Round to nearest whole unit: 63 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Safety stock calculation using service level"
-    },
-    {
-      "id": "G-QUANT-007",
-      "question_number": 17,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Average Inventory for Fixed Order Quantity with Safety Stock",
-      "scenario": "An inventory policy uses a fixed order quantity (Q) of 800 units for a critical component. A safety stock (SS) of 150 units is maintained to ensure a 95 percent service level.",
-      "question": "What is the average inventory level maintained for this item?",
-      "options": {
-        "A": "325 units",
-        "B": "400 units",
-        "C": "550 units",
-        "D": "950 units"
-      },
-      "correct_answer": "C",
-      "formula": "Average Inventory = (Q / 2) + SS",
-      "solution_steps": [
-        "Identify Order Quantity (Q): 800 units",
-        "Identify Safety Stock (SS): 150 units",
-        "Calculate Average Inventory: (800 / 2) + 150 = 400 + 150 = 550 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Average inventory calculation"
-    },
-    {
-      "id": "G-QUANT-008",
-      "question_number": 18,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "Planned Orders Per Period (from Customer Service Level Policy)",
-      "scenario": "A high-volume item has an annual demand of 100,000 units. The established order quantity (Q) is 10,000 units. Management sets an inventory policy aiming for a 95 percent customer service level.",
-      "question": "What is the maximum acceptable number of stockouts (stockout chances per period) per year allowed by this policy?",
-      "options": {
-        "A": "0.5 stockouts",
-        "B": "3 stockouts",
-        "C": "5 stockouts",
-        "D": "7 stockouts"
-      },
-      "correct_answer": "A",
-      "formula": "CSL = (Orders per Period - Stockout Chances) / Orders per Period",
-      "solution_steps": [
-        "Calculate Orders per Period (Annual Orders): 100,000 units / 10,000 units = 10 orders per year",
-        "Calculate Stockout Chances (X): 0.95 = (10 - X) / 10",
-        "Solve: 0.95 × 10 = 10 - X",
-        "9.5 = 10 - X",
-        "X = 0.5 stockout chances"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Customer service level and stockout calculations"
-    },
-    {
-      "id": "G-QUANT-009",
-      "question_number": 19,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Safety Stock Adjustment for Lead Time Change",
-      "scenario": "A product currently maintains 120 units of safety stock based on an existing replenishment lead time of 4 weeks. Due to supplier consolidation, the replenishment lead time will increase to 9 weeks.",
-      "question": "Approximately how many units of safety stock should the organization now hold to maintain the same customer service level (rounded to the nearest whole unit)?",
-      "options": {
-        "A": "180 units",
-        "B": "270 units",
-        "C": "300 units",
-        "D": "360 units"
-      },
-      "correct_answer": "A",
-      "formula": "New Safety Stock = Old Safety Stock × √(New Lead Time / Old Lead Time)",
-      "solution_steps": [
-        "Identify Old Safety Stock: 120 units",
-        "Identify Old Lead Time: 4 weeks",
-        "Identify New Lead Time: 9 weeks",
-        "Calculate New Safety Stock: 120 units × √(9 / 4)",
-        "120 units × √2.25",
-        "120 units × 1.5 = 180 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Safety stock adjustment for lead time changes"
-    },
-    {
-      "id": "G-QUANT-010",
-      "question_number": 20,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "metric": "Periodic Review System - Order Quantity",
-      "scenario": "A warehouse uses a periodic review system with a review period (R) of 14 days. The lead time (L) for replenishment is 5 days. Average daily demand (D) is 50 units, and safety stock (SS) is 200 units. At the time of review, the inventory on hand (I) is 650 units.",
-      "question": "What is the required order quantity (Q)?",
-      "options": {
-        "A": "800 units",
-        "B": "700 units",
-        "C": "650 units",
-        "D": "500 units"
-      },
-      "correct_answer": "D",
-      "formula": "Q = T - I, where T = D × (R + L) + SS",
-      "solution_steps": [
-        "Calculate Target Inventory Level (T): D × (R + L) + SS",
-        "T = 50 units/day × (14 days + 5 days) + 200 units",
-        "T = 50 × 19 + 200 = 950 + 200 = 1,150 units",
-        "Calculate Order Quantity (Q): T - I = 1,150 units - 650 units = 500 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Periodic review system calculations"
-    },
-    {
-      "id": "G-QUANT-011",
-      "question_number": 21,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "metric": "Annual Ordering Cost",
-      "scenario": "A company processes 12,000 purchase orders (orders per period) annually. The total fixed cost associated with production control wages and supplies is $400,000. The variable setup cost per order is $150.",
-      "question": "What is the average ordering cost per order for this company?",
-      "options": {
-        "A": "$150.00",
-        "B": "$175.00",
-        "C": "$183.33",
-        "D": "$215.00"
-      },
-      "correct_answer": "C",
-      "formula": "Average Ordering Cost per Order = (Fixed Cost / Number of Orders) + Variable Cost",
-      "solution_steps": [
-        "Calculate Fixed Cost per Order: $400,000 / 12,000 orders ≈ $33.33 per order",
-        "Calculate Average Ordering Cost per Order: $33.33 + $150.00 = $183.33"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Ordering cost calculation"
-    },
-    {
-      "id": "G-QUANT-012",
-      "question_number": 22,
-      "ctt_type": "QANA",
-      "difficulty": "intermediate",
-      "metric": "Net Requirements in MRP/DRP with Safety Stock",
-      "scenario": "Distribution Center A is running Distribution Requirements Planning (DRP). For Week 7, the Gross Requirements (demand) are 300 units. There are 0 Scheduled Receipts, and the Prior Projected Available inventory is 170 units. DC A has a safety stock requirement of 70 units.",
-      "question": "What are the Net Requirements for DC A in Week 7, accounting for safety stock?",
-      "options": {
-        "A": "130 units",
-        "B": "170 units",
-        "C": "200 units",
-        "D": "230 units"
-      },
-      "correct_answer": "C",
-      "formula": "Net Requirements = Gross Requirements - Scheduled Receipts - (Prior Projected Available - Safety Stock)",
-      "solution_steps": [
-        "Calculate Available Inventory Above Safety Stock: 170 units - 70 units = 100 units",
-        "Calculate Net Requirements: 300 units - 0 units - 100 units = 200 units"
-      ],
-      "grounded_in": "APICS CPIM ECM - Section G: Net requirements calculation in planning systems"
-    }
-  ],
-  "differentiation_questions": [
-    {
-      "id": "G-DIFF-001",
-      "question_number": 23,
-      "ctt_type": "QMCO",
-      "difficulty": "intermediate",
-      "concept": "Differentiating Inventory Functions: Anticipation vs. Fluctuation",
-      "question": "Inventory accumulated specifically to enable a company to utilize a level production method throughout the year, ensuring production stability despite projected peak seasonal demand, is categorized as which type of inventory?",
-      "options": {
-        "A": "Cycle stock",
-        "B": "Fluctuation inventory",
-        "C": "Decoupling inventory",
-        "D": "Anticipation inventory"
-      },
-      "correct_answer": "D",
-      "rationale": "Anticipation inventories are defined as additional inventory above basic pipeline stock held to cover projected trends of increasing sales, planned sales promotion programs, seasonal fluctuations, plant shutdowns, and vacations. This inventory built up to smooth production in anticipation of peak seasonal demand is specifically defined as seasonal inventory, a form of anticipation inventory. Fluctuation inventory (safety stock) is carried as a cushion to protect against forecast error or uncertainty.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory function classifications"
-    },
-    {
-      "id": "G-DIFF-002",
-      "question_number": 24,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Differentiating Inventory Ordering Systems: Order Point vs. Periodic Review",
-      "question": "An inventory manager decides to replenish a low-value maintenance, repair, and operating (MRO) supply item using a system where the quantity ordered is variable and is determined only after staff physically review the inventory level at a fixed time interval (e.g., every Monday). Which inventory ordering system is being employed?",
-      "options": {
-        "A": "Perpetual inventory system",
-        "B": "Order point system (ROP)",
-        "C": "Fixed order quantity system",
-        "D": "Periodic review system"
-      },
-      "correct_answer": "D",
-      "rationale": "The method described is a periodic review system (or fixed reorder cycle inventory model). This system places an order every n time units (fixed interval), and the order quantity is variable, calculated to replenish inventory up to a target level. An order point system triggers an order based on quantity falling below a point, irrespective of time.",
-      "grounded_in": "APICS CPIM ECM - Section G: Independent demand replenishment systems"
-    },
-    {
-      "id": "G-DIFF-003",
-      "question_number": 25,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Differentiating Inventory Valuation: FIFO vs. LIFO",
-      "question": "A manufacturing firm using the First-In, First-Out (FIFO) inventory valuation method operates during a period of rapidly rising material costs. Compared to current replacement costs, what is the expected result on the income statement?",
-      "options": {
-        "A": "The cost of goods sold (COGS) will be greater, resulting in a lower gross margin.",
-        "B": "The net income will be understated because the inventory is overvalued.",
-        "C": "The cost of goods sold (COGS) will be less, resulting in a higher gross margin.",
-        "D": "The inventory value on the balance sheet will be undervalued."
-      },
-      "correct_answer": "C",
-      "rationale": "Under FIFO in a period of rising costs, the oldest, lower-cost items are assumed to be sold first. This results in the recorded Cost of Goods Sold (COGS) being less than if current costs were used, which leads to an artificially inflated reported gross margin (gross profit).",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory valuation methods"
-    },
-    {
-      "id": "G-DIFF-004",
-      "question_number": 26,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Differentiating Inventory Audit Methods: Physical Inventory vs. Cycle Counting",
-      "question": "Which method for auditing inventory records is primarily focused on achieving continuous inventory accuracy by identifying the root cause of inventory errors through repetitive, small-scale counting performed by trained, dedicated personnel?",
-      "options": {
-        "A": "Perpetual inventory system",
-        "B": "Wall-to-wall inventory",
-        "C": "Physical inventory",
-        "D": "Cycle counting"
-      },
-      "correct_answer": "D",
-      "rationale": "Cycle counting is an inventory accuracy audit technique where inventory is counted on a cyclic schedule. The key purpose of cycle counting is to identify items in error, thus triggering research, identification, and elimination of the cause of the errors. Physical inventory is the determination of inventory quantity by actual count, often taken on an annual basis, which focuses on the count itself rather than root cause elimination.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory audit methods"
-    },
-    {
-      "id": "G-DIFF-005",
-      "question_number": 27,
-      "ctt_type": "QOPT",
-      "difficulty": "advanced",
-      "concept": "Differentiating Order Quantity Rules: Lot-for-Lot vs. Fixed Order Quantity",
-      "question": "A planner for a dependent demand component utilizes a lot-sizing technique that ensures the quantity ordered is always exactly equal to the net requirements calculated for the period, thus maintaining minimal inventory levels. Which lot-sizing technique is this?",
-      "options": {
-        "A": "Economic Order Quantity (EOQ)",
-        "B": "Fixed Order Quantity (FOQ)",
-        "C": "Period Order Quantity",
-        "D": "Lot-for-lot (L4L)"
-      },
-      "correct_answer": "D",
-      "rationale": "Lot-for-lot (L4L) is defined as a lot-sizing technique that generates planned orders in quantities equal to the net requirements in each period. This method prevents inventory build-ups. Fixed Order Quantity (FOQ) requires orders to be generated for a predetermined fixed quantity, or multiples thereof, if net requirements exceed that quantity.",
-      "grounded_in": "APICS CPIM ECM - Section G: Lot-sizing techniques"
-    },
-    {
-      "id": "G-DIFF-006",
-      "question_number": 28,
-      "ctt_type": "QMCO",
-      "difficulty": "advanced",
-      "concept": "Differentiating Manufacturing Environments: MTS vs. ATO",
-      "question": "When comparing manufacturing environments, a key difference between Assemble-to-Order (ATO) and Make-to-Stock (MTS) inventory policies is that ATO environments utilize inventory to achieve which outcome?",
-      "options": {
-        "A": "Stock finished goods to minimize customer delivery lead time to shipping time only.",
-        "B": "Stock components or modules to achieve wide product variety while keeping overall inventory investment lower than if all end items were stocked.",
-        "C": "Stock only raw materials, initiating all value-added labor upon receipt of a customer order.",
-        "D": "Stock high-value items based on sales history rather than forecast to maximize inventory turnover."
-      },
-      "correct_answer": "B",
-      "rationale": "Assemble-to-order (ATO) builds standard components based on forecasts, which are then stocked in anticipation of a customer order. This strategy is useful where a large number of end products can be assembled from common components, reducing inventory risk and overall investment compared to stocking all finished items (MTS). MTS stocks finished goods based on forecasts.",
-      "grounded_in": "APICS CPIM ECM - Section G: Manufacturing environment strategies"
-    },
-    {
-      "id": "G-DIFF-007",
-      "question_number": 29,
-      "ctt_type": "DR",
-      "difficulty": "intermediate",
-      "concept": "Differentiating Inventory Control Scope: Aggregate vs. Item",
-      "question": "Determining a company's total annual carrying cost rate based on the sum of capital costs, storage costs, and risk costs is an activity associated with which level of inventory planning?",
-      "options": {
-        "A": "Resource Requirements Planning (RRP)",
-        "B": "Item inventory management",
-        "C": "Aggregate inventory management",
-        "D": "Inventory control"
-      },
-      "correct_answer": "C",
-      "rationale": "Aggregate inventory management is part of long-term planning and is concerned with overall categories of inventory based on their financial value. Setting inventory objectives based on financial costs (like carrying cost rates) to ensure inventory supports the organization's strategy is a core function of aggregate management. Item inventory management handles specific product policies, such as determining safety stock per SKU.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory planning hierarchy"
-    },
-    {
-      "id": "G-DIFF-008",
-      "question_number": 30,
-      "ctt_type": "QEVAL",
-      "difficulty": "advanced",
-      "concept": "Differentiating Inventory Functions: Decoupling vs. Transportation",
-      "question": "The primary difference between decoupling inventory and transportation inventory is that decoupling inventory serves to:",
-      "options": {
-        "A": "Protect against variations in forecast error during lead time.",
-        "B": "Buffer against financial risks related to price fluctuation or material shortages.",
-        "C": "Create independence between the rate of use and the rate of supply of processes or entities.",
-        "D": "Account for stock that is currently in motion between distribution centers or manufacturing plants."
-      },
-      "correct_answer": "C",
-      "rationale": "Decoupling inventory is defined as an amount of inventory maintained between entities to create independence between processes or entities, disconnecting the rate of use from the rate of supply. Transportation inventory (or transit inventory) is simply inventory that is in transit between locations.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory function types"
-    },
-    {
-      "id": "G-DIFF-009",
-      "question_number": 31,
-      "ctt_type": "PR",
-      "difficulty": "foundational",
-      "concept": "Differentiating Independent Demand Replenishment Systems: Perpetual vs. Visual Review",
-      "question": "When determining when to reorder an item, a visual review system is primarily differentiated from a perpetual inventory system by which characteristic?",
-      "options": {
-        "A": "The visual system uses the reorder point calculation, while the perpetual system uses Economic Order Quantity.",
-        "B": "The visual system is based on actually looking at the amount on hand, often used for low-value items, and typically requires no immediate record keeping.",
-        "C": "The visual system keeps track of inventory levels dynamically via transactions, while the perpetual system only updates records monthly.",
-        "D": "The visual system applies cycle counting rules, while the perpetual system relies on a single annual physical inventory audit."
-      },
-      "correct_answer": "B",
-      "rationale": "A visual review system is a simple inventory control system where inventory reordering is based on actually looking at the amount of inventory on hand. This system is usually employed for low-value items (C items). A perpetual inventory system requires that every inventory transaction be posted immediately to maintain a current record of inventory.",
-      "grounded_in": "APICS CPIM ECM - Section G: Inventory control systems"
-    },
-    {
-      "id": "G-DIFF-010",
-      "question_number": 32,
-      "ctt_type": "QEVAL",
-      "difficulty": "advanced",
-      "concept": "Differentiating Inventory Control Philosophy: Lean vs. Conventional",
-      "question": "Conventional Manufacturing Planning and Control (MPC) often uses inventory as a safety cushion to maximize equipment utilization, whereas the Lean philosophy addresses this tradeoff by:",
-      "options": {
-        "A": "Maximizing worker utilization and accepting that equipment may be idle when there is no demand.",
-        "B": "Using Kanban exclusively to trigger production releases based on forecast.",
-        "C": "Implementing a chase strategy to maximize inventory turnover.",
-        "D": "Increasing safety stock levels to stabilize production runs and reduce setup costs."
-      },
-      "correct_answer": "A",
-      "rationale": "Lean production systems allow equipment to be idle when there is no demand, thus maximizing worker utilization rather than machine utilization. Lean minimizes the use of decoupling inventory that conventional systems use to maintain equipment utilization rates, viewing that inventory as waste. Maximizing equipment utilization in MPC often leads to overproduction and excess inventory.",
-      "grounded_in": "APICS CPIM ECM - Section G: Lean vs. Conventional inventory philosophy"
-    }
-  ],
-  "note": "This comprehensive question set for Section G: Inventory Management contains 32 questions (10 conceptual, 12 quantitative, 10 differentiation) strictly grounded in the APICS CPIM Exam Content Manual. Each question is mapped to a Cognitive Task Template (CTT) type for proper assessment alignment. The questions are arranged by difficulty level (foundational → intermediate → advanced) and include detailed rationales with mathematical solutions where applicable. This set is designed for Phase A NotebookLM evaluation and potential inclusion in the few-shot example corpus.",
+  "note": "This comprehensive question set for Section G: Inventory Management contains 32 questions (10 conceptual, 12 quantitative, 10 differentiation) strictly grounded in the APICS CPIM Exam Content Manual. Each question is mapped to a Cognitive Task Template (CTT) type for proper assessment alignment. The questions are arranged by difficulty level (foundational \u2192 intermediate \u2192 advanced) and include detailed rationales with mathematical solutions where applicable. This set is designed for Phase A NotebookLM evaluation and potential inclusion in the few-shot example corpus.",
   "revision_history": {
     "v1.0": "Initial generation of 32 questions from Section G: Inventory Management - 2025-11-02"
-  }
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "Which inventory control policy is most appropriate for the 15% item group?",
+      "options": [
+        "A) Apply looser controls, carry ample safety stock, and review inventory accuracy annually.",
+        "B) Implement tight physical and system controls, calculate precise (low) safety stock levels, and perform daily cycle counting.",
+        "C) Order infrequently in large quantities to minimize ordering costs, and accept lower inventory accuracy targets.",
+        "D) Use a visual review system for replenishment, and only perform system updates upon receipt of replenishment orders."
+      ],
+      "correct_answer": "B",
+      "explanation": "The 15% group, accounting for 72% of the dollar usage, represents the A class items according to ABC classification principles. A class items usually represent 10% to 20% of the items and 50% to 70% of the projected dollar volume. For these high-value items, the highest degree of control is required, including tight control of inventory levels, carefully calculated (low) safety stock levels, and frequent inventory counting for accuracy, such as through daily cycle counting.",
+      "ctt": "QMCO",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-002",
+      "question": "What is the key purpose of implementing this continuous inventory auditing technique?",
+      "options": [
+        "A) To minimize the total annual value of the inventory investment by reducing obsolete stock.",
+        "B) To avoid the need for external auditors by having a continuous internal verification system.",
+        "C) To identify items in error, which triggers research to identify and eliminate the underlying causes of those errors.",
+        "D) To ensure that the physical inventory count exactly matches the theoretical perpetual inventory record every month."
+      ],
+      "correct_answer": "C",
+      "explanation": "The method described is cycle counting. The key purpose of cycle counting is to identify items in error, thus triggering research, identification, and elimination of the cause of the errors. While it helps maintain inventory accuracy and may provide auditors with confidence, the primary goal is root cause identification and elimination.",
+      "ctt": "DR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-003",
+      "question": "What is the total annual inventory carrying cost?",
+      "options": [
+        "A) $120,000",
+        "B) $108,000",
+        "C) $90,000",
+        "D) $60,000"
+      ],
+      "correct_answer": "A",
+      "explanation": "Inventory carrying costs are typically composed of capital costs, storage costs, and risk costs. To find the total annual cost, the total carrying cost rate must be calculated and multiplied by the average inventory value. Total Carrying Cost Rate: 8% + 7% + 5% = 20% or 0.20. Annual Carrying Cost: $600,000 \u00d7 0.20 = $120,000.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-004",
+      "question": "The main objective of using the EOQ calculation is to determine the order quantity that achieves which of the following?",
+      "options": [
+        "A) Minimizes the total annual carrying cost and maximizes the total annual ordering cost.",
+        "B) Maximizes the flexibility of manufacturing operations by allowing for smaller lot sizes.",
+        "C) Minimizes the required safety stock level to meet the desired service level.",
+        "D) Minimizes the combined annual costs of ordering (acquiring) and carrying inventory."
+      ],
+      "correct_answer": "D",
+      "explanation": "The Economic Order Quantity (EOQ) is a type of fixed order quantity model intended to minimize the combined costs of acquiring and carrying inventory. It represents the intersection point of the ordering cost curve and the carrying cost curve on a total cost curve diagram.",
+      "ctt": "QOPT",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-005",
+      "question": "How many days of supply does the company currently have?",
+      "options": [
+        "A) 90.0 days",
+        "B) 99.7 days",
+        "C) 100.0 days",
+        "D) 104.5 days"
+      ],
+      "correct_answer": "C",
+      "explanation": "Days of supply is an inventory-on-hand metric converted to how long the units will last. It is calculated by dividing the inventory on hand by the average daily usage rate. Average Daily Usage: 40,000 units / 365 days \u2248 109.589 units/day. Days of Supply: 10,950 units / 109.589 units/day \u2248 100.0 days.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-006",
+      "question": "What is the reorder point (ROP) for this MRO item?",
+      "options": [
+        "A) 100 units",
+        "B) 150 units",
+        "C) 175 units",
+        "D) 200 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "The order point (or reorder point) for an independent demand item is calculated as the demand during the lead time plus the safety stock quantity. Demand During Lead Time: 25 units/day \u00d7 4 days = 100 units. Order Point: 100 units (DDLT) + 50 units (Safety Stock) = 150 units.",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-007",
+      "question": "This temporarily accumulated inventory, built up for a peak seasonal demand, is categorized as which type of inventory?",
+      "options": [
+        "A) Hedge inventory",
+        "B) Cycle stock",
+        "C) Transportation inventory",
+        "D) Anticipation inventory"
+      ],
+      "correct_answer": "D",
+      "explanation": "Anticipation inventories are defined as additional inventory held to cover projected trends of increasing sales, seasonal fluctuations, planned sales promotions, or plant shutdowns. Inventory built up to smooth production in anticipation of peak seasonal demand is specifically defined as seasonal inventory, a form of anticipation inventory.",
+      "ctt": "QMCO",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-008",
+      "question": "What financial impact will this FIFO valuation have on the income statement compared to actual current replacement costs?",
+      "options": [
+        "A) Cost of goods sold (COGS) will be understated, resulting in a higher reported gross profit.",
+        "B) COGS will be overstated, resulting in a lower reported gross profit.",
+        "C) Inventory value on the balance sheet will be understated, resulting in lower total assets.",
+        "D) The recorded COGS will match the current costs because FIFO accurately tracks the physical flow of goods."
+      ],
+      "correct_answer": "A",
+      "explanation": "Under the FIFO inventory valuation method, the oldest, lowest-cost inventory is assumed to be sold first. In a period of rising costs, this results in the cost of goods sold (COGS) being less than the current replacement cost, which, in turn, artificially inflates the reported gross margin (gross profit).",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-009",
+      "question": "Which ordering system is most appropriate for this objective?",
+      "options": [
+        "A) Min-max system",
+        "B) Periodic review system",
+        "C) Two-bin inventory system",
+        "D) Material requirements planning (MRP)"
+      ],
+      "correct_answer": "C",
+      "explanation": "The two-bin inventory system is a visual review system, often used for low-value items (C items), which requires no record keeping other than to indicate when the first bin (containing the order point quantity) is accessed, triggering a replenishment order. This is a simpler alternative to a perpetual inventory record.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-010",
+      "question": "What is the organization's inventory turnover ratio for the year?",
+      "options": [
+        "A) 3.5 times",
+        "B) 5.0 times",
+        "C) 6.4 times",
+        "D) 7.5 times"
+      ],
+      "correct_answer": "B",
+      "explanation": "Inventory turnover is a financial performance measure indicating asset utilization. It is calculated by dividing the annual cost of goods sold by the average inventory in dollars. Inventory Turnover: $8,000,000 / $1,600,000 = 5.0 times.",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-011",
+      "question": "What is the organization's inventory turnover ratio for the current year (rounded to two decimal places)?",
+      "options": [
+        "A) 3.50 times",
+        "B) 3.92 times",
+        "C) 4.08 times",
+        "D) 4.90 times"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-012",
+      "question": "What is the Economic Order Quantity (EOQ) for this raw material (rounded to the nearest whole unit)?",
+      "options": [
+        "A) 400 units",
+        "B) 566 units",
+        "C) 800 units",
+        "D) 1,000 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-013",
+      "question": "What is the Order Point (OP) for this component?",
+      "options": [
+        "A) 210 units",
+        "B) 280 units",
+        "C) 350 units",
+        "D) 390 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-014",
+      "question": "How many days of supply does the company currently have for this finished good (rounded to the nearest whole day)?",
+      "options": [
+        "A) 5 days",
+        "B) 8 days",
+        "C) 10 days",
+        "D) 12 days"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-015",
+      "question": "What is the total annual inventory carrying cost in dollars?",
+      "options": [
+        "A) $170,000",
+        "B) $178,500",
+        "C) $187,000",
+        "D) $204,000"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-016",
+      "question": "Based on the safety factor table excerpt below, what safety stock quantity should be maintained for this item (rounded to the nearest whole unit)?",
+      "options": [
+        "A) 59 units",
+        "B) 63 units",
+        "C) 65 units",
+        "D) 70 units"
+      ],
+      "correct_answer": "B",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-017",
+      "question": "What is the average inventory level maintained for this item?",
+      "options": [
+        "A) 325 units",
+        "B) 400 units",
+        "C) 550 units",
+        "D) 950 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-018",
+      "question": "What is the maximum acceptable number of stockouts (stockout chances per period) per year allowed by this policy?",
+      "options": [
+        "A) 0.5 stockouts",
+        "B) 3 stockouts",
+        "C) 5 stockouts",
+        "D) 7 stockouts"
+      ],
+      "correct_answer": "A",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-019",
+      "question": "Approximately how many units of safety stock should the organization now hold to maintain the same customer service level (rounded to the nearest whole unit)?",
+      "options": [
+        "A) 180 units",
+        "B) 270 units",
+        "C) 300 units",
+        "D) 360 units"
+      ],
+      "correct_answer": "A",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-020",
+      "question": "What is the required order quantity (Q)?",
+      "options": [
+        "A) 800 units",
+        "B) 700 units",
+        "C) 650 units",
+        "D) 500 units"
+      ],
+      "correct_answer": "D",
+      "explanation": "",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-021",
+      "question": "What is the average ordering cost per order for this company?",
+      "options": [
+        "A) $150.00",
+        "B) $175.00",
+        "C) $183.33",
+        "D) $215.00"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-022",
+      "question": "What are the Net Requirements for DC A in Week 7, accounting for safety stock?",
+      "options": [
+        "A) 130 units",
+        "B) 170 units",
+        "C) 200 units",
+        "D) 230 units"
+      ],
+      "correct_answer": "C",
+      "explanation": "",
+      "ctt": "QANA",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-023",
+      "question": "Inventory accumulated specifically to enable a company to utilize a level production method throughout the year, ensuring production stability despite projected peak seasonal demand, is categorized as which type of inventory?",
+      "options": [
+        "A) Cycle stock",
+        "B) Fluctuation inventory",
+        "C) Decoupling inventory",
+        "D) Anticipation inventory"
+      ],
+      "correct_answer": "D",
+      "explanation": "Anticipation inventories are defined as additional inventory above basic pipeline stock held to cover projected trends of increasing sales, planned sales promotion programs, seasonal fluctuations, plant shutdowns, and vacations. This inventory built up to smooth production in anticipation of peak seasonal demand is specifically defined as seasonal inventory, a form of anticipation inventory. Fluctuation inventory (safety stock) is carried as a cushion to protect against forecast error or uncertainty.",
+      "ctt": "QMCO",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-024",
+      "question": "An inventory manager decides to replenish a low-value maintenance, repair, and operating (MRO) supply item using a system where the quantity ordered is variable and is determined only after staff physically review the inventory level at a fixed time interval (e.g., every Monday). Which inventory ordering system is being employed?",
+      "options": [
+        "A) Perpetual inventory system",
+        "B) Order point system (ROP)",
+        "C) Fixed order quantity system",
+        "D) Periodic review system"
+      ],
+      "correct_answer": "D",
+      "explanation": "The method described is a periodic review system (or fixed reorder cycle inventory model). This system places an order every n time units (fixed interval), and the order quantity is variable, calculated to replenish inventory up to a target level. An order point system triggers an order based on quantity falling below a point, irrespective of time.",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-025",
+      "question": "A manufacturing firm using the First-In, First-Out (FIFO) inventory valuation method operates during a period of rapidly rising material costs. Compared to current replacement costs, what is the expected result on the income statement?",
+      "options": [
+        "A) The cost of goods sold (COGS) will be greater, resulting in a lower gross margin.",
+        "B) The net income will be understated because the inventory is overvalued.",
+        "C) The cost of goods sold (COGS) will be less, resulting in a higher gross margin.",
+        "D) The inventory value on the balance sheet will be undervalued."
+      ],
+      "correct_answer": "C",
+      "explanation": "Under FIFO in a period of rising costs, the oldest, lower-cost items are assumed to be sold first. This results in the recorded Cost of Goods Sold (COGS) being less than if current costs were used, which leads to an artificially inflated reported gross margin (gross profit).",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-026",
+      "question": "Which method for auditing inventory records is primarily focused on achieving continuous inventory accuracy by identifying the root cause of inventory errors through repetitive, small-scale counting performed by trained, dedicated personnel?",
+      "options": [
+        "A) Perpetual inventory system",
+        "B) Wall-to-wall inventory",
+        "C) Physical inventory",
+        "D) Cycle counting"
+      ],
+      "correct_answer": "D",
+      "explanation": "Cycle counting is an inventory accuracy audit technique where inventory is counted on a cyclic schedule. The key purpose of cycle counting is to identify items in error, thus triggering research, identification, and elimination of the cause of the errors. Physical inventory is the determination of inventory quantity by actual count, often taken on an annual basis, which focuses on the count itself rather than root cause elimination.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-027",
+      "question": "A planner for a dependent demand component utilizes a lot-sizing technique that ensures the quantity ordered is always exactly equal to the net requirements calculated for the period, thus maintaining minimal inventory levels. Which lot-sizing technique is this?",
+      "options": [
+        "A) Economic Order Quantity (EOQ)",
+        "B) Fixed Order Quantity (FOQ)",
+        "C) Period Order Quantity",
+        "D) Lot-for-lot (L4L)"
+      ],
+      "correct_answer": "D",
+      "explanation": "Lot-for-lot (L4L) is defined as a lot-sizing technique that generates planned orders in quantities equal to the net requirements in each period. This method prevents inventory build-ups. Fixed Order Quantity (FOQ) requires orders to be generated for a predetermined fixed quantity, or multiples thereof, if net requirements exceed that quantity.",
+      "ctt": "QOPT",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-028",
+      "question": "When comparing manufacturing environments, a key difference between Assemble-to-Order (ATO) and Make-to-Stock (MTS) inventory policies is that ATO environments utilize inventory to achieve which outcome?",
+      "options": [
+        "A) Stock finished goods to minimize customer delivery lead time to shipping time only.",
+        "B) Stock components or modules to achieve wide product variety while keeping overall inventory investment lower than if all end items were stocked.",
+        "C) Stock only raw materials, initiating all value-added labor upon receipt of a customer order.",
+        "D) Stock high-value items based on sales history rather than forecast to maximize inventory turnover."
+      ],
+      "correct_answer": "B",
+      "explanation": "Assemble-to-order (ATO) builds standard components based on forecasts, which are then stocked in anticipation of a customer order. This strategy is useful where a large number of end products can be assembled from common components, reducing inventory risk and overall investment compared to stocking all finished items (MTS). MTS stocks finished goods based on forecasts.",
+      "ctt": "QMCO",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-029",
+      "question": "Determining a company's total annual carrying cost rate based on the sum of capital costs, storage costs, and risk costs is an activity associated with which level of inventory planning?",
+      "options": [
+        "A) Resource Requirements Planning (RRP)",
+        "B) Item inventory management",
+        "C) Aggregate inventory management",
+        "D) Inventory control"
+      ],
+      "correct_answer": "C",
+      "explanation": "Aggregate inventory management is part of long-term planning and is concerned with overall categories of inventory based on their financial value. Setting inventory objectives based on financial costs (like carrying cost rates) to ensure inventory supports the organization's strategy is a core function of aggregate management. Item inventory management handles specific product policies, such as determining safety stock per SKU.",
+      "ctt": "DR",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "mcq-030",
+      "question": "The primary difference between decoupling inventory and transportation inventory is that decoupling inventory serves to:",
+      "options": [
+        "A) Protect against variations in forecast error during lead time.",
+        "B) Buffer against financial risks related to price fluctuation or material shortages.",
+        "C) Create independence between the rate of use and the rate of supply of processes or entities.",
+        "D) Account for stock that is currently in motion between distribution centers or manufacturing plants."
+      ],
+      "correct_answer": "C",
+      "explanation": "Decoupling inventory is defined as an amount of inventory maintained between entities to create independence between processes or entities, disconnecting the rate of use from the rate of supply. Transportation inventory (or transit inventory) is simply inventory that is in transit between locations.",
+      "ctt": "QEVAL",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "mcq-031",
+      "question": "When determining when to reorder an item, a visual review system is primarily differentiated from a perpetual inventory system by which characteristic?",
+      "options": [
+        "A) The visual system uses the reorder point calculation, while the perpetual system uses Economic Order Quantity.",
+        "B) The visual system is based on actually looking at the amount on hand, often used for low-value items, and typically requires no immediate record keeping.",
+        "C) The visual system keeps track of inventory levels dynamically via transactions, while the perpetual system only updates records monthly.",
+        "D) The visual system applies cycle counting rules, while the perpetual system relies on a single annual physical inventory audit."
+      ],
+      "correct_answer": "B",
+      "explanation": "A visual review system is a simple inventory control system where inventory reordering is based on actually looking at the amount of inventory on hand. This system is usually employed for low-value items (C items). A perpetual inventory system requires that every inventory transaction be posted immediately to maintain a current record of inventory.",
+      "ctt": "PR",
+      "difficulty": "foundational"
+    },
+    {
+      "id": "mcq-032",
+      "question": "Conventional Manufacturing Planning and Control (MPC) often uses inventory as a safety cushion to maximize equipment utilization, whereas the Lean philosophy addresses this tradeoff by:",
+      "options": [
+        "A) Maximizing worker utilization and accepting that equipment may be idle when there is no demand.",
+        "B) Using Kanban exclusively to trigger production releases based on forecast.",
+        "C) Implementing a chase strategy to maximize inventory turnover.",
+        "D) Increasing safety stock levels to stabilize production runs and reduce setup costs."
+      ],
+      "correct_answer": "A",
+      "explanation": "Lean production systems allow equipment to be idle when there is no demand, thus maximizing worker utilization rather than machine utilization. Lean minimizes the use of decoupling inventory that conventional systems use to maintain equipment utilization rates, viewing that inventory as waste. Maximizing equipment utilization in MPC often leads to overproduction and excess inventory.",
+      "ctt": "QEVAL",
+      "difficulty": "advanced"
+    }
+  ]
 }

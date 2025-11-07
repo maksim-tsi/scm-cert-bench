@@ -12,7 +12,7 @@
   },
   "mcqs": [
     {
-      "id": "mcq-001",
+      "id": "ch3-mcq-001",
       "question": "A multinational firm uses the Baldrige Performance Excellence Program criteria for internal self-assessment of its supplier development initiatives. After completing the scoring, the management team finds a high rating for the Approach dimension but significantly low scores for Deployment and Results. What organizational reality is most accurately reflected by these scoring outcomes?",
       "options": [
         "A) The firm has successfully implemented the approach across all relevant departments but lacks established mechanisms for measuring performance outcomes.",
@@ -28,7 +28,7 @@
       "batch": "set-1"
     },
     {
-      "id": "mcq-002",
+      "id": "ch3-mcq-002",
       "question": "Which statement accurately identifies a fundamental difference in purpose between the Malcolm Baldrige Performance Excellence Program and the ISO 9000:2015 standard?",
       "options": [
         "A) Baldrige is tactically prescriptive, mandating specific tools and techniques, while ISO 9000 emphasizes managerial discretion in system design.",
@@ -44,7 +44,7 @@
       "batch": "set-1"
     },
     {
-      "id": "mcq-003",
+      "id": "ch3-mcq-003",
       "question": "The Japanese approach to quality improvement includes Lean manufacturing, which focuses on the elimination of waste. How does this approach conceptually view inventory in a production system, contrasting with the traditional Western perspective?",
       "options": [
         "A) Inventory is considered a key structural measure indicating high internal throughput yield.",
@@ -60,7 +60,7 @@
       "batch": "set-1"
     },
     {
-      "id": "mcq-004",
+      "id": "ch3-mcq-004",
       "question": "A firm applying for the Baldrige Award is documenting how it identifies critical measures and uses these data to ensure consistency of purpose throughout the organization, supporting its long-term strategic goals. This information would primarily be detailed within which of the Baldrige Criteria Categories?",
       "options": [
         "A) Category 1: Leadership",
@@ -76,7 +76,7 @@
       "batch": "set-1"
     },
     {
-      "id": "mcq-005",
+      "id": "ch3-mcq-005",
       "question": "When implementing the ISO 9000:2015 standard, a firm focuses on creating procedures that ensure all tasks are linked in sequence, that decisions are supported by data gathered from process performance, and that leadership maintains clarity on customer needs. This focus directly aligns with which three of the seven Quality Management principles underlying the standard?",
       "options": [
         "A) Engagement of people, Quality Assurance, and System Reliability.",
@@ -92,7 +92,7 @@
       "batch": "set-1"
     },
     {
-      "id": "mcq-006",
+      "id": "ch3-mcq-006",
       "question": "A large multinational firm recently conducted an internal self-assessment using the Baldrige Performance Excellence Program criteria. The resulting diagnostic report showed high marks in Category 2 (Strategy) for developing robust, data-driven strategic quality plans and Category 7 (Results) for consistently improving profitability and market share. However, the firm scored very low in the Deployment dimension across multiple categories. Based on the Baldrige scoring guidelines, addressing this specific diagnostic gap requires management to evaluate which fundamental trade-off?",
       "options": [
         "A) Prioritizing capital investment in innovative new products over standardizing current internal processes.",
@@ -108,7 +108,7 @@
       "batch": "set-2"
     },
     {
-      "id": "mcq-007",
+      "id": "ch3-mcq-007",
       "question": "A North American retailer decides to switch manufacturing of a key electronic accessory from a domestic supplier to an offshore partner in China, reducing the unit purchase price by 30%. Within a year, the retailer's warranty costs have doubled, and internal failure costs (scrap and rework) due to inconsistent incoming components have become burdensome. To resolve this issue according to the principles of optimal global supply chain quality, management should evaluate the trade-off between:",
       "options": [
         "A) Focusing on achieving ISO 9001 registration (for standardization) versus designing a separate, internal acceptance sampling program (for risk mitigation).",
@@ -124,7 +124,7 @@
       "batch": "set-2"
     },
     {
-      "id": "mcq-008",
+      "id": "ch3-mcq-008",
       "question": "A newly acquired manufacturing division maintains a significant buffer stock of raw materials and partially completed goods between production stages. The plant manager argues this inventory is necessary to prevent line stoppages caused by unpredictable machine breakdowns and minor quality issues (the 'Western' view). The new ownership, which emphasizes Japanese Total Quality Control (TQC), views this inventory practice as a major weakness (muda). Implementing the TQC/Lean philosophy in this scenario requires management to prioritize which immediate operational trade-off?",
       "options": [
         "A) Investing in extensive employee cross-training programs versus implementing strict hierarchical control to ensure process conformance.",
@@ -140,7 +140,7 @@
       "batch": "set-2"
     },
     {
-      "id": "mcq-009",
+      "id": "ch3-mcq-009",
       "question": "A procurement manager for a large automotive parts distributor is implementing a new policy to reduce the variability of components from new suppliers. The manager decides to use ISO 9000 registration as a mandatory filter for all potential partners. This strategic choice prioritizes which trade-off in the supplier development process?",
       "options": [
         "A) Minimizing the time required for product benchmarking versus maximizing early-stage collaboration during product design.",
@@ -156,7 +156,7 @@
       "batch": "set-2"
     },
     {
-      "id": "mcq-010",
+      "id": "ch3-mcq-010",
       "question": "A high-volume metal stamping facility, committed to the Japanese approach to Total Quality Control (TQC), struggles to efficiently inspect high-quality incoming material lots from a highly certified, single-source supplier. They wish to reduce the high cost and labor time associated with sampling, but cannot eliminate inspection entirely due to internal policy. The most appropriate TQC technique to reduce this inspection trade-off (cost/time vs. confidence) is to adopt which approach, provided the supplier confirms process stability?",
       "options": [
         "A) Implementing the 'Seven Wastes' doctrine to reduce the waste of processing itself.",
@@ -172,7 +172,7 @@
       "batch": "set-2"
     },
     {
-      "id": "mcq-011",
+      "id": "ch3-mcq-011",
       "question": "A technology firm's internal assessment reports a high score in Category 2 (Strategy), indicating robust planning and deployment of quality goals, but a very low score in Category 7 (Results). The CEO proposes halting all quality improvement activities until the firm adopts a strict mandate on the use of standardized analytical tools, such as Control Charts and Design of Experiments (DOE), across all production lines. The CEO's proposed reaction reflects a common misconception about the Baldrige Performance Excellence Program because the program:",
       "options": [
         "A) Is mandatory only for multinational firms (MNFs) operating primarily in the Chinese market.",
@@ -188,7 +188,7 @@
       "batch": "set-3"
     },
     {
-      "id": "mcq-012",
+      "id": "ch3-mcq-012",
       "question": "A manufacturing facility implementing the Japanese approach to Total Quality Control (TQC) is struggling with frequent, unpredictable defects in its upstream forging process. To maintain high throughput and insulate the downstream assembly line from these disruptions, the process engineer suggests maintaining an extremely large buffer inventory between the two stages. This suggestion fundamentally contradicts a core principle of Lean/TQC because TQC views large amounts of inventory as:",
       "options": [
         "A) A strategic asset that enables the achievement of Six Sigma quality levels through mass inspection.",
@@ -204,7 +204,7 @@
       "batch": "set-3"
     },
     {
-      "id": "mcq-013",
+      "id": "ch3-mcq-013",
       "question": "A logistics firm is considering pursuing ISO 9000:2015 registration, believing that achieving certification will automatically grant them the same public prestige and recognition associated with winning the Baldrige Award, leading directly to higher profits. The firm's belief is a common misconception, primarily because ISO 9000:2015 is designed to provide:",
       "options": [
         "A) Specific requirements for a quality management system (QMS) focused on conformity and consistency, not an award for overall performance excellence.",
@@ -220,7 +220,7 @@
       "batch": "set-3"
     },
     {
-      "id": "mcq-014",
+      "id": "ch3-mcq-014",
       "question": "A major corporation decides to outsource 100% of its component manufacturing to a foreign supplier whose labor rates allow them to offer a unit price 40% lower than the nearest domestic competitor. The management justifies this single-sourcing decision purely on the basis of achieving the 'lowest price tag.' In the context of optimal global supply chain quality management, this justification risks failure by neglecting which foundational Deming principle?",
       "options": [
         "A) The mandate to only engage suppliers who have achieved Baldrige-qualified status.",
@@ -236,7 +236,7 @@
       "batch": "set-3"
     },
     {
-      "id": "mcq-015",
+      "id": "ch3-mcq-015",
       "question": "When differentiating between the US-based Baldrige Performance Excellence Program and the Japanese Deming Prize, a manager should recognize that although both encourage self-assessment and continuous improvement, the Deming Prize is structurally different because it:",
       "options": [
         "A) Focuses heavily on customer service metrics (such as reliability and assurance) rather than internal manufacturing process control.",

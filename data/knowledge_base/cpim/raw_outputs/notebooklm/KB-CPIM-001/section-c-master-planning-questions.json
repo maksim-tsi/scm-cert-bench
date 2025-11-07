@@ -18,7 +18,10 @@
       "foundational": 1,
       "intermediate": 3,
       "advanced": 1
-    }
+    },
+    "mcqs_generated": 5,
+    "migration_date": "2025-11-07",
+    "migration_note": "Migrated from 'questions' to 'mcqs' array format"
   },
   "conceptual_overview": {
     "topic": "Master Production Schedule (MPS), Projected Available Balance (PAB), and Available-to-Promise (ATP)",
@@ -48,340 +51,44 @@
       "Within DTF: use actual Customer Orders; beyond DTF: use max of F/CO"
     ]
   },
-  "questions": [
-    {
-      "question_id": "C-QOPT-001",
-      "question_text": "A master scheduler is reviewing the Master Production Schedule (MPS) for a component. The planning logic dictates that the Projected Available Balance (PAB) must be calculated using the greater of the forecast or customer orders (CO) to determine demand. Based on the MPS grid provided, what is the Projected Available Balance (PAB) for Week 3?",
-      "grid_data": {
-        "header": "Master Schedule: Make-to-Stock",
-        "columns": ["Week 0", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
-        "rows": [
-          {
-            "label": "Initial On-Hand Balance",
-            "values": [150, null, null, null, null, null, null]
-          },
-          {
-            "label": "Forecast",
-            "values": [null, 40, 50, 60, 45, 55, 50]
-          },
-          {
-            "label": "Customer Orders (CO)",
-            "values": [null, 30, 40, 55, 50, 40, 35]
-          },
-          {
-            "label": "Projected Available Balance (PAB)",
-            "values": [150, null, null, "?", null, null, null]
-          },
-          {
-            "label": "Master Production Schedule (MPS)",
-            "values": [null, 0, 0, 100, 0, 0, 100]
-          }
-        ]
-      },
-      "options": [
-        {
-          "letter": "A",
-          "text": "40"
-        },
-        {
-          "letter": "B",
-          "text": "60"
-        },
-        {
-          "letter": "C",
-          "text": "100"
-        },
-        {
-          "letter": "D",
-          "text": "110"
-        }
-      ],
-      "correct_answer": "C",
-      "difficulty": "intermediate",
-      "ctt_type": "QOPT",
-      "rationale": "The PAB calculation for periods beyond the Demand Time Fence (or when using the conservative maximum demand approach) uses the formula: Prior Period PAB + Scheduled MPS Receipt - Greater of Customer Orders or Forecast.\n\n1. Week 1 PAB: Max Demand is 40 (Forecast). 150 + 0 - 40 = 110.\n2. Week 2 PAB: Max Demand is 50 (Forecast). 110 + 0 - 50 = 60.\n3. Week 3 PAB: Max Demand is 60 (Forecast). 60 + 100 - 60 = 100.\n\nThe correct answer is (C) 100 units.",
-      "key_concept": "PAB = Prior Period PAB + MPS Receipt - Max(Forecast, CO)",
-      "common_errors": [
-        "Using Week 3 Forecast only (40 or 60) without considering MPS receipt",
-        "Forgetting to add the MPS receipt of 100 units",
-        "Using Customer Orders (55) instead of Forecast (60) - must use the greater of the two",
-        "Arithmetic error in multi-period rollforward calculation"
-      ]
-    },
-    {
-      "question_id": "C-QOPT-002",
-      "question_text": "An organization sets its Demand Time Fence (DTF) immediately following Week 2. The planning logic differs within the frozen zone (before DTF) versus the planned zone (after DTF). Calculate the Projected Available Balance (PAB) for Week 4.",
-      "grid_data": {
-        "header": "Master Schedule: With Demand Time Fence",
-        "columns": ["Week 0", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
-        "rows": [
-          {
-            "label": "Initial On-Hand Balance",
-            "values": [200, null, null, null, null, null, null]
-          },
-          {
-            "label": "Forecast",
-            "values": [null, 60, 70, 80, 90, 70, 50]
-          },
-          {
-            "label": "Customer Orders (CO)",
-            "values": [null, 65, 80, 50, 40, 30, 20]
-          },
-          {
-            "label": "Projected Available Balance (PAB)",
-            "values": [200, null, null, null, "?", null, null]
-          },
-          {
-            "label": "Master Production Schedule (MPS)",
-            "values": [null, 0, 100, 100, 0, 100, 0]
-          },
-          {
-            "label": "Note",
-            "values": ["DTF after Week 2", null, null, null, null, null, null]
-          }
-        ]
-      },
-      "options": [
-        {
-          "letter": "A",
-          "text": "45"
-        },
-        {
-          "letter": "B",
-          "text": "85"
-        },
-        {
-          "letter": "C",
-          "text": "110"
-        },
-        {
-          "letter": "D",
-          "text": "135"
-        }
-      ],
-      "correct_answer": "B",
-      "difficulty": "advanced",
-      "ctt_type": "QOPT",
-      "rationale": "The PAB calculation differs based on whether the period is before (Frozen Zone) or after the DTF (Planned Zone). Within the frozen zone, use Customer Orders; beyond the DTF, use the maximum of Forecast or Customer Orders.\n\n1. Week 1 PAB (Frozen Zone): Uses Customer Orders (65). 200 + 0 - 65 = 135.\n2. Week 2 PAB (Frozen Zone): Uses Customer Orders (80). 135 + 100 - 80 = 155.\n3. Week 3 PAB (After DTF): Uses Max(F/CO) = Max(80, 50) = 80. 155 + 100 - 80 = 175.\n4. Week 4 PAB (After DTF): Uses Max(F/CO) = Max(90, 40) = 90. 175 + 0 - 90 = 85.\n\nThe correct answer is (B) 85 units.",
-      "key_concept": "Demand Time Fence impacts whether to use actual CO (frozen zone) or Max(F,CO) (planned zone)",
-      "common_errors": [
-        "Ignoring the Demand Time Fence distinction and using the same rule throughout",
-        "Using Forecast throughout instead of recognizing the DTF boundary",
-        "Incorrectly identifying which periods are in the frozen vs. planned zone",
-        "Arithmetic error in cascading calculations across multiple periods"
-      ]
-    },
-    {
-      "question_id": "C-QANA-001",
-      "question_text": "A master scheduler is using the discrete Available-to-Promise (ATP) method to determine available inventory for customer order promising. The first scheduled MPS receipt is in Week 2. Using the discrete method, what is the Available-to-Promise (ATP) quantity for Week 1?",
-      "grid_data": {
-        "header": "Master Schedule: ATP Example",
-        "columns": ["Week 0", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
-        "rows": [
-          {
-            "label": "Initial On-Hand Balance",
-            "values": [120, null, null, null, null, null, null]
-          },
-          {
-            "label": "Forecast",
-            "values": [null, 25, 30, 35, 40, 45, 50]
-          },
-          {
-            "label": "Customer Orders (CO)",
-            "values": [null, 30, 45, 20, 10, 5, 0]
-          },
-          {
-            "label": "Projected Available Balance (PAB)",
-            "values": [120, null, null, null, null, null, null]
-          },
-          {
-            "label": "Master Production Schedule (MPS)",
-            "values": [null, 0, 100, 0, 100, 0, 100]
-          },
-          {
-            "label": "Available-to-Promise (ATP)",
-            "values": [null, "?", null, null, null, null, null]
-          }
-        ]
-      },
-      "options": [
-        {
-          "letter": "A",
-          "text": "30"
-        },
-        {
-          "letter": "B",
-          "text": "45"
-        },
-        {
-          "letter": "C",
-          "text": "90"
-        },
-        {
-          "letter": "D",
-          "text": "120"
-        }
-      ],
-      "correct_answer": "C",
-      "difficulty": "intermediate",
-      "ctt_type": "QANA",
-      "rationale": "The First Period ATP (the period before the first scheduled MPS receipt) covers the initial on-hand inventory minus all customer orders that must be satisfied before supply arrives.\n\n1. The first MPS receipt (100 units) is in Week 2.\n2. First Period ATP = Beginning Inventory - Sum of Customer Orders Before Period Containing First Scheduled MPS Receipt.\n3. Customer Orders due before Week 2 (i.e., CO for Week 1) = 30 units.\n4. ATP (Week 1) = 120 - 30 = 90 units.\n\nThe correct answer is (C) 90 units.",
-      "key_concept": "First Period ATP = Initial Inventory - Sum of CO before first MPS receipt",
-      "common_errors": [
-        "Using the full initial inventory (120) without subtracting committed customer orders",
-        "Only subtracting the Week 1 forecast instead of customer orders",
-        "Subtracting both forecast and customer orders (double-counting)",
-        "Confusing ATP with PAB - ATP is available to promise new orders, PAB is projected balance"
-      ]
-    },
-    {
-      "question_id": "C-QANA-002",
-      "question_text": "Based on the Master Schedule grid below, ATP for periods containing an MPS receipt is calculated using the formula: Scheduled MPS Receipt - Sum of Customer Orders Before Next Period Containing Scheduled MPS Receipt. Using the discrete ATP method, what is the Available-to-Promise (ATP) quantity for Week 4?",
-      "grid_data": {
-        "header": "Master Schedule: Mid-Schedule ATP Example",
-        "columns": ["Week 0", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
-        "rows": [
-          {
-            "label": "Initial On-Hand Balance",
-            "values": [150, null, null, null, null, null, null]
-          },
-          {
-            "label": "Forecast",
-            "values": [null, 40, 50, 60, 45, 55, 50]
-          },
-          {
-            "label": "Customer Orders (CO)",
-            "values": [null, 30, 40, 55, 50, 40, 35]
-          },
-          {
-            "label": "Projected Available Balance (PAB)",
-            "values": [150, null, null, null, null, null, null]
-          },
-          {
-            "label": "Master Production Schedule (MPS)",
-            "values": [null, 0, 100, 0, 100, 0, 100]
-          },
-          {
-            "label": "Available-to-Promise (ATP)",
-            "values": [null, null, null, null, "?", null, null]
-          }
-        ]
-      },
-      "options": [
-        {
-          "letter": "A",
-          "text": "15"
-        },
-        {
-          "letter": "B",
-          "text": "40"
-        },
-        {
-          "letter": "C",
-          "text": "55"
-        },
-        {
-          "letter": "D",
-          "text": "60"
-        }
-      ],
-      "correct_answer": "D",
-      "difficulty": "advanced",
-      "ctt_type": "QANA",
-      "rationale": "ATP for periods containing an MPS receipt is calculated by taking the scheduled receipt and subtracting all customer orders that must be satisfied from that supply until the next scheduled receipt arrives.\n\n1. MPS Receipt in Week 4 is 100 units.\n2. The next scheduled MPS receipt (100 units) is in Week 6.\n3. Customer Orders between Week 4 and the next MPS (Week 5 only) = 40 units. (Week 4 CO are allocated to the Week 2 ATP supply, and Week 6 CO are allocated to the Week 6 MPS).\n4. ATP (Week 4) = 100 - 40 = 60 units.\n\nThe correct answer is (D) 60 units.",
-      "key_concept": "ATP (MPS Period) = MPS Receipt - Sum of CO before next MPS receipt",
-      "common_errors": [
-        "Including customer orders from the current period (Week 4) in the subtraction",
-        "Subtracting all customer orders through the end of the schedule",
-        "Using the PAB calculation instead of ATP",
-        "Forgetting that the Week 6 customer orders are promised against the Week 6 MPS, not the Week 4 MPS"
-      ]
-    },
-    {
-      "question_id": "C-QOPT-003",
-      "question_text": "An organization manages its MPS using a lot size of 70 units and calculates PAB based on the greater of the forecast or customer orders. Working through the multi-period rollforward calculation, what is the Projected Available Balance (PAB) for Week 5?",
-      "grid_data": {
-        "header": "Master Schedule: Testing PAB with Lot Sizing",
-        "columns": ["Week 0", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
-        "rows": [
-          {
-            "label": "Initial On-Hand Balance",
-            "values": [50, null, null, null, null, null, null]
-          },
-          {
-            "label": "Forecast",
-            "values": [null, 20, 30, 25, 30, 35, 40]
-          },
-          {
-            "label": "Customer Orders (CO)",
-            "values": [null, 25, 35, 20, 25, 10, 15]
-          },
-          {
-            "label": "Projected Available Balance (PAB)",
-            "values": [50, null, null, null, null, "?", null]
-          },
-          {
-            "label": "Master Production Schedule (MPS)",
-            "values": [null, 0, 70, 0, 70, 0, 0]
-          }
-        ]
-      },
-      "options": [
-        {
-          "letter": "A",
-          "text": "5"
-        },
-        {
-          "letter": "B",
-          "text": "10"
-        },
-        {
-          "letter": "C",
-          "text": "35"
-        },
-        {
-          "letter": "D",
-          "text": "40"
-        }
-      ],
-      "correct_answer": "D",
-      "difficulty": "advanced",
-      "ctt_type": "QOPT",
-      "rationale": "The PAB formula uses the multi-period rollforward: Prior Period PAB + MPS Receipt - Max(Forecast, Customer Orders). Each period builds on the previous calculation.\n\n1. Week 1: Max Demand (CO) is 25. PAB = 50 + 0 - 25 = 25.\n2. Week 2: Max Demand (CO) is 35. PAB = 25 + 70 - 35 = 60.\n3. Week 3: Max Demand (Forecast) is 25. PAB = 60 + 0 - 25 = 35.\n4. Week 4: Max Demand (Forecast) is 30. PAB = 35 + 70 - 30 = 75.\n5. Week 5: Max Demand (Forecast) is 35. PAB = 75 + 0 - 35 = 40.\n\nThe correct answer is (D) 40 units.",
-      "key_concept": "Multi-period PAB rollforward requires correct application of greater-of rule at each step",
-      "common_errors": [
-        "Arithmetic errors in cascading calculations across five periods",
-        "Forgetting to apply the greater-of rule at each week",
-        "Using Customer Orders for all periods instead of applying the max rule correctly",
-        "Losing track of which weeks have MPS receipts during the rollforward calculation",
-        "Confusing the lot size (70) with MPS quantities for periods without receipts"
-      ]
-    }
-  ],
   "topic_coverage": [
     {
       "topic": "Projected Available Balance (PAB) Calculation",
-      "questions": ["C-QOPT-001", "C-QOPT-002", "C-QOPT-003"],
+      "questions": [
+        "C-QOPT-001",
+        "C-QOPT-002",
+        "C-QOPT-003"
+      ],
       "coverage_level": "Comprehensive"
     },
     {
       "topic": "Available-to-Promise (ATP) - First Period",
-      "questions": ["C-QANA-001"],
+      "questions": [
+        "C-QANA-001"
+      ],
       "coverage_level": "Introductory"
     },
     {
       "topic": "Available-to-Promise (ATP) - Mid-Schedule",
-      "questions": ["C-QANA-002"],
+      "questions": [
+        "C-QANA-002"
+      ],
       "coverage_level": "Intermediate"
     },
     {
       "topic": "Demand Time Fence Impact on PAB",
-      "questions": ["C-QOPT-002"],
+      "questions": [
+        "C-QOPT-002"
+      ],
       "coverage_level": "Advanced"
     },
     {
       "topic": "Greater-Of Rule Application",
-      "questions": ["C-QOPT-001", "C-QOPT-002", "C-QOPT-003"],
+      "questions": [
+        "C-QOPT-001",
+        "C-QOPT-002",
+        "C-QOPT-003"
+      ],
       "coverage_level": "Reinforced across all scenarios"
     }
   ],
@@ -398,5 +105,519 @@
     "Continue with Prompt C2 (S&OP Strategy - QMCO) for multi-criteria optimization examples",
     "Process Section E (Capacity Management) for complete planning loop evaluation"
   ],
-  "generation_notes": "These questions form the quantitative foundation for Master Planning evaluation. They progress from basic PAB calculation through multi-period rollforward and ATP logic. The inclusion of Demand Time Fence (Question 2) adds advanced planning scenario recognition. The ATP questions bridge to the discrete promising logic essential for customer order management."
+  "generation_notes": "These questions form the quantitative foundation for Master Planning evaluation. They progress from basic PAB calculation through multi-period rollforward and ATP logic. The inclusion of Demand Time Fence (Question 2) adds advanced planning scenario recognition. The ATP questions bridge to the discrete promising logic essential for customer order management.",
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "A master scheduler is reviewing the Master Production Schedule (MPS) for a component. The planning logic dictates that the Projected Available Balance (PAB) must be calculated using the greater of the forecast or customer orders (CO) to determine demand. Based on the MPS grid provided, what is the Projected Available Balance (PAB) for Week 3?",
+      "options": [
+        "A) 40",
+        "B) 60",
+        "C) 100",
+        "D) 110"
+      ],
+      "correct_answer": "C",
+      "explanation": "The PAB calculation for periods beyond the Demand Time Fence (or when using the conservative maximum demand approach) uses the formula: Prior Period PAB + Scheduled MPS Receipt - Greater of Customer Orders or Forecast.\n\n1. Week 1 PAB: Max Demand is 40 (Forecast). 150 + 0 - 40 = 110.\n2. Week 2 PAB: Max Demand is 50 (Forecast). 110 + 0 - 50 = 60.\n3. Week 3 PAB: Max Demand is 60 (Forecast). 60 + 100 - 60 = 100.\n\nThe correct answer is (C) 100 units.",
+      "ctt": "QOPT",
+      "difficulty": "intermediate",
+      "key_concept": "PAB = Prior Period PAB + MPS Receipt - Max(Forecast, CO)",
+      "common_errors": [
+        "Using Week 3 Forecast only (40 or 60) without considering MPS receipt",
+        "Forgetting to add the MPS receipt of 100 units",
+        "Using Customer Orders (55) instead of Forecast (60) - must use the greater of the two",
+        "Arithmetic error in multi-period rollforward calculation"
+      ],
+      "grid_data": {
+        "header": "Master Schedule: Make-to-Stock",
+        "columns": [
+          "Week 0",
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "rows": [
+          {
+            "label": "Initial On-Hand Balance",
+            "values": [
+              150,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Forecast",
+            "values": [
+              null,
+              40,
+              50,
+              60,
+              45,
+              55,
+              50
+            ]
+          },
+          {
+            "label": "Customer Orders (CO)",
+            "values": [
+              null,
+              30,
+              40,
+              55,
+              50,
+              40,
+              35
+            ]
+          },
+          {
+            "label": "Projected Available Balance (PAB)",
+            "values": [
+              150,
+              null,
+              null,
+              "?",
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Master Production Schedule (MPS)",
+            "values": [
+              null,
+              0,
+              0,
+              100,
+              0,
+              0,
+              100
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcq-002",
+      "question": "An organization sets its Demand Time Fence (DTF) immediately following Week 2. The planning logic differs within the frozen zone (before DTF) versus the planned zone (after DTF). Calculate the Projected Available Balance (PAB) for Week 4.",
+      "options": [
+        "A) 45",
+        "B) 85",
+        "C) 110",
+        "D) 135"
+      ],
+      "correct_answer": "B",
+      "explanation": "The PAB calculation differs based on whether the period is before (Frozen Zone) or after the DTF (Planned Zone). Within the frozen zone, use Customer Orders; beyond the DTF, use the maximum of Forecast or Customer Orders.\n\n1. Week 1 PAB (Frozen Zone): Uses Customer Orders (65). 200 + 0 - 65 = 135.\n2. Week 2 PAB (Frozen Zone): Uses Customer Orders (80). 135 + 100 - 80 = 155.\n3. Week 3 PAB (After DTF): Uses Max(F/CO) = Max(80, 50) = 80. 155 + 100 - 80 = 175.\n4. Week 4 PAB (After DTF): Uses Max(F/CO) = Max(90, 40) = 90. 175 + 0 - 90 = 85.\n\nThe correct answer is (B) 85 units.",
+      "ctt": "QOPT",
+      "difficulty": "advanced",
+      "key_concept": "Demand Time Fence impacts whether to use actual CO (frozen zone) or Max(F,CO) (planned zone)",
+      "common_errors": [
+        "Ignoring the Demand Time Fence distinction and using the same rule throughout",
+        "Using Forecast throughout instead of recognizing the DTF boundary",
+        "Incorrectly identifying which periods are in the frozen vs. planned zone",
+        "Arithmetic error in cascading calculations across multiple periods"
+      ],
+      "grid_data": {
+        "header": "Master Schedule: With Demand Time Fence",
+        "columns": [
+          "Week 0",
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "rows": [
+          {
+            "label": "Initial On-Hand Balance",
+            "values": [
+              200,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Forecast",
+            "values": [
+              null,
+              60,
+              70,
+              80,
+              90,
+              70,
+              50
+            ]
+          },
+          {
+            "label": "Customer Orders (CO)",
+            "values": [
+              null,
+              65,
+              80,
+              50,
+              40,
+              30,
+              20
+            ]
+          },
+          {
+            "label": "Projected Available Balance (PAB)",
+            "values": [
+              200,
+              null,
+              null,
+              null,
+              "?",
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Master Production Schedule (MPS)",
+            "values": [
+              null,
+              0,
+              100,
+              100,
+              0,
+              100,
+              0
+            ]
+          },
+          {
+            "label": "Note",
+            "values": [
+              "DTF after Week 2",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcq-003",
+      "question": "A master scheduler is using the discrete Available-to-Promise (ATP) method to determine available inventory for customer order promising. The first scheduled MPS receipt is in Week 2. Using the discrete method, what is the Available-to-Promise (ATP) quantity for Week 1?",
+      "options": [
+        "A) 30",
+        "B) 45",
+        "C) 90",
+        "D) 120"
+      ],
+      "correct_answer": "C",
+      "explanation": "The First Period ATP (the period before the first scheduled MPS receipt) covers the initial on-hand inventory minus all customer orders that must be satisfied before supply arrives.\n\n1. The first MPS receipt (100 units) is in Week 2.\n2. First Period ATP = Beginning Inventory - Sum of Customer Orders Before Period Containing First Scheduled MPS Receipt.\n3. Customer Orders due before Week 2 (i.e., CO for Week 1) = 30 units.\n4. ATP (Week 1) = 120 - 30 = 90 units.\n\nThe correct answer is (C) 90 units.",
+      "ctt": "QANA",
+      "difficulty": "intermediate",
+      "key_concept": "First Period ATP = Initial Inventory - Sum of CO before first MPS receipt",
+      "common_errors": [
+        "Using the full initial inventory (120) without subtracting committed customer orders",
+        "Only subtracting the Week 1 forecast instead of customer orders",
+        "Subtracting both forecast and customer orders (double-counting)",
+        "Confusing ATP with PAB - ATP is available to promise new orders, PAB is projected balance"
+      ],
+      "grid_data": {
+        "header": "Master Schedule: ATP Example",
+        "columns": [
+          "Week 0",
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "rows": [
+          {
+            "label": "Initial On-Hand Balance",
+            "values": [
+              120,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Forecast",
+            "values": [
+              null,
+              25,
+              30,
+              35,
+              40,
+              45,
+              50
+            ]
+          },
+          {
+            "label": "Customer Orders (CO)",
+            "values": [
+              null,
+              30,
+              45,
+              20,
+              10,
+              5,
+              0
+            ]
+          },
+          {
+            "label": "Projected Available Balance (PAB)",
+            "values": [
+              120,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Master Production Schedule (MPS)",
+            "values": [
+              null,
+              0,
+              100,
+              0,
+              100,
+              0,
+              100
+            ]
+          },
+          {
+            "label": "Available-to-Promise (ATP)",
+            "values": [
+              null,
+              "?",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcq-004",
+      "question": "Based on the Master Schedule grid below, ATP for periods containing an MPS receipt is calculated using the formula: Scheduled MPS Receipt - Sum of Customer Orders Before Next Period Containing Scheduled MPS Receipt. Using the discrete ATP method, what is the Available-to-Promise (ATP) quantity for Week 4?",
+      "options": [
+        "A) 15",
+        "B) 40",
+        "C) 55",
+        "D) 60"
+      ],
+      "correct_answer": "D",
+      "explanation": "ATP for periods containing an MPS receipt is calculated by taking the scheduled receipt and subtracting all customer orders that must be satisfied from that supply until the next scheduled receipt arrives.\n\n1. MPS Receipt in Week 4 is 100 units.\n2. The next scheduled MPS receipt (100 units) is in Week 6.\n3. Customer Orders between Week 4 and the next MPS (Week 5 only) = 40 units. (Week 4 CO are allocated to the Week 2 ATP supply, and Week 6 CO are allocated to the Week 6 MPS).\n4. ATP (Week 4) = 100 - 40 = 60 units.\n\nThe correct answer is (D) 60 units.",
+      "ctt": "QANA",
+      "difficulty": "advanced",
+      "key_concept": "ATP (MPS Period) = MPS Receipt - Sum of CO before next MPS receipt",
+      "common_errors": [
+        "Including customer orders from the current period (Week 4) in the subtraction",
+        "Subtracting all customer orders through the end of the schedule",
+        "Using the PAB calculation instead of ATP",
+        "Forgetting that the Week 6 customer orders are promised against the Week 6 MPS, not the Week 4 MPS"
+      ],
+      "grid_data": {
+        "header": "Master Schedule: Mid-Schedule ATP Example",
+        "columns": [
+          "Week 0",
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "rows": [
+          {
+            "label": "Initial On-Hand Balance",
+            "values": [
+              150,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Forecast",
+            "values": [
+              null,
+              40,
+              50,
+              60,
+              45,
+              55,
+              50
+            ]
+          },
+          {
+            "label": "Customer Orders (CO)",
+            "values": [
+              null,
+              30,
+              40,
+              55,
+              50,
+              40,
+              35
+            ]
+          },
+          {
+            "label": "Projected Available Balance (PAB)",
+            "values": [
+              150,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Master Production Schedule (MPS)",
+            "values": [
+              null,
+              0,
+              100,
+              0,
+              100,
+              0,
+              100
+            ]
+          },
+          {
+            "label": "Available-to-Promise (ATP)",
+            "values": [
+              null,
+              null,
+              null,
+              null,
+              "?",
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcq-005",
+      "question": "An organization manages its MPS using a lot size of 70 units and calculates PAB based on the greater of the forecast or customer orders. Working through the multi-period rollforward calculation, what is the Projected Available Balance (PAB) for Week 5?",
+      "options": [
+        "A) 5",
+        "B) 10",
+        "C) 35",
+        "D) 40"
+      ],
+      "correct_answer": "D",
+      "explanation": "The PAB formula uses the multi-period rollforward: Prior Period PAB + MPS Receipt - Max(Forecast, Customer Orders). Each period builds on the previous calculation.\n\n1. Week 1: Max Demand (CO) is 25. PAB = 50 + 0 - 25 = 25.\n2. Week 2: Max Demand (CO) is 35. PAB = 25 + 70 - 35 = 60.\n3. Week 3: Max Demand (Forecast) is 25. PAB = 60 + 0 - 25 = 35.\n4. Week 4: Max Demand (Forecast) is 30. PAB = 35 + 70 - 30 = 75.\n5. Week 5: Max Demand (Forecast) is 35. PAB = 75 + 0 - 35 = 40.\n\nThe correct answer is (D) 40 units.",
+      "ctt": "QOPT",
+      "difficulty": "advanced",
+      "key_concept": "Multi-period PAB rollforward requires correct application of greater-of rule at each step",
+      "common_errors": [
+        "Arithmetic errors in cascading calculations across five periods",
+        "Forgetting to apply the greater-of rule at each week",
+        "Using Customer Orders for all periods instead of applying the max rule correctly",
+        "Losing track of which weeks have MPS receipts during the rollforward calculation",
+        "Confusing the lot size (70) with MPS quantities for periods without receipts"
+      ],
+      "grid_data": {
+        "header": "Master Schedule: Testing PAB with Lot Sizing",
+        "columns": [
+          "Week 0",
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "rows": [
+          {
+            "label": "Initial On-Hand Balance",
+            "values": [
+              50,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "label": "Forecast",
+            "values": [
+              null,
+              20,
+              30,
+              25,
+              30,
+              35,
+              40
+            ]
+          },
+          {
+            "label": "Customer Orders (CO)",
+            "values": [
+              null,
+              25,
+              35,
+              20,
+              25,
+              10,
+              15
+            ]
+          },
+          {
+            "label": "Projected Available Balance (PAB)",
+            "values": [
+              50,
+              null,
+              null,
+              null,
+              null,
+              "?",
+              null
+            ]
+          },
+          {
+            "label": "Master Production Schedule (MPS)",
+            "values": [
+              null,
+              0,
+              70,
+              0,
+              70,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }
