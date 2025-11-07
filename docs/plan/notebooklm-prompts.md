@@ -2301,6 +2301,147 @@ data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-003/
 
 ---
 
+## KB-CPIM-002: Master Planning of Resources - Advanced Sections
+
+### Module 2, Section B: Sales and Operations Planning (S&OP)
+
+**Strategic Value:** This section tests integrative cross-functional planning and executive-level trade-offs. Questions address the S&OP cycle phases, executive participation, and aggregate planning strategy selection—perfect for QMCO (Multi-Criteria Optimization) and DR (Diagnostic Reasoning) competencies.
+
+**Prompt 1: "S&OP Process & Roles" (for PR & DR)**
+
+Act as an APICS exam developer. Based *only* on the principles in the uploaded **APICS CPIM Part 2 Manual**, generate **5** multiple-choice questions from **Module 2, Section B: Sales and Operations Planning**.
+
+**Each question should test understanding of the S&OP process itself or the roles of its participants.** Focus on concepts such as:
+- The five standard phases of the S&OP cycle (data gathering, demand planning, supply planning, pre-meeting, executive S&OP).
+- The purpose and attendees of the 'Executive S&OP' meeting.
+- The key inputs (demand plan, supply options, financial constraints) and outputs (approved plans, revised targets) of the S&OP process as a whole.
+- The distinction between Sales & Operations Planning and the master schedule.
+- The role of S&OP in balancing demand and supply at the aggregate family level.
+
+For each question, provide a clear question, four distinct and plausible options, the correct answer letter, and a rationale that explains the concept according to the official APICS framework.
+
+**Prompt 2: "Aggregate Plan Evaluation" (for QMCO)**
+
+Now, act as a VP of Operations evaluating different production plans. Based *only* on the concepts in **Module 2, Section B**, create **5 scenario-based** multiple-choice questions that require evaluation of aggregate planning strategies.
+
+**Each scenario should present:**
+1. A company facing a specific demand pattern (e.g., highly seasonal, steady growth, volatile with safety stock requirements).
+2. Ask the user to select the **most appropriate aggregate strategy** (Level, Chase, or Hybrid) **or** identify the **primary trade-off** being made by a proposed plan (e.g., "A level strategy will likely result in lower production costs but higher...").
+3. Include realistic constraints such as workforce limits, supplier capacity, or financial considerations.
+
+For each question, provide the scenario, four plausible strategic options or outcomes, the correct answer letter, and a rationale explaining the trade-offs between inventory costs, production stability, workforce stability, and customer service levels. Reference APICS definitions of aggregate planning strategies.
+
+---
+
+### Module 2, Section D: Distribution Planning
+
+**Strategic Value:** This section addresses multi-echelon inventory networks and the logistics equivalent of MRP. Questions test network design, DRP calculations, and postponement strategies—critical for QOPT (Quantitative Optimization), DR, and QDES (Qualitative Design) competencies.
+
+**Prompt 1: "Distribution Requirements Planning (DRP)" (for QOPT & QANA)**
+
+Act as a distribution planner for a multi-warehouse network. Based *only* on the methods in the uploaded **APICS CPIM Part 2 Manual**, generate **5** quantitative, multiple-choice questions from **Module 2, Section D: Distribution Planning**.
+
+**Each question must provide a simplified DRP grid** for a distribution center or regional warehouse, showing:
+- Forecasted demand by week or period.
+- Scheduled receipts from the central supply source or plant.
+- On-hand inventory levels.
+- Lead time from the source to the distribution center.
+
+**The question should ask the user to calculate a key DRP value,** such as:
+- The "Projected Available Balance" (PAB) for a specific week, accounting for demand and receipts.
+- The "Planned Order Release" timing and quantity needed at the DC to avoid stockouts, considering lead time.
+- The net demand after considering safety stock requirements.
+- The recommended order quantity or timing given capacity constraints.
+
+For each question, provide the DRP grid data in a clear table format, four numerical options with realistic distractors, the correct answer letter, and a rationale showing the step-by-step time-phased calculation. Reference DRP principles such as time-phasing, lead time offsetting, and net availability logic.
+
+**Prompt 2: "Distribution Strategy Selection" (for QDES)**
+
+Now, focus on the strategic design of the distribution network. Based *only* on the principles in **Module 2, Section D**, create **5 scenario-based** multiple-choice questions.
+
+**Each scenario should describe a business and its products** (e.g., a company selling high-value, low-demand specialized electronics vs. a company selling low-value, high-demand consumer goods; or a company with volatile demand vs. stable demand).
+
+**The question should ask the user to identify the most effective distribution or postponement strategy,** such as:
+- Centralizing inventory of a high-value product to benefit from risk pooling and reduce safety stock across the network.
+- Using postponement (delaying final packaging, labeling, or customization) at a regional distribution center to reduce inventory of finished SKUs.
+- Direct-to-customer drop-shipping for certain product lines vs. stocking at regional DCs for others.
+- The appropriate number and location of distribution tiers for a given product portfolio.
+
+For each question, provide the scenario (including product characteristics, demand patterns, and cost constraints), four plausible strategic choices, the correct answer letter, and a rationale that links the product/market characteristics to the chosen strategy and references relevant APICS distribution planning principles (e.g., postponement benefits, risk pooling, network design trade-offs).
+
+---
+
+## KB-CPIM-003: Detailed Scheduling & Execution Control - Advanced Tactical Questions
+
+### Module 4, Section B: Scheduling and Authorization
+
+**Strategic Value:** This section tests real-world shop floor prioritization and constraint-based scheduling. Questions address dispatching rules and Theory of Constraints (TOC) scheduling—perfect for QMCO (Multi-Criteria Optimization), DR (Diagnostic Reasoning), and advanced tactical decision-making.
+
+**Prompt 1: "Dispatching Rule Application" (for QMCO & DR) - Generate 5 MCQs**
+
+Act as an APICS exam developer creating questions on shop floor control. Based *only* on the principles in the uploaded **APICS CPIM Part 2, Book 2 Manual**, generate **5** scenario-based, multiple-choice questions from **Module 4, Section B: Scheduling and Authorization**.
+
+**Each question must provide a small table of jobs waiting at a work center**, including their 'Processing Time' and 'Due Date'.
+
+The question should ask the user to determine which job should be processed next according to a specific **dispatching rule** (e.g., Shortest Processing Time (SPT), Earliest Due Date (EDD), or Critical Ratio).
+
+For each question, provide the data table, four plausible job options, the correct answer letter, and a rationale that clearly explains how the chosen rule was applied to prioritize the jobs.
+
+**Prompt 2: "Theory of Constraints (TOC) Scheduling" (for DR) - Generate 5 MCQs**
+
+Now, focus on the Theory of Constraints. Based *only* on the concepts of **Drum-Buffer-Rope (DBR)** scheduling described in **Module 4, Section B**, create **5** conceptual, multiple-choice questions.
+
+**Each question should test understanding of the core principles of TOC scheduling, such as:**
+- What is the role of the "Drum" in a DBR system?
+- Where should a "Buffer" be strategically placed in a production line?
+- How does the "Rope" mechanism control the release of work into the system?
+- What is the objective of TOC scheduling?
+- How does TOC identify and manage constraints?
+
+For each question, provide the question, four distinct and plausible options, the correct answer letter, and a rationale that explains the concept from a TOC perspective and references APICS definitions.
+
+---
+
+### Module 4, Section C: Quality, Communication, and Continuous Improvement
+
+**Strategic Value:** This section tests the tactical toolkit for quality management and continuous improvement. Questions address the Seven Basic Tools of Quality and Pareto analysis—perfect for DR, QEVAL (Qualitative Evaluation), and QANA (Quantitative Analysis) competencies.
+
+**Prompt 1: "Quality Tool Selection" (for DR & QEVAL) - Generate 5 MCQs**
+
+Act as a Six Sigma Master Black Belt training a Green Belt. Based *only* on the descriptions of the **Seven Basic Tools of Quality** in the uploaded **APICS CPIM Part 2, Book 2 Manual**, generate **5** scenario-based, multiple-choice questions from **Module 4, Section C**.
+
+**Each scenario should describe a specific quality problem** (e.g., "A team needs to identify the most frequent causes of customer complaints," or "A manager wants to understand the relationship between machine speed and the number of defects.").
+
+The question should ask the user to select the **most appropriate quality tool** to analyze the problem (e.g., Pareto Chart, Scatter Diagram, Cause-and-Effect Diagram, Control Chart, Histogram, Check Sheet, Run Chart).
+
+For each question, provide the scenario, four plausible tool options, the correct answer letter, and a rationale explaining why that tool is the best fit for the described problem and when it should be used.
+
+**Prompt 2: "Pareto Analysis" (for QANA) - Generate 5 MCQs**
+
+Let's create a quantitative question on a specific quality tool. Based *only* on the concept of **Pareto Analysis** in **Module 4, Section C**, generate **5** multiple-choice questions.
+
+**Each question must provide a table of defect types and their frequencies** (or similar categorical data showing distribution of problems).
+
+The question should ask the user to apply the Pareto principle (the 80/20 rule) to identify which one of the following statements is true, or which defect categories represent the "vital few" that should be prioritized for improvement.
+
+For each question, provide the data table, four plausible conclusions, the correct answer letter, and a rationale that shows the calculation of cumulative percentages to arrive at the answer and explains the strategic importance of focusing on the vital few.
+
+---
+
+**Storage Location (KB-CPIM-003 Execution & Quality Content):**
+```
+data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-003/
+├── module4-section-b-scheduling-mcq-examples.json (10 MCQs - Dispatching + TOC)
+├── module4-section-c-quality-improvement-mcq-examples.json (8 MCQs - Tools + Pareto)
+├── MODULE4-SECTION-B-GENERATION-SUMMARY.md
+├── MODULE4-SECTION-C-GENERATION-SUMMARY.md
+├── session-metadata-module4-section-b.yaml
+├── session-metadata-module4-section-c.yaml
+└── KB-CPIM-003-SESSION-INDEX.md
+```
+
+---
+
 ## Revision History
 
 | Date | Version | Changes | Author |
@@ -2313,3 +2454,4 @@ data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-003/
 | 2025-11-03 | 1.5 | Added KB-CPIM-001 Sections C & E core planning loop | Maksim Ilin |
 | 2025-11-05 | 1.6 | Added KB-CPIM-002 Phase B prompts (Sections B & H) | Maksim Ilin |
 | 2025-11-07 | 1.7 | Added KB-CPIM-003 specialized prompts (Sections B & C) | Maksim Ilin |
+| 2025-11-07 | 1.8 | Corrected KB-CPIM-003 prompts (Module 4 Sections B & C - tactical execution & quality) | Maksim Ilin |

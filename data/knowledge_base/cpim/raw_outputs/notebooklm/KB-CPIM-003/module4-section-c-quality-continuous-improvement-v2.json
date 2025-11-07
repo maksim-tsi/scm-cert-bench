@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-07-kb-cpim-003-module4-section-c-v2",
+    "source_id": "KB-CPIM-003",
+    "source_title": "APICS CPIM Part 2, Book 2: Detailed Scheduling and Planning Execution",
+    "module": "Module 4: Execution and Control of Operations",
+    "section": "Section C: Quality, Communication, and Continuous Improvement",
+    "topic": "Seven Basic Tools of Quality and Pareto Analysis",
+    "generated_date": "2025-11-07",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "draft",
+    "note": "Expanded coverage: 5 questions on B7 tool selection + 5 questions on Pareto analysis applications"
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "A Green Belt team is investigating recent customer returns due to product malfunction. They have compiled a list of five distinct failure types and the frequency of each occurrence over the last quarter. To best focus the limited resources of the improvement team on the defects that account for the majority of the problem—the \"vital few\"—which basic quality tool should the team employ?",
+      "options": [
+        "A) Control Chart",
+        "B) Flowchart",
+        "C) Pareto Chart",
+        "D) Scatter Diagram"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Pareto Chart is the appropriate tool because it applies Pareto's law, which states that a small percentage of a group accounts for the largest fraction of its impact or value. This tool graphically ranks categories of data from most significant to least, making it easier to identify the \"vital few\" categories creating 80% of the problems, thus supporting more-focused quality improvement activities.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Pareto Chart", "Vital Few", "Trivial Many", "Pareto Principle", "Basic Tools of Quality"],
+      "learning_objective": "Select Pareto Chart for prioritizing quality improvement efforts"
+    },
+    {
+      "id": "mcq-002",
+      "question": "A manager observes a recurring problem where product packaging is frequently damaged during the labeling process (the \"Effect\"). The improvement team needs a systematic, visual method to brainstorm and organize all potential sources contributing to this issue across multiple categories like \"Manpower,\" \"Methods,\" or \"Machines.\" Which basic quality tool is best suited for this detailed causal analysis?",
+      "options": [
+        "A) Histogram",
+        "B) Check Sheet",
+        "C) Cause-and-Effect Diagram",
+        "D) Control Chart"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Cause-and-Effect Diagram (also called the Ishikawa or Fishbone diagram) is specifically designed as a tool for analyzing process dispersion. It illustrates the main causes and subcauses leading to an effect and helps the team organize brainstormed ideas into main phases, such as materials, machines, manpower (people), methods, measurement, and milieu (environment), to systematically investigate the problem.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Cause-and-Effect Diagram", "Fishbone Diagram", "Ishikawa Diagram", "Six Ms", "Root Cause Analysis"],
+      "learning_objective": "Select Cause-and-Effect Diagram for systematic root cause analysis"
+    },
+    {
+      "id": "mcq-003",
+      "question": "A process engineer suspects that there is a relationship between the time spent performing machine setup (Variable X) and the resulting scrap rate of the first production run (Variable Y). To quickly test this hypothesis and visualize the strength and direction of a possible correlation between these two variables, which basic quality tool should the engineer use?",
+      "options": [
+        "A) Check Sheet",
+        "B) Flowchart",
+        "C) Pareto Chart",
+        "D) Scatter Diagram"
+      ],
+      "correct_answer": "D",
+      "explanation": "The Scatter Diagram (or Scatter Chart) is a graphical technique used to analyze the relationship between two variables. By plotting the data points, the pattern formed describes the correlation between the variables, and the tightness of the clustering indicates the probable strength of that correlation.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Scatter Diagram", "Correlation Analysis", "Process Variables", "Basic Tools of Quality"],
+      "learning_objective": "Select Scatter Diagram for analyzing variable relationships"
+    },
+    {
+      "id": "mcq-004",
+      "question": "Following a major equipment overhaul, the quality department needs to monitor a critical stamping process to ensure that the dimensional consistency of the output remains stable over successive production lots. The manager needs a tool that can graphically compare the process performance data against statistically computed control limits to immediately detect non-random (special) causes of variation. Which tool should be implemented?",
+      "options": [
+        "A) Control Chart",
+        "B) Histogram",
+        "C) Cause-and-Effect Diagram",
+        "D) Check Sheet"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Control Chart is used to visualize and measure variation in a process. Its primary use is to detect assignable causes (special causes) of variation in the process by comparing data against statistically predetermined control limits (typically set at ±3 sigma), ensuring that if variation exceeds these limits, it is investigated and addressed.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Control Chart", "Statistical Process Control", "SPC", "Special Causes", "Control Limits", "Process Variation"],
+      "learning_objective": "Select Control Chart for monitoring process stability"
+    },
+    {
+      "id": "mcq-005",
+      "question": "A production supervisor wants to gather initial data in real-time about the types and frequencies of errors occurring at a new assembly station during a single shift. The goal is to collect raw data in a simple, standardized format for later analysis using other tools like Pareto charts. Which basic tool is designed for this specific purpose?",
+      "options": [
+        "A) Check Sheet",
+        "B) Flowchart",
+        "C) Histogram",
+        "D) Scatter Diagram"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Check Sheet is a simple data-recording device. It is designed by the user to tally and summarize single occurrences in real-time, capturing data about the presence or absence of critical features for later interpretation and analysis. Check sheets are often the first step in data collection before applying other quality tools.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Check Sheet", "Data Collection", "Real-Time Monitoring", "Tally", "Basic Tools of Quality"],
+      "learning_objective": "Select Check Sheet for real-time data collection"
+    },
+    {
+      "id": "mcq-006",
+      "question": "A Green Belt is analyzing product failures in a complex assembly operation. To focus resources effectively, the team must identify the \"vital few\" failure modes, defined as those that contribute to approximately 80% of the total incidents.\n\n| Defect Type | Failure Incidents (Count) |\n|---|---|\n| Operator Error (D-1) | 90 |\n| Machine Calibration (D-2) | 16 |\n| Material Flaw (D-3) | 120 |\n| Tool Wear (D-4) | 24 |\n\nWhich combination of defects accounts for the \"vital few\" that should be prioritized for reduction?",
+      "options": [
+        "A) D-3, D-1, and D-4",
+        "B) D-3 only",
+        "C) D-3 and D-1",
+        "D) D-1, D-4, and D-2"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Pareto Principle requires ordering the defects by frequency and calculating the cumulative percentage to determine which items cross the 80% threshold.\n\nTotal Incidents: 90 + 16 + 120 + 24 = 250\n\n| Defect Type (Sorted) | Incidents | Percentage | Cumulative % |\n|---|---|---|---|\n| D-3 (Material Flaw) | 120 | 48.0% | 48.0% |\n| D-1 (Operator Error) | 90 | 36.0% | 84.0% |\n| D-4 (Tool Wear) | 24 | 9.6% | 93.6% |\n| D-2 (Machine Calib) | 16 | 6.4% | 100.0% |\n\nThe first two categories, D-3 (Material Flaw) and D-1 (Operator Error), combine to account for 84.0% of all failures, thus representing the \"vital few\" problems to be addressed immediately.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Pareto Principle", "80/20 Rule", "Vital Few", "Cumulative Percentage", "Defect Analysis"],
+      "learning_objective": "Apply Pareto analysis to identify vital few failure modes"
+    },
+    {
+      "id": "mcq-007",
+      "question": "A distribution center manager analyzed weekly service failures to better allocate retraining efforts. The team collected the following data:\n\n| Problem Type | Frequency (Occurrences) |\n|---|---|\n| Shipping Labels Incorrect | 300 |\n| Damaged Carton | 150 |\n| Wrong Product Included | 70 |\n| Documentation Missing | 40 |\n| Weight Misreported | 20 |\n\nBased on Pareto analysis, which statement regarding these errors is accurate?",
+      "options": [
+        "A) The top two categories account for less than 70% of the total problems",
+        "B) Addressing \"Shipping Labels Incorrect\" alone exceeds the 80% threshold for improvement",
+        "C) The bottom two categories (\"Documentation Missing\" and \"Weight Misreported\") represent 10.35% of the total",
+        "D) The three largest categories together account for roughly 90% of all observed failures"
+      ],
+      "correct_answer": "D",
+      "explanation": "Pareto analysis requires calculating the total and cumulative percentages to find the concentration of problems.\n\nTotal Occurrences: 300 + 150 + 70 + 40 + 20 = 580\n\n| Problem Type (Sorted) | Frequency | Percentage | Cumulative % |\n|---|---|---|---|\n| Labels Incorrect | 300 | 51.72% | 51.72% |\n| Damaged Carton | 150 | 25.86% | 77.58% |\n| Wrong Product Included | 70 | 12.07% | 89.65% |\n| Documentation Missing | 40 | 6.90% | 96.55% |\n| Weight Misreported | 20 | 3.45% | 100.00% |\n\nThe three largest categories (Labels Incorrect, Damaged Carton, and Wrong Product Included) combine for 89.65% of the total, meaning they account for approximately 90%.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Cumulative Percentage", "Service Failures", "Problem Prioritization", "Distribution Center Operations"],
+      "learning_objective": "Interpret Pareto analysis results for error prioritization"
+    },
+    {
+      "id": "mcq-008",
+      "question": "A supply chain quality team investigated the causes of late inbound deliveries over a quarter to reduce lead time variability.\n\n| Cause | Late Deliveries (Count) |\n|---|---|\n| Poor Supplier Communication | 40 |\n| Production Delays at Supplier | 18 |\n| Customs Documentation Error | 5 |\n| Internal Receiving Delay | 2 |\n| Logistics Carrier Errors | 35 |\n\nWhich minimum set of causes should the improvement team target to eliminate at least 80% of the late deliveries, thereby focusing on the \"vital few\"?",
+      "options": [
+        "A) Poor Supplier Communication and Logistics Carrier Errors",
+        "B) Poor Supplier Communication, Logistics Carrier Errors, and Production Delays at Supplier",
+        "C) Production Delays at Supplier and Customs Documentation Error",
+        "D) Poor Supplier Communication, Logistics Carrier Errors, and Internal Receiving Delay"
+      ],
+      "correct_answer": "B",
+      "explanation": "The goal is to find the smallest group of causes that cumulatively reaches or exceeds the 80% target set by the Pareto Principle.\n\nTotal Count: 40 + 18 + 5 + 2 + 35 = 100\n\n| Cause (Sorted) | Count | Percentage | Cumulative % |\n|---|---|---|---|\n| Poor Supplier Comm. | 40 | 40.0% | 40.0% |\n| Logistics Carrier Errors | 35 | 35.0% | 75.0% |\n| Production Delays | 18 | 18.0% | 93.0% |\n| Customs Documentation | 5 | 5.0% | 98.0% |\n| Internal Receiving | 2 | 2.0% | 100.0% |\n\nIncluding the first two causes reaches 75.0%. Adding the third cause, Production Delays at Supplier, brings the cumulative total to 93.0%. Therefore, these three items are the \"vital few\" that should be prioritized.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Vital Few", "80/20 Rule", "Lead Time Variability", "Supplier Management", "Cumulative Impact"],
+      "learning_objective": "Determine minimum vital few set using Pareto analysis"
+    },
+    {
+      "id": "mcq-009",
+      "question": "A software development team tracked 100 nonconformity reports over the beta testing period to guide patches and feature refinement.\n\n| Nonconformity Type | Occurrences |\n|---|---|\n| Interface Malfunction | 25 |\n| Calculation Error | 10 |\n| Data Security Breach | 4 |\n| Input Validation Failure | 61 |\n\nBased on the results of the Pareto analysis, which conclusion is correct?",
+      "options": [
+        "A) \"Calculation Error\" is classified as part of the \"trivial many\" because its individual contribution is only 10%",
+        "B) The lowest priority issue (\"Data Security Breach\") should be addressed first because it has the highest risk severity",
+        "C) Focusing improvement effort on \"Input Validation Failure\" and \"Interface Malfunction\" will resolve 86% of nonconformity issues",
+        "D) The Pareto analysis shows that all four nonconformity types contribute equally, requiring resource allocation across all categories"
+      ],
+      "correct_answer": "C",
+      "explanation": "We apply Pareto analysis by calculating cumulative contributions to determine the \"vital few\".\n\nTotal Occurrences: 25 + 10 + 4 + 61 = 100\n\n| Type (Sorted) | Occurrences | Percentage | Cumulative % |\n|---|---|---|---|\n| Input Validation Failure | 61 | 61.0% | 61.0% |\n| Interface Malfunction | 25 | 25.0% | 86.0% |\n| Calculation Error | 10 | 10.0% | 96.0% |\n| Data Security Breach | 4 | 4.0% | 100.0% |\n\nThe top two items, \"Input Validation Failure\" and \"Interface Malfunction,\" combine to represent 86.0% of the total problems, confirming that statement C is correct. Note: While Data Security Breach may have high severity risk, Pareto analysis focuses on frequency, not severity.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Cumulative Percentage", "Vital Few", "Nonconformity", "Software Quality"],
+      "learning_objective": "Interpret Pareto results for quality improvement prioritization"
+    },
+    {
+      "id": "mcq-010",
+      "question": "A manufacturing plant analyzed 300 incidents of machine downtime over the past month. The objective is to identify which set of causes must be controlled to achieve at least a three-quarters (75%) reduction in total downtime incidents.\n\n| Downtime Cause | Incidents |\n|---|---|\n| Tooling Changeover | 55 |\n| Lack of Operator | 15 |\n| Electrical Fault | 150 |\n| Material Shortage | 80 |\n\nWhich statement accurately describes the prioritization based on the Pareto Principle?",
+      "options": [
+        "A) Addressing the top two causes (Electrical Fault and Material Shortage) will exceed the goal of 75% reduction",
+        "B) All four causes must be addressed simultaneously since the lowest contributing factor is still responsible for 5% of the incidents",
+        "C) Only the single largest cause (Electrical Fault) should be targeted, as it accounts for exactly 50% of the problem",
+        "D) The three lowest-frequency causes are classified as the \"trivial many\" because their combined percentage does not reach 80%"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Pareto principle is applied to identify the \"vital few\" that account for the majority of the problem (in this case, ≥ 75%).\n\nTotal Incidents: 55 + 15 + 150 + 80 = 300\n\n| Cause (Sorted) | Incidents | Percentage | Cumulative % |\n|---|---|---|---|\n| Electrical Fault | 150 | 50.0% | 50.0% |\n| Material Shortage | 80 | 26.7% | 76.7% |\n| Tooling Changeover | 55 | 18.3% | 95.0% |\n| Lack of Operator | 15 | 5.0% | 100.0% |\n\nThe two highest frequency causes, Electrical Fault (50.0%) and Material Shortage (26.7%), combine for 76.7% of the incidents. Since 76.7% exceeds the 75% target, statement A is accurate. Focusing on just these two causes will achieve the improvement goal.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Book 2, Module 4: Execution and Control of Operations, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "80/20 Rule", "Machine Downtime", "Vital Few", "Cumulative Impact", "Process Improvement"],
+      "learning_objective": "Apply Pareto analysis to determine minimum prioritization set for improvement goals"
+    }
+  ],
+  "notes": "Comprehensive MCQ set covering Seven Basic Tools of Quality (B7) selection and Pareto analysis applications. Questions 1-5 test B7 tool selection (Pareto Chart, C&E Diagram, Scatter Diagram, Control Chart, Check Sheet) through realistic quality improvement scenarios. Questions 6-10 test Pareto analysis with cumulative percentage calculations across diverse business contexts (manufacturing defects, distribution center errors, supplier delays, software quality, machine downtime). All calculations verified for accuracy. Excellent balance of conceptual (tool selection) and quantitative (Pareto calculations) questions. Ready for curation and benchmark integration."
+}

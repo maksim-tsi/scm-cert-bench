@@ -1,0 +1,145 @@
+---
+session_id: "notebooklm-2025-11-07-kb-cpim-003-module4-section-c-v2"
+date: "2025-11-07"
+tool: "Google NotebookLM"
+source_id: "KB-CPIM-003"
+source_title: "APICS CPIM Part 2, Book 2: Detailed Scheduling and Planning Execution"
+certification_level: "CPIM Part 2"
+module: "Module 4: Execution and Control of Operations"
+section: "Section C: Quality, Communication, and Continuous Improvement"
+topic: "Seven Basic Tools of Quality and Pareto Analysis"
+reviewer: "Maksim Ilin"
+status: "draft"
+session_note: "Expanded coverage - combines both Prompt 1 (Quality Tool Selection) and Prompt 2 (Pareto Analysis)"
+
+# Generation Statistics
+mcqs_generated: 10
+mcqs_approved: 0
+mcqs_rejected: 0
+rejection_reasons: []
+
+# Cognitive Task Template Distribution
+ctt_distribution:
+  PR: 0   # Procedural Recall
+  DR: 0   # Diagnostic Reasoning
+  QMCO: 0 # Multi-Criteria Optimization
+  QOPT: 0 # Quantitative Optimization
+  QANA: 5 # Quantitative Analysis (Pareto calculations)
+  QDES: 0 # Qualitative Design
+  QEVAL: 5 # Qualitative Evaluation (Tool selection)
+
+# Difficulty Distribution
+difficulty_distribution:
+  basic: 0
+  intermediate: 5
+  advanced: 5
+
+# Content Coverage
+learning_objectives_covered:
+  - "Select appropriate B7 tools for specific quality problem scenarios"
+  - "Apply Pareto Chart for problem prioritization"
+  - "Use Cause-and-Effect Diagram for root cause analysis"
+  - "Apply Scatter Diagram for analyzing variable relationships"
+  - "Use Control Chart for monitoring process stability"
+  - "Use Check Sheet for real-time data collection"
+  - "Calculate cumulative percentages for Pareto analysis"
+  - "Identify vital few problems using Pareto principle"
+  - "Determine minimum prioritization set for improvement goals"
+  - "Interpret Pareto results for strategic decision-making"
+
+key_concepts_extracted:
+  - "Seven Basic Tools of Quality (B7): Pareto Chart, Cause-and-Effect, Scatter Diagram, Control Chart, Histogram, Check Sheet, Run Chart"
+  - "Pareto Chart: Ranks problems by frequency/impact to identify vital few"
+  - "Cause-and-Effect Diagram: Organizes root causes using six Ms framework"
+  - "Scatter Diagram: Analyzes relationship between two variables"
+  - "Control Chart: Detects special causes using control limits (±3σ)"
+  - "Check Sheet: Simple real-time data collection and tallying"
+  - "Pareto Principle (80/20 rule): 20% of causes account for 80% of problems"
+  - "Vital Few: Small percentage of categories creating majority of impact"
+  - "Trivial Many: Large percentage of categories with minimal impact"
+  - "Cumulative Percentage: Running total showing concentration of impact"
+  - "Six Ms: Manpower, Methods, Machines, Materials, Measurement, Milieu"
+  - "Special Causes: Non-random variation requiring investigation"
+  - "DMAIC: Define, Measure, Analyze, Improve, Control (Six Sigma phases)"
+
+apics_terminology_used:
+  - "Seven Basic Tools of Quality (B7): Standard quality improvement tools"
+  - "Pareto Chart: Graphical tool for ranking categories by impact"
+  - "Vital Few: The 20% of categories accounting for 80% of problems"
+  - "Trivial Many: The 80% of categories accounting for 20% of problems"
+  - "Pareto Principle: 80/20 rule for prioritization"
+  - "Cause-and-Effect Diagram: Tool for analyzing process dispersion"
+  - "Fishbone Diagram: Alternative name for Cause-and-Effect Diagram"
+  - "Ishikawa Diagram: Alternative name for Cause-and-Effect Diagram"
+  - "Six Ms Framework: Manpower, Methods, Machines, Materials, Measurement, Milieu"
+  - "Scatter Diagram: Graphical technique for analyzing two-variable relationships"
+  - "Correlation Analysis: Strength and direction of variable relationship"
+  - "Control Chart: Tool for detecting assignable causes of variation"
+  - "Control Limits: Statistical boundaries (±3σ) for process control"
+  - "Special Causes: Assignable causes requiring investigation"
+  - "Check Sheet: Real-time data collection and tallying tool"
+  - "Data Collection: Systematic gathering of process information"
+  - "Root Cause Analysis: Systematic investigation of problem sources"
+  - "Quality Problem Prioritization: Strategic focus on highest-impact issues"
+
+# Quality Assessment
+quality_notes: |
+  Excellent expanded coverage of Module 4, Section C with 10 comprehensive MCQs.
+  
+  Content Breakdown:
+  - Questions 1-5: Seven Basic Tools of Quality (B7) Selection
+  - Questions 6-10: Pareto Analysis with Cumulative Percentage Calculations
+  
+  Strengths:
+  - Questions 1-5 cover 5 of the 7 B7 tools (Pareto, C&E, Scatter, Control, Check Sheet)
+  - Each B7 question provides realistic quality improvement scenario
+  - Questions 6-10 provide diverse business contexts (manufacturing, distribution, supplier quality, software, downtime)
+  - All Pareto calculations are verified and accurate
+  - Progressive difficulty: simple prioritization → multi-factor decision-making
+  - Clear progression from basic tool identification to complex Pareto interpretation
+  - Realistic APICS terminology and exam-level rigor
+  
+  CTT Distribution:
+  - QEVAL (5 questions): B7 tool selection and identification
+  - QANA (5 questions): Quantitative Pareto calculations and interpretation
+  
+  Difficulty Balance:
+  - Intermediate (5): Tool selection questions 1-5
+  - Advanced (5): Pareto calculation and interpretation questions 6-10
+  
+  Calculation Verification (All Pareto Questions):
+  - Question 6: 250 total incidents, 84.0% cumulative ✓
+  - Question 7: 580 total occurrences, 89.65% cumulative ✓
+  - Question 8: 100 total late deliveries, 93.0% cumulative ✓
+  - Question 9: 100 total nonconformities, 86.0% cumulative ✓
+  - Question 10: 300 total downtime incidents, 76.7% cumulative ✓
+  
+  Curation Recommendations:
+  - ALL 10 QUESTIONS ARE HIGH-QUALITY AND BENCHMARK-READY
+  - Strongly recommend including all 5 B7 tool selection questions (1-5) - no overlap with previous session
+  - Strongly recommend including 4-5 Pareto questions (6-10) for quantitative coverage
+  - Suggested benchmark split: All 5 B7 + 4-5 Pareto = 9-10 total from this session
+  
+  Comparison with Previous KB-CPIM-003 Module 4C Session (v1):
+  - Previous session (module4-section-c-quality-improvement-mcq-examples.json): 8 questions (5 B7 + 3 Pareto)
+  - Current session (v2): 10 questions (5 B7 + 5 Pareto) - MORE comprehensive Pareto coverage
+  - v1: Focus on basic Pareto identification (vital few, direct application)
+  - v2: Advanced Pareto scenarios (minimum prioritization set, multi-context applications)
+  - Combined: 15 total quality questions available
+  
+  Recommendation: Both sessions complement well
+  - v1 good for basic Pareto concepts (Q1-Q3 straightforward)
+  - v2 better for advanced Pareto application (Q6-Q10 complex scenarios)
+  - Keeping both provides excellent coverage depth
+  
+  Integration Notes:
+  - Pairs well with Module 4, Section B (Scheduling/Dispatching) for complete execution coverage
+  - Complements operational planning content from KB-CPIM-001 and KB-CPIM-002
+  - Provides quality management layer of MPC framework
+  - Supports DMAIC methodology integration
+  - Ready for immediate curation and benchmark inclusion
+  
+  Next Steps:
+  - Decide whether to keep both Module 4C sessions (v1 with 8 + v2 with 10 = 18 total)
+  - Or consolidate into single best-of-both set
+  - Recommendation: Both sessions worth keeping for quality and variety; keeping both provides comprehensive quality tool and Pareto analysis coverage

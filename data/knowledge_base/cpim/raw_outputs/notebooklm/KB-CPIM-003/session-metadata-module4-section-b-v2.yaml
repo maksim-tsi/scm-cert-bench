@@ -1,0 +1,132 @@
+---
+session_id: "notebooklm-2025-11-07-kb-cpim-003-module4-section-b-v2"
+date: "2025-11-07"
+tool: "Google NotebookLM"
+source_id: "KB-CPIM-003"
+source_title: "APICS CPIM Part 2, Book 2: Detailed Scheduling and Planning Execution"
+certification_level: "CPIM Part 2"
+module: "Module 4: Execution and Control of Operations"
+section: "Section B: Scheduling and Authorization"
+topic: "Dispatching Rules and Theory of Constraints (TOC) Scheduling"
+reviewer: "Maksim Ilin"
+status: "draft"
+session_note: "Expanded coverage - combines both Prompt 1 (Dispatching Rules) and Prompt 2 (TOC/DBR Scheduling)"
+
+# Generation Statistics
+mcqs_generated: 10
+mcqs_approved: 0
+mcqs_rejected: 0
+rejection_reasons: []
+
+# Cognitive Task Template Distribution
+ctt_distribution:
+  PR: 0   # Procedural Recall
+  DR: 6   # Diagnostic Reasoning (Dispatching rules, TOC concepts)
+  QMCO: 2 # Multi-Criteria Optimization (Rule selection, TOC objectives)
+  QOPT: 1 # Quantitative Optimization (CR calculation)
+  QANA: 0 # Quantitative Analysis
+  QDES: 0 # Qualitative Design
+  QEVAL: 0 # Qualitative Evaluation
+
+# Difficulty Distribution
+difficulty_distribution:
+  basic: 0
+  intermediate: 6
+  advanced: 4
+
+# Content Coverage
+learning_objectives_covered:
+  - "Apply Earliest Due Date (EDD) dispatching rule to prioritize jobs"
+  - "Apply Shortest Processing Time (SPT) dispatching rule for backlog reduction"
+  - "Calculate and apply Critical Ratio for dynamic job sequencing"
+  - "Interpret CR values to identify expediting requirements"
+  - "Understand SPT vs. due date trade-offs in job prioritization"
+  - "Identify the Drum in DBR scheduling systems"
+  - "Determine strategic buffer placement in TOC systems"
+  - "Explain the Rope function in controlling material release"
+  - "Identify primary objectives of TOC scheduling (throughput maximization)"
+  - "Apply buffer management principles for expediting decisions"
+
+key_concepts_extracted:
+  - "Earliest Due Date (EDD): Prioritizes jobs by earliest due date, minimizes late jobs"
+  - "Shortest Processing Time (SPT): Prioritizes shortest processing time, ignores due dates"
+  - "Critical Ratio (CR): Dynamic priority based on due date / processing time; CR < 1.0 = expedite"
+  - "Dispatching Rules: Logic for assigning priorities at work centers"
+  - "Theory of Constraints (TOC): Philosophy focusing on constraint management"
+  - "Drum: The constraint resource setting production pace for entire system"
+  - "Buffer: Time/inventory protection for constraint (placed before constraint)"
+  - "Rope: Information flow controlling material release rate"
+  - "System Throughput: Maximum output determined by constraint capacity"
+  - "Drum-Buffer-Rope (DBR): TOC scheduling methodology"
+  - "Buffer Zones: Red (critical), Yellow (warning), Green (safe)"
+  - "Starvation: Constraint running idle due to lack of upstream work"
+  - "Expediting: Priority action for behind-schedule jobs (CR < 1.0)"
+
+apics_terminology_used:
+  - "Earliest Due Date (EDD): Dispatching rule prioritizing by due date"
+  - "Shortest Processing Time (SPT): Dispatching rule prioritizing by process time"
+  - "Critical Ratio (CR): Dynamic dispatching rule; formula CR = Due Date / Processing Time"
+  - "Dispatching Rule: Logic for determining job priority at work center"
+  - "Job Sequencing: Order in which jobs are processed"
+  - "Bottleneck: Capacity-constrained resource limiting system throughput"
+  - "Theory of Constraints (TOC): Management philosophy for constraint-focused optimization"
+  - "Drum-Buffer-Rope (DBR): TOC scheduling approach"
+  - "Constraint: Resource with lowest capacity limiting system output"
+  - "System Throughput: Rate at which system generates sellable output"
+  - "Work-in-Process (WIP): Inventory between operations"
+  - "Time Buffer: Protective time/inventory capacity before constraint"
+  - "Protective Capacity: Buffer protecting constraint from starvation"
+  - "Material Release: Control mechanism feeding work into production system"
+  - "Expediting: Priority action to prevent schedule miss"
+  - "Schedule Performance: Measure of meeting due dates"
+  - "Buffer Management: Proactive monitoring and prioritization of buffer contents"
+
+# Quality Assessment
+quality_notes: |
+  Excellent expanded coverage of Module 4, Section B with 10 comprehensive MCQs.
+  
+  Content Breakdown:
+  - Questions 1-5: Dispatching Rules (EDD, SPT, CR calculations and applications)
+  - Questions 6-10: Theory of Constraints (Drum, Buffer, Rope, objectives, buffer management)
+  
+  Strengths:
+  - Questions 1-4 provide realistic work center scenarios with job tables
+  - Question 5 explicitly addresses SPT vs. due date trade-off decision
+  - Questions 6-10 cover all core DBR concepts comprehensively
+  - CR calculation questions (3-4) test both basic calculation and expediting interpretation
+  - TOC questions (6-10) progress from component understanding to system management
+  - Clear progression from simpler concept identification to complex decision-making
+  - All calculations verified for accuracy
+  - Realistic APICS terminology and exam-level rigor
+  
+  CTT Distribution:
+  - DR (6 questions): Primary focus on diagnostic reasoning
+  - QMCO (2 questions): Trade-off analysis and objective identification
+  - QOPT (1 question): Quantitative CR calculation
+  
+  Difficulty Balance:
+  - Intermediate (6): EDD, SPT, Drum, Buffer placement, objectives, expediting
+  - Advanced (4): CR calculations (2), Rope function, buffer management
+  
+  Curation Recommendations:
+  - ALL 10 QUESTIONS ARE HIGH-QUALITY AND BENCHMARK-READY
+  - Strongly recommend including all 5 dispatching rule questions (1-5) - no overlap
+  - Strongly recommend including 3-4 TOC questions (6-9 are foundational; 10 is advanced buffer management)
+  - Suggested benchmark split: All 5 dispatching + 4-5 TOC = 9-10 total from this session
+  
+  Comparison with Previous KB-CPIM-003 Module 4B Session:
+  - Previous session (module4-section-b-scheduling-mcq-examples.json): Similar content, different scenarios
+  - These questions provide fresh scenarios and slightly different emphasis
+  - Both sets could coexist for comprehensive coverage (18 total scheduling/TOC questions)
+  - Current set emphasizes practical calculation and buffer management
+  
+  Integration Notes:
+  - Pairs well with Module 4, Section C (Quality) for complete execution coverage
+  - Complements operational planning content from KB-CPIM-001 and KB-CPIM-002
+  - Provides tactical/operational layer of MPC framework
+  - Ready for immediate curation and benchmark inclusion
+  
+  Next Steps:
+  - Decide whether to keep both Module 4B sessions (v1 with 10 + v2 with 10 = 20 total)
+  - Or consolidate into single best-of-both set
+  - Recommendation: Both sets offer good variety; keeping both provides excellent coverage
