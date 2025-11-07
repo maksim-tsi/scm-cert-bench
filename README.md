@@ -19,6 +19,22 @@ Its key features are:
 2.  **Hybrid Knowledge Foundation:** The benchmark is grounded in a hybrid knowledge base, combining static textbook knowledge with live, web-extracted data on global logistics infrastructure.
 3.  **Tests True Agentic Capability:** Includes tasks designed to be intractable for LLMs alone, requiring the agent to use external tools (e.g., Python Interpreter, Maps API) to solve quantitative optimization problems.
 
+### Current Development Status
+
+**Stage 1: Gold Standard MCQ Generation (Phase A) - In Progress (~85% complete)**
+
+| Knowledge Source | Status | Sections Complete | Questions Generated |
+|-----------------|--------|-------------------|---------------------|
+| KB-CPIM-001 (Part 1: BSCM) | 🟢 Partial | 4 of 10 (C, D, E, G) | ~30 questions |
+| KB-CPIM-002 (Part 2 Book 1: SMR/MPR) | 🟡 In Progress | 3 of 12 (B, F, G), 1 pending (H) | 25 questions (18 target) |
+| KB-CPIM-003 (Part 2 Book 2: DSP/ECO) | ⏳ Pending | 0 of 9 | 0 questions |
+| KB-BOOK-001 (Designing & Managing SC) | ✅ Complete | Multiple chapters | ~15 questions |
+| KB-BOOK-002 (Manufacturing Planning) | ✅ Complete | Chapters 2, 6 | ~30 questions |
+| KB-BOOK-003 (Managing Quality) | ✅ Complete | Chapters 3, 7, 9, 11 | ~15 questions |
+| **Total** | **~45% Complete** | **Multiple sources** | **~115 questions** |
+
+**Next Milestone:** Complete KB-CPIM-002 Section H and begin KB-CPIM-003 processing.
+
 ## 2. The Benchmark Dataset
 
 The full benchmark dataset can be found in the `/data/benchmark` directory. It is provided in `.jsonl` format.

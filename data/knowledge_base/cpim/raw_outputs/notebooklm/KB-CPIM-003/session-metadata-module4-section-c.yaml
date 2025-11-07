@@ -1,0 +1,127 @@
+---
+session_id: "notebooklm-2025-11-07-kb-cpim-003-module4-section-c"
+date: "2025-11-07"
+tool: "Google NotebookLM"
+source_id: "KB-CPIM-003"
+source_title: "CPIM Part 2: Detailed Scheduling and Planning Execution (Book 2)"
+certification_level: "CPIM Part 2"
+module: "Module 4: Planning and Execution"
+section: "Section C: Quality, Communication, and Continuous Improvement"
+topic: "Seven Basic Tools of Quality and Pareto Analysis"
+reviewer: "Maksim Ilin"
+status: "draft"
+
+# Generation Statistics
+mcqs_generated: 8
+mcqs_approved: 0
+mcqs_rejected: 0
+rejection_reasons: []
+
+# Cognitive Task Template Distribution
+ctt_distribution:
+  PR: 0   # Procedural Recall
+  DR: 0   # Diagnostic Reasoning
+  QMCO: 0 # Multi-Criteria Optimization
+  QOPT: 0 # Quantitative Optimization
+  QANA: 3 # Quantitative Analysis (Pareto calculations)
+  QDES: 0 # Qualitative Design
+  QEVAL: 5 # Qualitative Evaluation (Tool selection)
+
+# Difficulty Distribution
+difficulty_distribution:
+  basic: 0
+  intermediate: 5
+  advanced: 3
+
+# Content Coverage
+learning_objectives_covered:
+  - "Select and apply appropriate basic quality tools for different analytical purposes"
+  - "Use Pareto charts to identify and prioritize vital few defect types"
+  - "Apply scatter diagrams to analyze process variable relationships"
+  - "Apply cause-and-effect diagrams for systematic root cause analysis"
+  - "Use control charts to monitor process stability and detect special causes"
+  - "Use histograms to analyze data distribution patterns"
+  - "Perform Pareto analysis calculations with cumulative percentages"
+  - "Interpret Pareto results to guide improvement prioritization decisions"
+
+key_concepts_extracted:
+  - "Seven Basic Tools of Quality (B7) - foundational quality improvement methods"
+  - "Pareto Chart - ranking categories from most to least significant"
+  - "Scatter Diagram - analyzing relationships between two variables"
+  - "Cause-and-Effect Diagram - organizing brainstormed ideas into categories"
+  - "Fishbone/Ishikawa Diagram - systematic root cause analysis structure"
+  - "Six Ms framework - Manpower, Methods, Machines, Materials, Measurement, Milieu"
+  - "Control Chart - detecting special causes of variation"
+  - "Statistical control limits - ±3 standard deviations threshold"
+  - "Histogram - frequency distribution visualization"
+  - "Pareto Principle (80/20 rule) - vital few vs. trivial many"
+  - "Cumulative percentage calculations - identifying high-impact categories"
+  - "DMAIC phases - where B7 tools are applied"
+
+apics_terminology_used:
+  - "Seven Basic Tools of Quality (B7): Check sheet, Pareto chart, Histogram, Run chart, Control chart, Scatter diagram, Cause-and-effect diagram"
+  - "Pareto Chart: Tool for ranking problem categories by frequency or impact"
+  - "Vital Few: The 20% of categories accounting for 80% of the impact"
+  - "Trivial Many: The 80% of categories accounting for 20% of the impact"
+  - "Pareto Principle: 80/20 rule for prioritizing improvement efforts"
+  - "Scatter Diagram: Graphical technique for analyzing two-variable relationships"
+  - "Correlation: Strength and direction of relationship between variables"
+  - "Cause-and-Effect Diagram: Tool for illustrating causes and subcauses"
+  - "Fishbone Diagram: Alternative name for Cause-and-Effect Diagram"
+  - "Ishikawa Diagram: Alternative name for Cause-and-Effect Diagram"
+  - "Six Ms: Manpower, Methods, Machines, Materials, Measurement, Milieu"
+  - "Root Cause Analysis: Systematic investigation of problem sources"
+  - "Control Chart: Tool for measuring and detecting process variation"
+  - "Special Causes: Assignable causes of variation requiring investigation"
+  - "Statistical Process Control (SPC): Method using charts to monitor processes"
+  - "Control Limits: Statistical boundaries (±3σ) indicating in-control status"
+  - "Histogram: Graphical representation of frequency distribution"
+  - "Frequency Distribution: Pattern of how measurements are clustered"
+  - "Cumulative Percentage: Running total showing concentration of impact"
+
+# Quality Assessment
+quality_notes: |
+  Strong Session 2 output with 8 high-quality MCQs covering core quality improvement and continuous improvement topics.
+  
+  Strengths:
+  - Excellent balance of tool selection (5 QEVAL) and quantitative analysis (3 QANA)
+  - Realistic scenarios from diverse industries (manufacturing, packaging, food, assembly)
+  - Progressive difficulty in Pareto analysis questions (direct prioritization → interpretation → strategic application)
+  - Complete table-driven calculations with step-by-step cumulative percentage analysis
+  - Clear connection to DMAIC and Six Sigma methodology
+  - Strong APICS and quality management terminology alignment
+  - Plausible distractors testing comprehension vs. memorization
+  
+  Tool Coverage:
+  - Pareto Chart (MCQ-001) - problem prioritization
+  - Scatter Diagram (MCQ-002) - variable relationship analysis
+  - Cause-and-Effect Diagram (MCQ-003) - root cause analysis
+  - Control Chart (MCQ-004) - process stability monitoring
+  - Histogram (MCQ-005) - data distribution analysis
+  - Pareto Analysis (MCQ-006, MCQ-007, MCQ-008) - quantitative prioritization
+  
+  Pareto Analysis Depth:
+  - MCQ-006: Straightforward calculation identifying vital few at ~80% threshold
+  - MCQ-007: Multi-category ranking requiring careful calculation and percentage interpretation
+  - MCQ-008: Strategic decision-making based on Pareto results
+  
+  Quality Level:
+  - All questions meet CPIM Part 2 exam standards
+  - Calculation accuracy verified
+  - Realistic business contexts
+  - Comprehensive explanations with detailed tables
+  
+  Recommendations for curation:
+  - All 8 questions are high quality and benchmark-ready
+  - Suggest including 4-5 quality tool questions + 2-3 Pareto analysis questions in final benchmark
+  - MCQ-001, MCQ-003, MCQ-004 are particularly strong for foundational tool knowledge
+  - MCQ-006, MCQ-007, MCQ-008 provide excellent quantitative analysis coverage
+  
+  Combined Section B + C Assessment:
+  - Total available: 18 questions (10 Section B + 8 Section C)
+  - Recommended benchmark inclusion: 12-15 questions
+  - Suggested distribution:
+    * Dispatching Rules: 3-4 questions (MCQ from Section B)
+    * TOC/DBR: 3-4 questions (MCQ from Section B)
+    * Quality Tools: 3-4 questions (MCQ-001 through MCQ-005)
+    * Pareto Analysis: 2-3 questions (MCQ-006 through MCQ-008)

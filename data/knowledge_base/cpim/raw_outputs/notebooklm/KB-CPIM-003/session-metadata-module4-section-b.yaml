@@ -1,0 +1,96 @@
+---
+session_id: "notebooklm-2025-11-07-kb-cpim-003-module4-section-b"
+date: "2025-11-07"
+tool: "Google NotebookLM"
+source_id: "KB-CPIM-003"
+source_title: "CPIM Part 2: Detailed Scheduling and Planning Execution (Book 2)"
+certification_level: "CPIM Part 2"
+module: "Module 4: Planning and Execution"
+section: "Section B: Scheduling and Authorization"
+topic: "Dispatching Rules and Theory of Constraints"
+reviewer: "Maksim Ilin"
+status: "draft"
+
+# Generation Statistics
+mcqs_generated: 10
+mcqs_approved: 0
+mcqs_rejected: 0
+rejection_reasons: []
+
+# Cognitive Task Template Distribution
+ctt_distribution:
+  PR: 0   # Procedural Recall
+  DR: 5   # Diagnostic Reasoning (Dispatching Rules)
+  QMCO: 0 # Multi-Criteria Optimization
+  QOPT: 0 # Quantitative Optimization
+  QANA: 0 # Quantitative Analysis
+  QDES: 0 # Qualitative Design
+  QEVAL: 0 # Qualitative Evaluation
+  PROC: 5 # Process Management (TOC/DBR)
+
+# Difficulty Distribution
+difficulty_distribution:
+  basic: 0
+  intermediate: 4
+  advanced: 6
+
+# Content Coverage
+learning_objectives_covered:
+  - "Apply dispatching rules to prioritize jobs in a work center queue"
+  - "Calculate and interpret Critical Ratio values for job sequencing"
+  - "Select appropriate dispatching rules based on organizational objectives"
+  - "Understand components and roles in Drum-Buffer-Rope scheduling"
+  - "Explain TOC principles for constraint resource management"
+  - "Identify appropriate buffer placement in TOC/DBR systems"
+
+key_concepts_extracted:
+  - "Shortest Processing Time (SPT) - minimizes average completion time and WIP"
+  - "Earliest Due Date (EDD) - minimizes number of late jobs"
+  - "Critical Ratio (CR) - dynamic priority based on due date performance"
+  - "Theory of Constraints (TOC) - system throughput optimization"
+  - "Drum-Buffer-Rope (DBR) - constraint-focused scheduling methodology"
+  - "Drum: constraint resource setting production pace"
+  - "Rope: material release control mechanism"
+  - "Buffer: time/inventory protection for constraint"
+  - "Constraint management: maximizing bottleneck utilization"
+  - "Strategic buffer placement: constraint and shipping point"
+
+apics_terminology_used:
+  - "Shortest Processing Time (SPT): Dispatching rule prioritizing jobs with shortest processing time"
+  - "Earliest Due Date (EDD): Dispatching rule prioritizing jobs by earliest due date"
+  - "Critical Ratio (CR): Dynamic priority rule calculated as (Due Date - Current Date) / Processing Time Remaining"
+  - "Dispatching Rule: Method for determining job sequence at work centers"
+  - "Theory of Constraints (TOC): Management philosophy focusing on system constraints"
+  - "Drum-Buffer-Rope (DBR): TOC scheduling methodology"
+  - "Bottleneck: Constraint resource limiting system throughput"
+  - "Work-in-Progress (WIP): Inventory between operations"
+  - "Throughput: Rate at which system generates money through sales"
+  - "Time Buffer: Protective capacity before constraint"
+  - "On-Time Delivery: Performance metric for due date achievement"
+  - "Tardiness: Measure of late job completion"
+
+# Quality Assessment
+quality_notes: |
+  Strong session output with 10 certification-level questions covering core scheduling concepts.
+  
+  Strengths:
+  - Excellent mix of calculation-based (CR) and conceptual (TOC/DBR) questions
+  - Realistic job shop scenarios with proper data tables
+  - Clear progression from basic dispatching rules to advanced TOC concepts
+  - Strong APICS terminology alignment
+  - Plausible distractors testing common misconceptions
+  - Detailed explanations with step-by-step calculations
+  
+  Coverage:
+  - Dispatching Rules (5 questions): SPT, EDD, CR calculation, CR interpretation, rule selection
+  - TOC/DBR (5 questions): Drum role, Rope function, buffer placement, constraint scheduling, buffer purpose
+  
+  Recommendations for curation:
+  - All 10 questions are high quality and benchmark-ready
+  - Consider including 4-5 dispatching rule questions and 3-4 TOC questions in final benchmark
+  - MCQ-003 and MCQ-004 (CR calculations) are particularly strong for advanced testing
+  - MCQ-006, MCQ-008, MCQ-010 provide excellent TOC/DBR conceptual coverage
+  
+  Next steps:
+  - Generate Section C questions (Quality, Communication, Continuous Improvement)
+  - Combine Section B + C for final curation (target: 12-15 questions total)

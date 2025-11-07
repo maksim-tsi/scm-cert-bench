@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-07-kb-cpim-003-module4-section-c",
+    "source_id": "KB-CPIM-003",
+    "source_title": "CPIM Part 2: Detailed Scheduling and Planning Execution (Book 2)",
+    "module": "Module 4: Planning and Execution",
+    "section": "Section C: Quality, Communication, and Continuous Improvement",
+    "topic": "Seven Basic Tools of Quality and Pareto Analysis",
+    "generated_date": "2025-11-07",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "draft"
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "A Green Belt is leading a project to reduce organizational costs stemming from internal quality failures. The team has collected comprehensive data summarizing 15 distinct types of process defects recorded over the last quarter. To ensure resources are focused on the highest-impact areas, which basic quality tool should the Green Belt use to graphically separate the \"vital few\" defect types from the \"trivial many\"?",
+      "options": [
+        "A) Scatter Diagram",
+        "B) Cause-and-Effect Diagram",
+        "C) Check Sheet",
+        "D) Pareto Chart"
+      ],
+      "correct_answer": "D",
+      "explanation": "The Pareto Chart is the appropriate tool because it applies Pareto's law by ranking categories of data (defect types) from most significant to least. This bar graph makes it easier to identify the few categories (often 20%) that are creating the largest fraction of the problem (often 80%), supporting more-focused quality improvement activities.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Pareto Chart", "Basic Tools of Quality", "Vital Few", "Trivial Many", "Pareto Principle"],
+      "learning_objective": "Select appropriate quality tools for problem prioritization"
+    },
+    {
+      "id": "mcq-002",
+      "question": "A manufacturing engineer believes that the ambient temperature inside the assembly area (Variable X) is negatively affecting the curing time of an adhesive component (Variable Y). To quickly test this hypothesis and visualize the probable strength and direction of the correlation between temperature and curing time before performing advanced statistical analysis, which quality tool should the engineer utilize?",
+      "options": [
+        "A) Histogram",
+        "B) Scatter Diagram",
+        "C) Flowchart",
+        "D) Control Chart"
+      ],
+      "correct_answer": "B",
+      "explanation": "The Scatter Diagram (or Scatter Chart) is a graphical technique used to analyze the relationship between two variables. By plotting two sets of data (temperature on one axis and curing time on the other), the pattern formed by the plotted points shows the possible relationship and indicates the tightness of the clustering, which suggests the probable strength of the correlation. A line falling from the upper left quadrant to the lower right would indicate a negative correlation.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Scatter Diagram", "Correlation Analysis", "Basic Tools of Quality", "Variable Relationships"],
+      "learning_objective": "Apply quality tools to analyze process relationships"
+    },
+    {
+      "id": "mcq-003",
+      "question": "A cross-functional team observes that the setup time variance for a key machine center has dramatically increased over the past six months (the \"Effect\"). The team needs a systematic, visual method to organize ideas generated during a brainstorming session, ensuring they explore potential contributors across domains like \"Manpower,\" \"Methods,\" and \"Machines.\" Which tool should the team employ?",
+      "options": [
+        "A) Check Sheet",
+        "B) Histogram",
+        "C) Pareto Chart",
+        "D) Cause-and-Effect Diagram"
+      ],
+      "correct_answer": "D",
+      "explanation": "The Cause-and-Effect Diagram (also known as the Fishbone or Ishikawa Diagram) is a tool for analyzing process dispersion. It is specifically used to illustrate the main causes and subcauses leading to an effect. It helps focus the team's analysis by organizing brainstormed ideas into main categories—such as the \"six Ms\" (materials, machines, manpower, methods, measurement, and milieu)—to systematically determine the sources of the quality problem.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Cause-and-Effect Diagram", "Fishbone Diagram", "Ishikawa Diagram", "Six Ms", "Root Cause Analysis"],
+      "learning_objective": "Apply cause-and-effect analysis for problem investigation"
+    },
+    {
+      "id": "mcq-004",
+      "question": "The quality team implemented a change designed to reduce the dimensional variability of a part output from a critical machine. The supervisor needs a graphical method to monitor ongoing production runs to determine if the process remains \"in control\" and to detect immediately if a sudden, non-random shift (a special cause of variation) occurs after the change. Which of the following basic tools is the appropriate choice?",
+      "options": [
+        "A) Flowchart",
+        "B) Control Chart",
+        "C) Check Sheet",
+        "D) Pareto Chart"
+      ],
+      "correct_answer": "B",
+      "explanation": "The Control Chart is a critical tool used to visualize and measure variation in a process. Its primary use is to detect assignable causes (special causes) of variation by plotting data points against statistically determined control limits (typically ±3 standard deviations). If a data point falls outside these limits, it signals that a special cause has entered the process and must be investigated.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Control Chart", "Statistical Process Control", "SPC", "Special Causes", "Control Limits", "Process Variation"],
+      "learning_objective": "Monitor process stability using statistical control tools"
+    },
+    {
+      "id": "mcq-005",
+      "question": "During an audit of a new injection molding process, 150 sampled parts were tested for tensile strength. The improvement team needs a quick visual method to show the frequency distribution of these strength measurements, allowing them to assess the shape of the data, the range of variability, and whether the data points cluster around the target mean.",
+      "options": [
+        "A) Flowchart",
+        "B) Check Sheet",
+        "C) Control Chart",
+        "D) Histogram"
+      ],
+      "correct_answer": "D",
+      "explanation": "The Histogram is a graph composed of contiguous vertical bars representing a frequency distribution. This pictorial nature allows the team to rapidly compare categories of data and visualize patterns regarding how the measurements are distributed or clustered, which is difficult to ascertain from a simple table of numbers.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "QEVAL",
+      "apics_terminology": ["Histogram", "Frequency Distribution", "Data Distribution", "Basic Tools of Quality", "Statistical Analysis"],
+      "learning_objective": "Use histograms to analyze data distribution patterns"
+    },
+    {
+      "id": "mcq-006",
+      "question": "A quality manager tracked cosmetic defects on a high-volume product over one month to prioritize improvement efforts. Management defines the \"vital few\" as those defects accounting for approximately 80% of the total occurrences, based on the Pareto Principle.\n\n| Defect Type | Frequency (Units) |\n|---|---|\n| Scratch | 120 |\n| Dent | 35 |\n| Misalignment | 8 |\n| Surface Residue | 65 |\n| Color Fade | 2 |\n\nWhich defect categories represent the \"vital few\" that the improvement team should prioritize?",
+      "options": [
+        "A) Scratch, Surface Residue, and Dent",
+        "B) Scratch and Dent",
+        "C) Scratch, Dent, and Misalignment",
+        "D) Surface Residue and Color Fade"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Pareto principle dictates prioritizing the categories contributing to the largest cumulative percentage of the problem. Sorting by frequency and calculating cumulative percentages (Total Defects = 230):\n\n| Defect Type | Frequency | Percentage | Cumulative % |\n|---|---|---|---|\n| Scratch | 120 | 52.2% | 52.2% |\n| Surface Residue | 65 | 28.3% | 80.5% |\n| Dent | 35 | 15.2% | 95.7% |\n| Misalignment | 8 | 3.5% | 99.2% |\n| Color Fade | 2 | 0.8% | 100.0% |\n\nThe cumulative percentage reaches 80.5% with Scratch, Surface Residue, and Dent. Since 80% is an approximation of the Pareto Principle, these three categories collectively account for the \"vital few\" defects requiring focused improvement efforts.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Pareto Principle", "80/20 Rule", "Vital Few", "Cumulative Percentage"],
+      "learning_objective": "Apply Pareto analysis to identify high-impact improvement areas"
+    },
+    {
+      "id": "mcq-007",
+      "question": "A project team analyzed recurring problems in the final packaging process. They collected the frequency data for five different types of errors over a production week.\n\n| Packaging Error | Count |\n|---|---|\n| Wrong Label Applied | 150 |\n| Improper Sealing | 20 |\n| Missing Inner Wrap | 45 |\n| Incorrect Box Size | 5 |\n| Damage During Handling | 30 |\n\nBased on Pareto analysis, which statement accurately reflects the data?",
+      "options": [
+        "A) Four errors account for less than 90% of the total packaging count",
+        "B) \"Wrong Label Applied\" is the single item that represents the \"vital few\"",
+        "C) The top two categories account for over 85% of all observed errors",
+        "D) The majority of improvement effort should focus on \"Wrong Label Applied\" and \"Missing Inner Wrap\""
+      ],
+      "correct_answer": "D",
+      "explanation": "Sorting the data by frequency and calculating cumulative percentages (Total Count = 250):\n\n| Packaging Error | Count | Percentage | Cumulative % |\n|---|---|---|---|\n| Wrong Label Applied | 150 | 60.0% | 60.0% |\n| Missing Inner Wrap | 45 | 18.0% | 78.0% |\n| Damage During Handling | 30 | 12.0% | 90.0% |\n| Improper Sealing | 20 | 8.0% | 98.0% |\n| Incorrect Box Size | 5 | 2.0% | 100.0% |\n\nThe categories \"Wrong Label Applied\" (60.0%) and \"Missing Inner Wrap\" (18.0%) combine for 78.0% of all errors. This aligns directly with the goal of Pareto analysis: focusing improvement activities on the highest-impact areas. Therefore, the majority of improvement effort should focus on these two categories as the \"vital few\".",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Cumulative Percentage", "Vital Few", "Process Prioritization", "80/20 Rule"],
+      "learning_objective": "Interpret Pareto analysis results to guide improvement prioritization"
+    },
+    {
+      "id": "mcq-008",
+      "question": "A food manufacturer analyzes customer complaints received over the past quarter to decide which complaint type requires immediate process reengineering.\n\n| Complaint Type | Number of Complaints |\n|---|---|\n| Delayed Delivery | 400 |\n| Incorrect Quantity | 120 |\n| Product Damaged | 350 |\n| Billing Error | 10 |\n| Product Shelf Life Too Short | 100 |\n\nWhich statement below correctly identifies the concentration of complaints based on the Pareto principle?",
+      "options": [
+        "A) The three lowest-frequency complaints combined represent the \"vital few\" problems",
+        "B) Focusing on \"Delayed Delivery\" and \"Product Damaged\" would eliminate approximately 75% of all complaints",
+        "C) \"Delayed Delivery\" alone accounts for less than 40% of the total complaints",
+        "D) All complaints contributing less than 10% individually should be classified as the \"trivial many\""
+      ],
+      "correct_answer": "B",
+      "explanation": "Sorting the data and calculating cumulative percentages (Total Complaints = 980):\n\n| Complaint Type | Count | Percentage | Cumulative % |\n|---|---|---|---|\n| Delayed Delivery | 400 | 40.8% | 40.8% |\n| Product Damaged | 350 | 35.7% | 76.5% |\n| Incorrect Quantity | 120 | 12.2% | 88.7% |\n| Product Shelf Life Too Short | 100 | 10.2% | 98.9% |\n| Billing Error | 10 | 1.0% | 100.0% |\n\nFocusing on \"Delayed Delivery\" and \"Product Damaged\" would eliminate approximately 76.5% of all complaints (40.8% + 35.7% = 76.5%), which closely aligns with the target 75% impact. This demonstrates the \"vital few\" principle where two complaint types drive the majority of customer dissatisfaction.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "QANA",
+      "apics_terminology": ["Pareto Analysis", "Customer Complaints", "Process Reengineering", "Vital Few", "Cumulative Impact"],
+      "learning_objective": "Apply Pareto analysis to customer complaint data for strategic prioritization"
+    }
+  ],
+  "notes": "Session 2 of 2 for KB-CPIM-003 Module 4. Generated 8 high-quality MCQs covering Seven Basic Tools of Quality (5 questions: Pareto Chart, Scatter Diagram, Cause-and-Effect Diagram, Control Chart, Histogram) and Pareto Analysis (3 questions with cumulative percentage calculations). CTT focus: QEVAL (5 questions on tool selection) and QANA (3 questions on quantitative analysis). All questions include proper APICS terminology, exam-level competency requirements, and detailed calculations. Ready for curation phase. Combined with Section B (10 questions), total of 18 questions available for final selection of 12-15 benchmark questions."
+}

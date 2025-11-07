@@ -2134,3 +2134,182 @@ This positions SCM-Cert-Bench as the **only benchmark** that tests AI agents on:
 ---
 
 **Methodological Note:** These prompts represent the strategic apex of our Phase A gold standard generation. They ensure that SCM-Cert-Bench tests not just for operational competence, but for the integrated strategic and financial thinking required of senior supply chain leaders.
+
+---
+
+## KB-CPIM-003 Specialized Prompts (CPIM Part 2, Book 2: Detailed Scheduling & Execution)
+
+**Target Source:** APICS CPIM Exam Content Manual - Part 2, Book 2 (Version 6.0, 2018)  
+**Focus:** Shop floor execution, tactical scheduling, quality management, and operational detail  
+**Key Topics:** Scheduling rules (SPT, EDD, CR), Theory of Constraints (Drum-Buffer-Rope), quality tools (Pareto, control charts, DMAIC)  
+**Target CTTs:** DR (Diagnostic Reasoning), QMCO (Multi-Criteria Optimization), QANA (Quantitative Analysis)
+
+### Overview
+
+CPIM Part 2, Book 2 represents the **operational execution layer** of the Manufacturing Planning and Control (MPC) framework. This material avoids overlap with Part 1 by focusing on **advanced, detailed, and practically specific** topics that define execution excellence.
+
+**Two Key Sections to Focus On:**
+
+1. **Module 4, Section B: Scheduling and Authorization** - Dispatching rules (SPT, EDD, Critical Ratio), Theory of Constraints (Drum-Buffer-Rope), production activity control
+2. **Module 4, Section C: Quality, Communication, and Continuous Improvement** - Seven Basic Tools of Quality, Pareto analysis, quality management systems
+
+---
+
+### Module 4, Section B: "Scheduling and Authorization"
+
+#### **Prompt B1: The "Dispatching Rule Application" Prompt (for QMCO & DR)**
+
+Target: 5 questions per session
+
+```
+Act as an APICS production scheduler. Based *only* on the principles in the uploaded APICS 
+CPIM Part 2 Manual, generate **5** scenario-based, multiple-choice questions from **Module 4, 
+Section B: Scheduling and Authorization**.
+
+Each question must provide a table of jobs waiting at a work center with:
+- Job ID / Item
+- Processing Time (hours)
+- Due Date
+- [Optional] Setup Time or other context
+
+Ask the user to determine which job should be processed NEXT according to a specific 
+dispatching rule (e.g., Shortest Processing Time [SPT], Earliest Due Date [EDD], or 
+Critical Ratio [CR]).
+
+For each question, provide the job data table, four job options (A-D), the correct answer 
+letter, and a rationale showing how the rule was applied, identifying the highest priority 
+job, and explaining why other jobs are lower priority.
+
+Quality Criteria:
+- Tables should be realistic (4-6 jobs, varied processing times and due dates)
+- Use realistic time horizons (jobs due 1-10 days out)
+- Distractors should represent reasonable but incorrect rule applications
+- Rationales must show calculations (especially for Critical Ratio = Days remaining / Days 
+  work needed)
+- All options must be professionally plausible
+```
+
+#### **Prompt B2: The "Theory of Constraints (TOC) Scheduling" Prompt (for DR)**
+
+Target: 5 questions per session
+
+```
+Now focus on Drum-Buffer-Rope (DBR) scheduling. Based *only* on **Module 4, Section B**, 
+create **5** conceptual, multiple-choice questions testing TOC scheduling principles:
+- What is the role of the "Drum" (the constraint resource)?
+- Where should "Buffers" be strategically placed?
+- How does the "Rope" mechanism control work release?
+- When is TOC/DBR preferable to other scheduling approaches?
+
+For each question, provide a scenario or conceptual question, four distinct and plausible 
+options, the correct answer letter, and a rationale explaining the correct TOC principle, 
+why other options are incorrect, and references to CPIM concepts.
+
+Quality Criteria:
+- Scenarios should be grounded in realistic manufacturing situations
+- Distractors should represent common misconceptions about constraints and buffers
+- Rationales must distinguish TOC logic from traditional planning
+- Advanced questions should involve trade-offs or system integration
+```
+
+---
+
+### Module 4, Section C: "Quality, Communication, and Continuous Improvement"
+
+#### **Prompt C1: The "Quality Tool Selection" Prompt (for DR & QEVAL)**
+
+Target: 5 questions per session
+
+```
+Act as a Six Sigma Master Black Belt. Based *only* on the **Seven Basic Tools of Quality** 
+in **Module 4, Section C**, generate **5** scenario-based, multiple-choice questions.
+
+Each scenario should describe a specific quality problem or analytical objective 
+(e.g., "A team wants to identify the most frequent defect types," or "An engineer wants 
+to understand the relationship between machine speed and scrap rate").
+
+Ask the user to select the MOST APPROPRIATE quality tool: Pareto Chart, Scatter Diagram, 
+Cause-and-Effect Diagram, Control Chart, Histogram, Check Sheet, or Flowchart.
+
+For each question, provide the scenario, four plausible tool options (A-D), the correct 
+answer letter, and a rationale explaining why that tool is the best fit, what actionable 
+insight it provides, and why alternatives are less effective.
+
+Quality Criteria:
+- Scenarios should represent realistic quality management challenges
+- Distractors should represent plausible but suboptimal tool choices
+- Rationales must explain the specific analytical purpose of each tool
+- Advanced questions should involve scenarios where multiple tools could apply, requiring 
+  careful prioritization
+```
+
+#### **Prompt C2: The "Pareto Analysis" Prompt (for QANA)**
+
+Target: 3 questions per session
+
+```
+Let's create quantitative questions. Based *only* on **Pareto Analysis** (80/20 rule) in 
+**Module 4, Section C**, generate **3** multiple-choice questions.
+
+Each question must provide a data table of defect types (or complaint types) and their 
+frequencies or costs.
+
+Ask the user to:
+1. Apply the Pareto principle to identify which categories represent the "vital few"
+2. Calculate cumulative percentages
+3. Select the correct statement or conclusion about the Pareto distribution
+
+For each question, provide a data table, four plausible conclusions, the correct answer 
+letter, and a rationale showing cumulative percentage calculations and identifying where 
+the "vital few" are distinguished from the "trivial many."
+
+Quality Criteria:
+- Data should be realistic (defect types with realistic frequency distributions)
+- Calculations should require actual percentage and cumulative percentage computation
+- Distractors should represent common Pareto misinterpretations
+- Rationales must show step-by-step calculations
+- Advanced questions could involve cost-weighted Pareto or multi-step decisions
+```
+
+---
+
+### Execution Workflow for KB-CPIM-003
+
+**Session 1: Module 4, Section B - Scheduling and Authorization**
+- Run Prompt B1 (Dispatching Rules) → 5 questions (DR, QMCO)
+- Run Prompt B2 (Theory of Constraints) → 5 questions (DR)
+- Expected Output: ~10 questions
+
+**Session 2: Module 4, Section C - Quality, Communication, and Continuous Improvement**
+- Run Prompt C1 (Quality Tool Selection) → 5 questions (DR, QEVAL)
+- Run Prompt C2 (Pareto Analysis) → 3 questions (QANA)
+- Expected Output: ~8 questions
+
+**Curation Target:** 12-15 best questions from ~18 total generated
+
+**Storage Location:**
+```
+data/knowledge_base/cpim/raw_outputs/notebooklm/KB-CPIM-003/
+├── module4-section-b-scheduling-mcq-examples.json
+├── module4-section-c-quality-improvement-mcq-examples.json
+├── MODULE4-SECTION-B-GENERATION-SUMMARY.md
+├── MODULE4-SECTION-C-GENERATION-SUMMARY.md
+├── session-metadata-module4-section-b.yaml
+├── session-metadata-module4-section-c.yaml
+└── KB-CPIM-003-SESSION-INDEX.md
+```
+
+---
+
+## Revision History
+
+| Date | Version | Changes | Author |
+|------|---------|---------|--------|
+| 2025-11-01 | 1.0 | Initial prompt suite documentation | Maksim Ilin |
+| 2025-11-01 | 1.1 | Added KB-BOOK-002 specialized prompts | Maksim Ilin |
+| 2025-11-02 | 1.2 | Added KB-BOOK-001 Ch. 2,6 specialized prompts | Maksim Ilin |
+| 2025-11-02 | 1.3 | Added KB-BOOK-001 Ch. 7,9 specialized prompts | Maksim Ilin |
+| 2025-11-02 | 1.4 | Added KB-CPIM-001 specialized prompts | Maksim Ilin |
+| 2025-11-03 | 1.5 | Added KB-CPIM-001 Sections C & E core planning loop | Maksim Ilin |
+| 2025-11-05 | 1.6 | Added KB-CPIM-002 Phase B prompts (Sections B & H) | Maksim Ilin |
+| 2025-11-07 | 1.7 | Added KB-CPIM-003 specialized prompts (Sections B & C) | Maksim Ilin |

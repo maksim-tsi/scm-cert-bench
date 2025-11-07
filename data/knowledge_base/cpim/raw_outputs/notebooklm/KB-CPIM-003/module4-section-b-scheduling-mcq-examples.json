@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "session_id": "notebooklm-2025-11-07-kb-cpim-003-module4-section-b",
+    "source_id": "KB-CPIM-003",
+    "source_title": "CPIM Part 2: Detailed Scheduling and Planning Execution (Book 2)",
+    "module": "Module 4: Planning and Execution",
+    "section": "Section B: Scheduling and Authorization",
+    "topic": "Dispatching Rules and Theory of Constraints",
+    "generated_date": "2025-11-07",
+    "tool": "Google NotebookLM",
+    "reviewer": "Maksim Ilin",
+    "status": "draft"
+  },
+  "mcqs": [
+    {
+      "id": "mcq-001",
+      "question": "A work center queue contains four jobs with the following processing times:\n\n| Job | Processing Time (hours) |\n|-----|-------------------------|\n| J-103 | 3 |\n| J-104 | 7 |\n| J-105 | 5 |\n| J-106 | 10 |\n\nUsing the **Shortest Processing Time (SPT)** dispatching rule, which job should be processed first?",
+      "options": [
+        "A) J-104",
+        "B) J-106",
+        "C) J-103",
+        "D) J-105"
+      ],
+      "correct_answer": "C",
+      "explanation": "The SPT rule prioritizes jobs with the shortest processing time to minimize average job completion time and reduce work-in-progress (WIP). Job J-103 has the shortest processing time of 3 hours, making it the first job to be processed under this rule.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "apics_terminology": ["Shortest Processing Time", "SPT", "Dispatching Rule", "Work-in-Progress", "WIP"],
+      "learning_objective": "Apply dispatching rules to prioritize jobs in a work center queue"
+    },
+    {
+      "id": "mcq-002",
+      "question": "A production scheduler receives the following jobs with their respective due dates:\n\n| Job | Due Date (days from now) |\n|-----|---------------------------|\n| K-240 | 15 |\n| K-241 | 8 |\n| K-242 | 12 |\n| K-243 | 20 |\n\nUsing the **Earliest Due Date (EDD)** dispatching rule, which job should be scheduled first?",
+      "options": [
+        "A) K-243",
+        "B) K-240",
+        "C) K-241",
+        "D) K-242"
+      ],
+      "correct_answer": "C",
+      "explanation": "The EDD rule prioritizes jobs based on the earliest due date to minimize the number of late jobs and improve on-time delivery performance. Job K-241 has the earliest due date of 8 days from now, so it should be scheduled first.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "apics_terminology": ["Earliest Due Date", "EDD", "Dispatching Rule", "On-Time Delivery"],
+      "learning_objective": "Apply dispatching rules to prioritize jobs based on due dates"
+    },
+    {
+      "id": "mcq-003",
+      "question": "A work center has the following jobs in queue. Calculate the **Critical Ratio (CR)** for each job and determine which job should be processed first:\n\n| Job | Days Until Due | Processing Time Remaining (days) |\n|-----|----------------|-----------------------------------|\n| L-301 | 9 | 6 |\n| L-302 | 5 | 8 |\n| L-303 | 12 | 8 |\n| L-304 | 14 | 10 |\n\nCritical Ratio formula: CR = (Due Date - Current Date) / Processing Time Remaining",
+      "options": [
+        "A) L-302 (CR = 0.625)",
+        "B) L-301 (CR = 1.50)",
+        "C) L-304 (CR = 1.40)",
+        "D) L-303 (CR = 1.50)"
+      ],
+      "correct_answer": "A",
+      "explanation": "The Critical Ratio rule prioritizes jobs with the lowest CR value, as these jobs are most at risk of being late. Calculating for each job:\n\n- L-301: CR = 9 / 6 = 1.50\n- L-302: CR = 5 / 8 = 0.625 (lowest, most urgent)\n- L-303: CR = 12 / 8 = 1.50\n- L-304: CR = 14 / 10 = 1.40\n\nJob L-302 has the lowest CR (0.625 < 1.0), indicating it is behind schedule and should be prioritized to avoid lateness.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "DR",
+      "apics_terminology": ["Critical Ratio", "CR", "Dispatching Rule", "Schedule Performance"],
+      "learning_objective": "Calculate and apply the Critical Ratio dispatching rule to prioritize jobs"
+    },
+    {
+      "id": "mcq-004",
+      "question": "A production planner uses the **Critical Ratio (CR)** dispatching rule to prioritize jobs. The following jobs are awaiting processing:\n\n| Job | Critical Ratio |\n|-----|----------------|\n| M-430 | 0.80 |\n| M-431 | 1.20 |\n| M-432 | 1.05 |\n| M-433 | 0.95 |\n\nWhich job should the planner expedite immediately to avoid a late delivery?",
+      "options": [
+        "A) M-431",
+        "B) M-432",
+        "C) M-433",
+        "D) M-430"
+      ],
+      "correct_answer": "D",
+      "explanation": "A Critical Ratio less than 1.0 indicates that a job is behind schedule and at risk of being late. Job M-430 has the lowest CR of 0.80, meaning it is the most behind schedule and requires immediate expediting to meet its due date. Jobs with CR > 1.0 (like M-431 and M-432) are ahead of schedule.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "DR",
+      "apics_terminology": ["Critical Ratio", "Expedite", "Schedule Performance", "Late Delivery"],
+      "learning_objective": "Interpret Critical Ratio values to identify jobs requiring expediting"
+    },
+    {
+      "id": "mcq-005",
+      "question": "A service organization uses dispatching rules to prioritize customer orders. The organization's primary goal is to minimize the number of late deliveries. Which dispatching rule would be most appropriate?\n\n| Order | Due Date (days from now) | Processing Time (days) |\n|-------|---------------------------|-------------------------|\n| N-501 | 10 | 4 |\n| N-502 | 20 | 12 |\n| N-503 | 28 | 8 |\n| N-504 | 15 | 6 |",
+      "options": [
+        "A) Shortest Processing Time (SPT)",
+        "B) First-Come, First-Served (FCFS)",
+        "C) Earliest Due Date (EDD)",
+        "D) Longest Processing Time (LPT)"
+      ],
+      "correct_answer": "C",
+      "explanation": "The Earliest Due Date (EDD) rule is specifically designed to minimize the number of late jobs by prioritizing orders with the earliest due dates. In this scenario, EDD would sequence the orders as N-501 (10 days), N-504 (15 days), N-502 (20 days), N-503 (28 days), ensuring that orders with closer deadlines are completed first to reduce the risk of tardiness.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "DR",
+      "apics_terminology": ["Earliest Due Date", "EDD", "Dispatching Rule", "Late Delivery", "Tardiness"],
+      "learning_objective": "Select appropriate dispatching rules based on organizational objectives"
+    },
+    {
+      "id": "mcq-006",
+      "question": "In a **Theory of Constraints (TOC)** production system using the **Drum-Buffer-Rope (DBR)** methodology, what is the role of the \"Drum\"?",
+      "options": [
+        "A) It represents the buffer inventory placed before non-constraint resources",
+        "B) It is the constraint resource that sets the pace for the entire production system",
+        "C) It controls the release of raw materials to the production floor",
+        "D) It measures the total lead time from order receipt to shipment"
+      ],
+      "correct_answer": "B",
+      "explanation": "In the Drum-Buffer-Rope methodology, the \"Drum\" is the constraint resource (bottleneck) that sets the production pace for the entire system. The constraint's capacity determines the maximum throughput, and all other resources are synchronized to this pace. The \"Buffer\" protects the constraint from disruptions, and the \"Rope\" controls material release to match the drum's pace.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "PROC",
+      "apics_terminology": ["Theory of Constraints", "TOC", "Drum-Buffer-Rope", "DBR", "Constraint", "Bottleneck"],
+      "learning_objective": "Understand the components and roles in Drum-Buffer-Rope scheduling"
+    },
+    {
+      "id": "mcq-007",
+      "question": "A manufacturing facility implements **Drum-Buffer-Rope (DBR)** scheduling. The \"Rope\" mechanism is designed to:",
+      "options": [
+        "A) Increase inventory levels throughout the production system",
+        "B) Restrict the release of materials to match the constraint's production rate",
+        "C) Expedite orders through non-constraint work centers",
+        "D) Eliminate all buffers in the production system"
+      ],
+      "correct_answer": "B",
+      "explanation": "The \"Rope\" in DBR is a communication and control mechanism that restricts the release of raw materials to the production floor. It ensures that material is only released at a rate that matches the constraint's (Drum's) production capacity. This prevents excess work-in-progress (WIP) inventory from accumulating in front of the constraint and elsewhere in the system.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "PROC",
+      "apics_terminology": ["Drum-Buffer-Rope", "DBR", "Rope", "Material Release", "Work-in-Progress", "WIP", "Constraint"],
+      "learning_objective": "Explain the function of the Rope mechanism in controlling material flow"
+    },
+    {
+      "id": "mcq-008",
+      "question": "In a **Theory of Constraints (TOC)** environment using **Drum-Buffer-Rope (DBR)**, where should time buffers be strategically placed?",
+      "options": [
+        "A) At every work center to protect against all disruptions",
+        "B) Only at the shipping dock to ensure on-time delivery",
+        "C) In front of the constraint resource and at the shipping point",
+        "D) At the beginning of the production process only"
+      ],
+      "correct_answer": "C",
+      "explanation": "In DBR scheduling, time buffers are strategically placed in front of the constraint resource (to protect the constraint from starvation and maintain throughput) and at the shipping point (to ensure on-time customer deliveries). This focused approach protects the system's critical points without creating excessive inventory throughout the production process.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "PROC",
+      "apics_terminology": ["Theory of Constraints", "TOC", "Drum-Buffer-Rope", "DBR", "Time Buffer", "Constraint", "Throughput"],
+      "learning_objective": "Identify appropriate buffer placement in a TOC/DBR system"
+    },
+    {
+      "id": "mcq-009",
+      "question": "A company implementing **Theory of Constraints (TOC)** scheduling identifies a bottleneck work center that limits overall system throughput. According to TOC principles, what should be the primary goal when scheduling this constraint resource?",
+      "options": [
+        "A) Minimize the constraint's utilization to reduce wear and tear",
+        "B) Maximize the constraint's productive time to maximize system throughput",
+        "C) Balance the constraint's workload with non-constraint resources",
+        "D) Reduce the constraint's cycle time by 50%"
+      ],
+      "correct_answer": "B",
+      "explanation": "In TOC, the constraint (bottleneck) determines the maximum throughput of the entire system. Therefore, the primary goal is to maximize the constraint's productive time and ensure it is never idle or starved of work. An hour lost at the constraint is an hour lost for the entire system. Non-constraint resources should be subordinated to support the constraint's optimal performance.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "intermediate",
+      "ctt": "PROC",
+      "apics_terminology": ["Theory of Constraints", "TOC", "Bottleneck", "Constraint", "Throughput", "System Throughput"],
+      "learning_objective": "Apply TOC principles to constraint resource scheduling"
+    },
+    {
+      "id": "mcq-010",
+      "question": "In a **Drum-Buffer-Rope (DBR)** system, what is the primary purpose of the time buffer placed in front of the constraint resource?",
+      "options": [
+        "A) To increase the constraint's processing capacity",
+        "B) To allow the constraint to operate independently of upstream resources",
+        "C) To absorb variability and protect the constraint from disruptions in upstream processes",
+        "D) To reduce the total manufacturing lead time"
+      ],
+      "correct_answer": "C",
+      "explanation": "The time buffer (protective capacity) placed in front of the constraint serves to absorb variability and protect the constraint from disruptions, delays, or quality issues in upstream (feeding) processes. This ensures the constraint resource always has work available and can maintain maximum throughput. Since the constraint determines system throughput, keeping it running is critical to overall performance.",
+      "source_citation": "APICS CPIM Part 2 Exam Content Manual, Module 4: Planning and Execution, Version 6.0 (2018)",
+      "difficulty": "advanced",
+      "ctt": "PROC",
+      "apics_terminology": ["Drum-Buffer-Rope", "DBR", "Time Buffer", "Constraint", "Variability", "Protective Capacity", "Throughput"],
+      "learning_objective": "Explain the purpose and function of time buffers in protecting constraint resources"
+    }
+  ],
+  "notes": "Session 1 of 2 for KB-CPIM-003 Module 4. Generated 10 high-quality MCQs covering dispatching rules (SPT, EDD, Critical Ratio) and Theory of Constraints/Drum-Buffer-Rope methodology. Questions include calculation-based scenarios and conceptual understanding. CTT focus: DR (Dispatching Rules) and PROC (Process Management/TOC). All questions follow APICS terminology and exam-level competency testing. Ready for curation phase."
+}
