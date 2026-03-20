@@ -10,7 +10,6 @@ Runs a single prompt against AgentRouter DeepSeek R1 and asserts that:
 
 import asyncio
 import sys
-import os
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -22,11 +21,7 @@ async def main() -> int:
     sys.path.insert(0, str(project_root))
 
     load_dotenv()
-
-    os.environ.setdefault("AGENTROUTER_HTTP_REFERER", "http://localhost")
-    os.environ.setdefault("AGENTROUTER_X_TITLE", "scm-cert-bench")
-
-    from generation.llm_client import AgentRouterClient
+    from generation.agentrouter_client import AgentRouterClient
 
     client = AgentRouterClient()
 

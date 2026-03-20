@@ -12,8 +12,8 @@ We are migrating our LLM infrastructure to use `agentrouter.org` as a unified ga
 ## 3. Action Plan
 
 ### Step 1: Implement the Client
-* **File:** Update or create `generation/llm_client.py` (or an appropriate module in `src/`).
-* **Implementation:** Use the official `openai` Python package (async client) configured to point to the AgentRouter `base_url`.
+* **File:** Implement in `generation/agentrouter_client.py` (separate raw `httpx` client).
+* **Implementation:** Use raw `httpx` (async, HTTP/2-enabled) configured to point to the AgentRouter `base_url`.
 * **Method:** Create a method `async def generate_with_reasoning(prompt: str) -> dict` that returns a dictionary containing:
     * `content`: The final string answer.
     * `reasoning`: The string containing the model's internal thought process.
@@ -114,4 +114,28 @@ Traceback (most recent call last):
   File "/Users/max/Documents/code/scm-cert-bench/venv/lib/python3.13/site-packages/openai/_base_client.py", line 1669, in request
     raise self._make_status_error_from_response(err.response) from None
 openai.AuthenticationError: Error code: 401 - {'error': {'message': 'unauthorized client detected, contact support for assistance at https://discord.com/invite/V6kaP6Rg44'}, 'message': 'UNAUTHENTICATED', 'success': False, 'type': 'unauthorized_client_error'}
+```
+
+```text
+Rerun: 2026-03-20 23:47:59 EET (separate raw httpx client, http2=True, model fallback deepseek-r1-0528)
+Calling AgentRouter...
+Traceback (most recent call last):
+  File "/Users/max/Documents/code/scm-cert-bench/scripts/test_agentrouter_client.py", line 54, in <module>
+    raise SystemExit(asyncio.run(main()))
+                     ~~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/max/Documents/code/scm-cert-bench/scripts/test_agentrouter_client.py", line 34, in main
+    result = await client.generate_with_reasoning(prompt, temperature=None)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/max/Documents/code/scm-cert-bench/generation/agentrouter_client.py", line 87, in generate_with_reasoning
+    raise Exception(f\"AgentRouter API error {response.status_code}: {response.text}\")
+Exception: AgentRouter API error 400: {\"error\":{\"message\":\"unauthorized client detected, contact support for assistance at https://discord.com/invite/V6kaP6Rg44\"},\"message\":\"UNAUTHENTICATED\",\"success\":false,\"type\":\"unauthorized_client_error\"}
 ```
