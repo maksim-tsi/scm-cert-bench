@@ -1,0 +1,45 @@
+[
+  {
+    "intent": "Evaluate the impact of warehouse centralization on safety stock by leveraging risk pooling to decrease the aggregate demand Coefficient of Variation.",
+    "required_variables": [
+      "number_of_decentralized_warehouses",
+      "demand_standard_deviation_per_region",
+      "average_demand_per_region",
+      "target_service_level"
+    ],
+    "mathematical_constraints": "Safety stock is proportional to demand standard deviation. Aggregating demand reduces the aggregate standard deviation disproportionately relative to the mean, lowering the Coefficient of Variation (CV = STD/AVG).",
+    "suggested_tools": [
+      "PythonInterpreter",
+      "MathSolver"
+    ]
+  },
+  {
+    "intent": "Determine the optimal order quantity for a single-period seasonal product under demand uncertainty using the Newsvendor Model.",
+    "required_variables": [
+      "production_cost",
+      "selling_price",
+      "salvage_value",
+      "average_forecasted_demand",
+      "demand_distribution_parameters"
+    ],
+    "mathematical_constraints": "The optimal order quantity balances the marginal loss of overstocking against the marginal profit of understocking. If marginal loss is strictly larger than marginal profit, the optimal quantity is less than average demand.",
+    "suggested_tools": [
+      "PythonInterpreter",
+      "StatisticalSolver"
+    ]
+  },
+  {
+    "intent": "Analyze the impact of reducing replenishment lead time on the required safety stock in a continuous review (Q, R) inventory policy.",
+    "required_variables": [
+      "current_supply_lead_time",
+      "new_supply_lead_time",
+      "daily_demand_standard_deviation",
+      "target_service_level"
+    ],
+    "mathematical_constraints": "The required safety stock in a continuous review policy is directly proportional to the square root of the replenishment lead time (SS ∝ √L).",
+    "suggested_tools": [
+      "MathSolver",
+      "PythonInterpreter"
+    ]
+  }
+]
