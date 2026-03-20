@@ -19,6 +19,7 @@ httpx>=0.26.0
 google-genai>=1.0.0        # Google Gemini 2.5 Flash (primary)
 mistralai>=1.0.0           # Mistral AI (fallback)
 groq>=0.4.0                # Groq with ultra-fast inference (evaluation)
+openai>=1.6.0              # OpenRouter (OpenAI-compatible) async client
 
 # Environment variables
 python-dotenv>=1.0.0

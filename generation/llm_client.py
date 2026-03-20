@@ -19,7 +19,10 @@ from collections import defaultdict
 
 from google import genai
 from google.genai import types as gemini_types
-from mistralai import Mistral
+try:
+    from mistralai import Mistral
+except ImportError:  # pragma: no cover
+    from mistralai.client import Mistral
 from groq import Groq
 
 # Configure logging
