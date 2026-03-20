@@ -10,7 +10,7 @@ last_updated: "2025-11-02"
 
 # AgentRouter LLM Provider Integration Guide
 
-> DEPRECATION NOTICE: AgentRouter integration has been attempted and subsequently deprecated for SCM-Cert-Bench due to inaccessible/inconsistent connectivity in our environment. This document is retained for reference only. For current implementation, prefer direct provider integrations (OpenAI, Anthropic, Google, DeepSeek). See `docs/adr/005-llm-provider-architecture.md` for details.
+> DEPRECATION NOTICE: AgentRouter integration has been attempted and subsequently deprecated for SCM-Cert-Bench due to inaccessible/inconsistent connectivity in our environment. This document is retained for reference only. For current implementation, prefer direct provider integrations (OpenAI, Anthropic, Google, DeepSeek). See `docs/design-docs/adr/005-llm-provider-architecture.md` for details.
 
 ## Purpose
 
@@ -371,7 +371,7 @@ TEMPLATE_DISTRIBUTION = {
 KB_REFRESH_DAYS = 90  # Refresh live KB every 90 days
 
 # LLM Provider Settings (ADR-005)
-# See docs/adr/005-llm-provider-architecture.md for details
+# See docs/design-docs/adr/005-llm-provider-architecture.md for details
 LLM_PROVIDER = "agentrouter"
 LLM_BASE_URL = "https://agentrouter.org/v1"
 
@@ -781,7 +781,7 @@ source .env  # bash/zsh
 - **ADR-005**: LLM Provider Architecture Decision
 - **AgentRouter Docs**: https://agentrouter.org/docs
 - **OpenAI Python SDK**: https://github.com/openai/openai-python
-- **Three-Stage Pipeline**: `docs/plan/three-stage-generation-pipeline.md`
+- **Three-Stage Pipeline**: `docs/design-docs/three-stage-generation-pipeline.md`
 
 ---
 

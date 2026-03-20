@@ -4,13 +4,16 @@ This directory contains the official **APICS/ASCM CPIM Exam Content Manuals (ECM
 
 ## Contents
 
-### Source Files
+### Source Files (local-only, not in git)
 
 | File | Module | Description |
 |------|--------|-------------|
-| `cpim-part-1.md` | CPIM Part 1: Module 1 | Basics of Supply Chain Management (BSCM) - Entry-level supply chain training covering foundational SCM concepts |
-| `cpim-part-2-1.md` | CPIM Part 2: Modules 1-2 | Strategic Management of Resources (SMR) and Master Planning of Resources (MPR) |
-| `cpim-part-2-2.md` | CPIM Part 2: Modules 3-4 | Detailed Scheduling and Planning (DSP) and Execution and Control of Operations (ECO) |
+| `data/cpim/source/cpim-part-1.md` | CPIM Part 1: Module 1 | Basics of Supply Chain Management (BSCM) - Entry-level supply chain training covering foundational SCM concepts |
+| `data/cpim/source/cpim-part-2-1.md` | CPIM Part 2: Modules 1-2 | Strategic Management of Resources (SMR) and Master Planning of Resources (MPR) |
+| `data/cpim/source/cpim-part-2-2.md` | CPIM Part 2: Modules 3-4 | Detailed Scheduling and Planning (DSP) and Execution and Control of Operations (ECO) |
+
+These manuals are copyrighted and must not be committed. Place local copies under `data/cpim/source/`
+(see `data/cpim/README.md`). The metadata files (`KB-CPIM-*.md`) reference these sources via `source_file`.
 
 ### Metadata Documentation
 
@@ -162,8 +165,8 @@ CPIM materials complement other knowledge base sources:
 
 ## Related Documentation
 
-- **ADR-003**: [Hybrid Strategy for Textbook-Grounded MCQs](../../docs/adr/003-textbook-mcq-generation.md)
-- **ADR-004**: [Textbook Version Control Strategy](../../docs/adr/004-textbook-version-control-strategy.md)
+- **ADR-003**: [Hybrid Strategy for Textbook-Grounded MCQs](../../docs/design-docs/adr/003-textbook-mcq-generation.md)
+- **ADR-004**: [Textbook Version Control Strategy](../../docs/design-docs/adr/004-textbook-version-control-strategy.md)
 - **Textbooks Manifest**: `../textbooks/manifest.json`
 - **Knowledge Base Overview**: `../README.md`
 

@@ -147,7 +147,7 @@ class ClassName:
 
 ### 5. Architecture Decision Records (ADR)
 
-**Location**: `docs/adr/`
+**Location**: `docs/design-docs/adr/`
 
 **Purpose**: Document significant architectural and design decisions
 
@@ -165,7 +165,7 @@ class ClassName:
 
 ### 6. Project Plans
 
-**Location**: `docs/plan/`
+**Location**: `docs/exec-plans/`
 
 **Purpose**: Document project planning, roadmaps, specifications, and timelines
 
@@ -186,7 +186,7 @@ class ClassName:
 
 ### 7. Research Reports
 
-**Location**: `docs/report/`
+**Location**: `docs/reports/`
 
 **Purpose**: Document research findings, analysis, and results
 
@@ -333,7 +333,7 @@ See the `templates/` directory for document templates:
 
 - [Main README](../README.md) - Project overview
 - [Contributing Guidelines](../CONTRIBUTING.md) - How to contribute
-- [Project Structure](../PROJECT_STRUCTURE.md) - Repository organization
+- [Repo Structure](../design-docs/repo-structure.md) - Repository organization
 
 ## 🔍 Finding Documentation
 

@@ -248,14 +248,14 @@ ch12-mcq-examples.json: ch12-mcq-001 through ch12-mcq-005 ✓
 ## Documentation Updates
 
 ### Files Updated
-1. ✅ `docs/report/NOTEBOOKLM-MCQ-GENERATION-ANALYSIS.md`
+1. ✅ `docs/reports/2025-11-07-notebooklm-mcq-generation-analysis.md`
    - Updated KB-BOOK-001 section (removed ch7, clarified ch9)
    - Updated KB-BOOK-003 section (added ch3, restructured)
    - Marked data structure issues as "✅ RESOLVED"
    - Updated Phase A completion status
    - Updated recommended next steps (Priority 1 complete)
 
-2. ✅ `DEVLOG.md`
+2. ✅ `docs/exec-plans/devlog.md`
    - Updated Priority 1 status to "✅ COMPLETE"
    - Added textbook file resolution details
    - Documented all file changes

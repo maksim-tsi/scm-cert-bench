@@ -345,7 +345,7 @@ We will measure the success of this decision through the following metrics:
 
 ### **Documentation Updates**
 
-- Maintain `docs/plan/llm-provider-integration.md` with operational procedures
+- Maintain `docs/references/deprecated/agentrouter/llm-provider-integration.md` with operational procedures
 - Update `README.md` with setup instructions for AgentRouter
 - Keep model specifications current in this ADR
 
@@ -384,7 +384,7 @@ client = OpenAI(
 - **AgentRouter Pricing**: https://agentrouter.org/pricing (verified Nov 2, 2025)
 - **ADR-002**: Phased KB Implementation (pipeline stages)
 - **ADR-003**: Textbook MCQ Generation (Stage 1 approach)
-- **Three-Stage Pipeline Plan**: `docs/plan/three-stage-generation-pipeline.md`
+- **Three-Stage Pipeline Plan**: `docs/design-docs/three-stage-generation-pipeline.md`
 - **OpenAI Python SDK**: https://github.com/openai/openai-python
 - **Model Benchmarking Report**: "AgentRouter Integration Analysis" (external report)
 

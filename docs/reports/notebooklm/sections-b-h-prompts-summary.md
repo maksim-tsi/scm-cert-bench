@@ -1,7 +1,7 @@
 # Sections B & H Prompt Suite - Addition Summary
 
 **Date:** November 3, 2025  
-**File Updated:** `docs/plan/notebooklm-prompts.md`  
+**File Updated:** `docs/references/prompts/notebooklm-prompts.md`  
 **Status:** ✅ Complete - Ready for Phase B Generation
 
 ---
@@ -184,7 +184,7 @@ These prompts are now ready for Phase B LLM-based generation:
 
 ## File Statistics
 
-**Updated File:** `docs/plan/notebooklm-prompts.md`
+**Updated File:** `docs/references/prompts/notebooklm-prompts.md`
 
 | Metric | Before | After | Change |
 |--------|--------|-------|--------|
@@ -232,4 +232,3 @@ These prompts are now ready for Phase B LLM-based generation:
 **Status:** 🟢 **COMPLETE & READY FOR NOTEBOOKLM GENERATION**
 
 Sections B and H prompts are now integrated into the master prompt suite and ready to drive Phase B MCQ generation. Total estimated output: 23-28 additional high-quality questions, bringing KB-CPIM-002 Phase B to 43-48 total questions across 4 sections.
-

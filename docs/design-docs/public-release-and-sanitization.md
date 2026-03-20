@@ -3,6 +3,9 @@
 **Date:** November 1, 2025  
 **Status:** Implemented
 
+> Note (2026-03-20): The repository policy changed to **exclude copyrighted sources entirely**. See
+> `docs/design-docs/adr/007-no-copyrighted-sources-in-repo.md`. This document is retained for historical context.
+
 ## Summary
 
 This update implements a two-phase version control strategy that balances development collaboration needs with academic publication requirements.
@@ -10,7 +13,7 @@ This update implements a two-phase version control strategy that balances develo
 ## Changes Made
 
 ### 1. Created ADR-004: Textbook Version Control Strategy
-**File:** `docs/adr/004-textbook-version-control-strategy.md`
+**File:** `docs/design-docs/adr/004-textbook-version-control-strategy.md`
 
 Documents the decision to:
 - **Include** textbook materials in version control during development
@@ -111,7 +114,7 @@ Automated script that:
 ```
 ├── .gitignore                                              [MODIFIED]
 ├── README.md                                               [MODIFIED]
-├── docs/adr/004-textbook-version-control-strategy.md      [CREATED]
+├── docs/design-docs/adr/004-textbook-version-control-strategy.md      [CREATED]
 └── scripts/prepare_public_release.sh                       [CREATED]
 ```
 
@@ -141,7 +144,7 @@ See **ADR-004** for comprehensive documentation of this decision, including:
 
 ## Related Documents
 
-- [ADR-001: Multi-Modal Persistent Knowledge Layer](./docs/adr/001-persistent-knowledge-layer.md)
-- [ADR-002: Phased KB Implementation Strategy](./docs/adr/002-phased-kb-implementation.md)
-- [ADR-003: Hybrid Strategy for Textbook-Grounded MCQs](./docs/adr/003-textbook-mcq-generation.md)
-- [ADR-004: Textbook Version Control Strategy](./docs/adr/004-textbook-version-control-strategy.md)
+- [ADR-001: Multi-Modal Persistent Knowledge Layer](./adr/001-persistent-knowledge-layer.md)
+- [ADR-002: Phased KB Implementation Strategy](./adr/002-phased-kb-implementation.md)
+- [ADR-003: Hybrid Strategy for Textbook-Grounded MCQs](./adr/003-textbook-mcq-generation.md)
+- [ADR-004: Textbook Version Control Strategy](./adr/004-textbook-version-control-strategy.md)

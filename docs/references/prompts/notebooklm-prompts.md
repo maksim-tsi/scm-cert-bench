@@ -784,7 +784,7 @@ Unlike narrative textbooks, the CPIM Exam Content Manual is a structured outline
 
 ### Source Document
 
-- **File:** `data/knowledge_base/cpim/cpim-part-1.md`
+- **File:** `data/cpim/source/cpim-part-1.md`
 - **Metadata:** `data/knowledge_base/cpim/KB-CPIM-001--part-1-bscm.md`
 - **Coverage:** Module 1 (Sections A-J) - Foundational SCM concepts
 - **Certification Level:** CPIM Part 1 (Entry-level)

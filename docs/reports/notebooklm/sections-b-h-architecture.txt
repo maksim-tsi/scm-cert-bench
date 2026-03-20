@@ -229,5 +229,5 @@ NotebookLM ready for immediate generation of additional 18 MCQs
 Next: Generate Section B & H questions → Document results → Update benchmark
 
 ═══════════════════════════════════════════════════════════════════════════════
-File: docs/plan/notebooklm-prompts.md | Lines: 2,136 | Status: ✅ APPROVED
+File: docs/references/prompts/notebooklm-prompts.md | Lines: 2,136 | Status: ✅ APPROVED
 ═══════════════════════════════════════════════════════════════════════════════

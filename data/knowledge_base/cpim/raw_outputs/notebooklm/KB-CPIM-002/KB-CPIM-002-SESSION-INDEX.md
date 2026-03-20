@@ -571,7 +571,6 @@ Part 2 emphasizes that all strategic decisions flow from **what customers value*
 **For Questions:**
 - Section G content: See MODULE1-SECTION-G-GENERATION-SUMMARY.md
 - Section F (coming): See MODULE1-SECTION-F-GENERATION-SUMMARY.md
-- Overall methodology: See docs/plan/notebooklm-prompts.md
+- Overall methodology: See docs/references/prompts/notebooklm-prompts.md
 
 ---
-

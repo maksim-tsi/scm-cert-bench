@@ -17,7 +17,7 @@ The pipeline uses a multi-provider strategy with automatic failover:
 - **Fallback Provider**: Mistral AI (1 RPS, 500k TPM)
 - **Development/Fast**: Groq with Llama-3.1-8b (60 RPM, 300k daily tokens)
 
-See `generation/llm_client.py` and [ADR-006](../docs/adr/006-free-tier-llm-strategy.md) for implementation details.
+See `generation/llm_client.py` and [ADR-006](../docs/design-docs/adr/006-free-tier-llm-strategy.md) for implementation details.
 
 ## Generation Process
 

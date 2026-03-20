@@ -9,7 +9,7 @@ year: 2018
 publisher: "APICS"
 version: "6.0"
 certification_level: "CPIM Part 2"
-source_file: "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/cpim/cpim-part-2-2.md"
+source_file: "data/cpim/source/cpim-part-2-2.md"
 license: "Copyright © 2018 by APICS. All rights reserved. Educational use only."
 topics:
   - "inventory management"

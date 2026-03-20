@@ -1,7 +1,10 @@
 # Textbooks (Markdown)
 
 ## Purpose
-Store canonical textbook sources used as static grounding for benchmark generation. The full content of copyrighted books is **not committed to the repository** (see `.gitignore`). Instead, metadata files with YAML front matter reference the location of the source material.
+Store **metadata** for textbook sources used as static grounding for benchmark generation.
+
+The full content of copyrighted books is **not committed to the repository**. Place local copies under the
+gitignored directory `data/textbooks/source/` (see `data/textbooks/README.md`).
 
 ## Structure
 - `{id}--slug.md` — One markdown file per book with YAML front matter and reference to source
@@ -17,7 +20,7 @@ Each book reference file must include:
 - **publisher**: Publisher name
 - **isbn**: ISBN-13 or ISBN-10
 - **edition**: Edition information (e.g., "APICS/CPIM Certification Edition")
-- **source_file**: Absolute path or relative path to the actual markdown content
+- **source_file**: Repo-relative path to local-only markdown content (typically under `data/textbooks/source/`)
 - **license**: Copyright/license status
 - **topics**: List of relevant topics (e.g., manufacturing, planning, logistics)
 - **summary**: Brief summary of book content and scope
@@ -32,13 +35,15 @@ Examples:
 
 ## Best Practices
 1. **Never commit full copyrighted book content** to the repository
-2. Keep source files in a separate, private location (not tracked by git)
+2. Keep source files under `data/textbooks/` (gitignored)
 3. Use clear section labels in source files for automated fact extraction
 4. Include provenance (chapter, page, section) where possible for extracted facts
 5. Document the relationship between books and cognitive templates in `expected_use`
 
 ## Usage in Generation Pipeline
 The generation pipeline reads the manifest, loads book metadata, and uses `source_file` paths to access content for fact extraction. Generated grounding facts should include proper citations back to the source book.
+
+> Note: `source_file` paths may not exist in a fresh clone until sources are installed locally.
 
 ## Adding a New Book
 1. Create metadata file: `data/knowledge_base/textbooks/{id}--slug.md`

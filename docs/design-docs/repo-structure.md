@@ -2,16 +2,18 @@
 
 ```
 scm-cert-bench/
+├── AGENTS.md                         # Agent instructions (repo-wide)
 ├── .env.example                      # Environment variables template
 ├── .gitignore                        # Git ignore rules
 ├── LICENSE                           # MIT License
 ├── README.md                         # Main project documentation
 ├── CONTRIBUTING.md                   # Contribution guidelines
-├── Datasheet_for_SCM-Cert-Bench.md  # Dataset datasheet
 ├── config.py                         # Central configuration
 ├── requirements.txt                  # Python dependencies
 │
 ├── venv/                             # Python 3.13 virtual environment (gitignored)
+│
+├── docs/                             # Canonical documentation (see docs/index.md)
 │
 ├── data/                             # Data directory
 │   ├── benchmark/                    # Final benchmark datasets
@@ -19,6 +21,9 @@ scm-cert-bench/
 │   │   ├── SCM-Cert-Bench_v1.0-Distractor.jsonl     # Distractor variant
 │   │   └── SCM-Cert-Bench_v1.0-Contradiction.jsonl  # Contradiction variant
 │   │
+│   ├── textbooks/                    # Local-only textbook sources (gitignored)
+│   └── cpim/                         # Local-only CPIM manuals (gitignored)
+│
 │   └── knowledge_base/               # Hybrid knowledge base
 │       ├── README.md                 # KB documentation
 │       ├── static_kb.jsonl           # Static facts from textbooks/CPIM
@@ -66,16 +71,19 @@ scm-cert-bench/
 ### Root Level
 
 - **README.md**: Main project documentation with overview, installation, and usage
+- **AGENTS.md**: Agent instructions (engineering harness conventions)
 - **config.py**: Central configuration file with paths, settings, and constants
 - **requirements.txt**: Python package dependencies
 - **.env.example**: Template for environment variables (API keys)
 - **CONTRIBUTING.md**: Guidelines for contributing to the project
-- **Datasheet_for_SCM-Cert-Bench.md**: Comprehensive dataset documentation
+- **docs/**: Canonical documentation (start at `docs/index.md`)
 
 ### Data Directory
 
 - **data/benchmark/**: Contains the three benchmark variants (Hybrid, Distractor, Contradiction)
 - **data/knowledge_base/**: Static and live knowledge bases used for question generation
+- **data/textbooks/**: Local-only textbook sources (gitignored)
+- **data/cpim/**: Local-only CPIM manuals (gitignored)
 
 ### Generation Directory
 

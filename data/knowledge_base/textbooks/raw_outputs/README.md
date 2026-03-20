@@ -99,7 +99,7 @@ These are your work products, not copyrighted source material. They represent tr
 
 ## Quality Standards
 
-All raw outputs must meet documentation standards per `docs/README.md`:
+All raw outputs must meet documentation standards per `docs/standards/documentation.md`:
 
 ### Metadata Requirements
 - **Author**: Who generated/reviewed the output
@@ -208,9 +208,9 @@ Path: `raw_outputs/notebooklm/KB-BOOK-002/extracted-facts.jsonl` → `data/knowl
 
 ## References
 
-- **[ADR-003](../../../docs/adr/003-textbook-mcq-generation.md)**: Stage 1 Textbook MCQ Generation
-- **[Three-Stage Pipeline](../../../docs/plan/three-stage-generation-pipeline.md)**: Overall benchmark generation plan
-- **[Documentation Standards](../../../docs/README.md)**: Project-wide documentation guidelines
+- **[ADR-003](../../../../docs/design-docs/adr/003-textbook-mcq-generation.md)**: Stage 1 Textbook MCQ Generation
+- **[Three-Stage Pipeline](../../../../docs/design-docs/three-stage-generation-pipeline.md)**: Overall benchmark generation plan
+- **[Documentation Standards](../../../../docs/standards/documentation.md)**: Project-wide documentation guidelines
 
 ---
 

@@ -4,14 +4,14 @@ This directory contains the hybrid knowledge base used for generating the SCM-Ce
 
 ## Current Implementation (Prototype Phase)
 
-As documented in **[ADR-002](../../docs/adr/002-phased-kb-implementation.md)**, we are using a phased approach for knowledge base development:
+As documented in **[ADR-002](../../docs/design-docs/adr/002-phased-kb-implementation.md)**, we are using a phased approach for knowledge base development:
 
 ### Phase 1: JSONL Prototype (Current)
 
 **Files:**
 - `static_kb.jsonl` - Static facts from textbooks and ASCM CPIM materials
 - `live_kb.jsonl` - Dynamically extracted data about logistics infrastructure
-- `textbooks/` - Academic textbook sources and metadata
+- `textbooks/` - Academic textbook metadata (sources live outside git)
 - `cpim/` - ASCM CPIM Exam Content Manuals (professional certification standards)
 
 **Purpose:** Rapid prototyping and validation of benchmark generation pipeline with 20-30 initial questions.
@@ -25,7 +25,7 @@ As documented in **[ADR-002](../../docs/adr/002-phased-kb-implementation.md)**, 
 
 ### Phase 2: Persistent Knowledge Layer (Planned for MVP)
 
-**Architecture:** Multi-modal database system as specified in **[ADR-001](../../docs/adr/001-persistent-knowledge-layer.md)**
+**Architecture:** Multi-modal database system as specified in **[ADR-001](../../docs/design-docs/adr/001-persistent-knowledge-layer.md)**
 - **PostgreSQL** - Structured tabular data (ports, terminals, routes, capacities)
 - **Neo4j** - Graph-based relational data (entity relationships, network topology)
 - **Qdrant** - Vectorized semantic data (textbook embeddings, procedural knowledge)
@@ -79,12 +79,12 @@ Both JSONL files follow this structure for forward compatibility with database m
 
 ## Textbooks Directory
 
-See `textbooks/README.md` for details on textbook management and metadata-only reference system.
+See `textbooks/README.md` for details on textbook management and the metadata-only reference system.
 
 **Key Files:**
 - `manifest.json` - Catalog of all textbook references
 - `KB-BOOK-XXX-*.md` - Individual book metadata files with YAML front matter
-- `source/` - Actual textbook content (gitignored for copyright protection)
+- Local-only sources: `data/textbooks/source/` (gitignored; see `data/textbooks/README.md`)
 
 ## Development Workflow
 
@@ -122,7 +122,7 @@ When transitioning to Phase 2 (MVP):
 4. Update `generation/pipeline.py` to use `PersistentKnowledgeBase` backend
 5. Regenerate benchmark and compare with JSONL-based output for consistency
 
-See **[ADR-002](../../docs/adr/002-phased-kb-implementation.md)** for detailed migration strategy.
+See **[ADR-002](../../docs/design-docs/adr/002-phased-kb-implementation.md)** for detailed migration strategy.
 
 ## Quality Metrics
 
@@ -141,10 +141,10 @@ We track knowledge base quality through:
 
 ## References
 
-- **[ADR-001](../../docs/adr/001-persistent-knowledge-layer.md)** - Persistent Knowledge Layer Architecture
-- **[ADR-002](../../docs/adr/002-phased-kb-implementation.md)** - Phased Implementation Strategy
+- **[ADR-001](../../docs/design-docs/adr/001-persistent-knowledge-layer.md)** - Persistent Knowledge Layer Architecture
+- **[ADR-002](../../docs/design-docs/adr/002-phased-kb-implementation.md)** - Phased Implementation Strategy
 - **[Textbook Management](./textbooks/README.md)** - Textbook reference system
-- **[Project Structure](../../PROJECT_STRUCTURE.md)** - Overall repository organization
+- **[Repo Structure](../../docs/design-docs/repo-structure.md)** - Overall repository organization
 
 ---
 

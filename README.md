@@ -56,7 +56,7 @@ The primary file is `SCM-Cert-Bench_v1.0-Hybrid.jsonl`. Each line is a JSON obje
 ```
 Adversarial variants of the benchmark used for robustness testing (`-Distractor.jsonl` and `-Contradiction.jsonl`) are also provided.
 
-A full **Datasheet for `SCM-Cert-Bench`** is available [here](./Datasheet_for_SCM-Cert-Bench.md).
+A full **Datasheet for `SCM-Cert-Bench`** is available here: `docs/design-docs/datasheet.md`.
 
 ## 3. Repository Structure
 
@@ -77,7 +77,7 @@ A full **Datasheet for `SCM-Cert-Bench`** is available [here](./Datasheet_for_SC
 └── README.md                 # This file
 ```
 
-**See [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) for detailed documentation of the repository structure.**
+**See `docs/design-docs/repo-structure.md` for detailed documentation of the repository structure.**
 
 ## 4. Architecture & Design Decisions
 
@@ -100,10 +100,13 @@ This phased approach enables quick validation of the benchmark concept while pre
 
 ⚠️ **Important Note for Repository Users:**
 
-This is the **development repository** used during research and contains copyrighted textbook materials in `data/knowledge_base/textbooks/`. These materials are included temporarily to enable:
-- Team collaboration and knowledge extraction validation
-- Reproducibility of the research process
-- Quality assurance of generated benchmark questions
+This repository does **not** include copyrighted textbook/CPIM source manuals.
+
+To run local extraction workflows, place your local-only sources under:
+- `data/textbooks/source/` (textbooks)
+- `data/cpim/source/` (CPIM manuals)
+
+These directories are gitignored by design.
 
 **Before academic publication**, a sanitized version of this repository will be released that:
 - ✅ Contains the full benchmark dataset (`data/benchmark/`)
@@ -113,23 +116,20 @@ This is the **development repository** used during research and contains copyrig
 - ❌ Excludes raw outputs from knowledge extraction
 - ❌ Excludes any training data that could contaminate the benchmark
 
-This approach ensures **academic integrity** (preventing benchmark hacking) and **copyright compliance** while maintaining **research reproducibility** during development. See **[ADR-004](./docs/adr/004-textbook-version-control-strategy.md)** for full details.
+This approach ensures **academic integrity** (preventing benchmark hacking) and **copyright compliance**. See **ADR-004** for details: `docs/design-docs/adr/004-textbook-version-control-strategy.md`.
 
 ### Key Architectural Decisions
 
 For detailed rationale and technical specifications, see our Architecture Decision Records (ADRs):
 
-- **[ADR-001](./docs/adr/001-persistent-knowledge-layer.md)**: Multi-Modal Persistent Knowledge Layer - Defines the target architecture for the knowledge base using PostgreSQL, Neo4j, and Qdrant
-- **[ADR-002](./docs/adr/002-phased-kb-implementation.md)**: Phased Implementation Strategy - Establishes the JSONL prototype → persistent layer migration path
-- **[ADR-003](./docs/adr/003-textbook-mcq-generation.md)**: Hybrid Strategy for Generating Textbook-Grounded MCQs - Documents the two-phase approach for Stage 1 knowledge extraction
-- **[ADR-004](./docs/adr/004-textbook-version-control-strategy.md)**: Textbook Version Control and Pre-Publication Data Sanitization Strategy - Explains the two-repository strategy for development vs. publication
-- **[ADR-005](./docs/adr/005-llm-provider-architecture.md)**: LLM Provider Architecture (DEPRECATED) - Historical record of AgentRouter evaluation and deprecation
-- **[ADR-006](./docs/adr/006-free-tier-llm-strategy.md)**: Free-Tier Multi-Provider LLM Strategy - Documents the production strategy using Gemini, Groq, and Mistral with intelligent routing and rate limit handling
+- **ADR-001**: `docs/design-docs/adr/001-persistent-knowledge-layer.md`
+- **ADR-002**: `docs/design-docs/adr/002-phased-kb-implementation.md`
+- **ADR-003**: `docs/design-docs/adr/003-textbook-mcq-generation.md`
+- **ADR-004**: `docs/design-docs/adr/004-textbook-version-control-strategy.md`
+- **ADR-005 (deprecated)**: `docs/design-docs/adr/005-llm-provider-architecture.md`
+- **ADR-006**: `docs/design-docs/adr/006-free-tier-llm-strategy.md`
 
-Additional documentation can be found in [`docs/`](./docs/):
-- `/docs/adr/` - Architecture Decision Records
-- `/docs/plan/` - Project plans and roadmaps
-- `/docs/report/` - Research reports and analysis
+Additional documentation starts at: `docs/index.md`.
 
 ## 5. Getting Started
 
@@ -150,7 +150,7 @@ You'll need to obtain free API keys from:
 2. [Groq Console](https://console.groq.com/) - Groq API key
 3. [Mistral Console](https://console.mistral.ai/) - Mistral API key
 
-See **[ADR-006](./docs/adr/006-free-tier-llm-strategy.md)** for the complete multi-provider strategy and rate limit handling.
+See **ADR-006**: `docs/design-docs/adr/006-free-tier-llm-strategy.md`.
 
 ### Installation
 
@@ -214,4 +214,4 @@ If you use `SCM-Cert-Bench` in your research, please cite our paper:
 ```
 
 ## 7. License
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License - see `LICENSE`.

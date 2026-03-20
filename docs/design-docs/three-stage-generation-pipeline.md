@@ -124,7 +124,7 @@ Test the MAS's understanding of foundational SCM domain knowledge from authorita
 
 **Supporting Outputs:**
 3. `generation/few_shot_examples.json` - Gold standard examples
-4. `docs/report/stage1-extraction-report.md` - Quality metrics and analysis
+4. `docs/reports/stage1-extraction-report.md` - Quality metrics and analysis
 
 ### Success Metrics
 
@@ -222,7 +222,7 @@ Populate the Live KB with dynamic, real-world logistics infrastructure data to e
 
 **Supporting Outputs:**
 - `scripts/collect_live_kb.py` - Collection automation
-- `docs/report/live-kb-data-quality.md` - Data quality report
+- `docs/reports/live-kb-data-quality.md` - Data quality report
 - `data/knowledge_base/live_kb_schema.json` - JSON schema
 
 ### Success Metrics
@@ -380,7 +380,7 @@ Question requires:
 **Supporting Outputs:**
 4. `generation/templates/` - CTT template definitions
 5. `generation/shacl/` - SHACL validation schemas
-6. `docs/report/benchmark-statistics.md` - Coverage and quality metrics
+6. `docs/reports/benchmark-statistics.md` - Coverage and quality metrics
 
 ### Success Metrics
 
@@ -476,4 +476,4 @@ graph TD
 - This plan should be updated as each stage completes
 - Track actual vs. planned timelines
 - Document lessons learned and adjustments
-- Link to stage-specific reports in `docs/report/`
+- Link to stage-specific reports in `docs/reports/`

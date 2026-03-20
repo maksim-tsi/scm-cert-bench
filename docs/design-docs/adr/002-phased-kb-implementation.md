@@ -182,7 +182,7 @@ class PersistentKnowledgeBase(KnowledgeBaseInterface):
 **Exit Criteria**: 
 - 20-30 validated questions across all CTT types
 - Evaluation harness successfully measures agent performance
-- Prototype findings documented in `docs/report/`
+- Prototype findings documented in `docs/reports/`
 
 ### Phase 2: MVP Migration (Weeks 5-12)
 - **Weeks 5-6**: Set up PostgreSQL/Neo4j/Qdrant on `skz-stg`, design schemas
@@ -198,8 +198,8 @@ class PersistentKnowledgeBase(KnowledgeBaseInterface):
 ## References
 
 - **ADR-001**: Persistent Knowledge Layer architecture specification
-- **Project Timeline**: See `docs/plan/project-roadmap.md` (to be created)
-- **Migration Guide**: See `docs/plan/kb-migration-guide.md` (to be created)
+- **Project Timeline**: See `docs/exec-plans/project-roadmap.md` (to be created)
+- **Migration Guide**: See `docs/exec-plans/kb-migration-guide.md` (to be created)
 
 ## Review & Approval
 

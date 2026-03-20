@@ -92,9 +92,9 @@
 - ✅ Created textbook knowledge extraction methodology
 
 **Key Documents**:
-- `docs/plan/three-stage-generation-pipeline.md` (480 lines)
+- `docs/design-docs/three-stage-generation-pipeline.md`
 - ADR-003: Hybrid strategy for textbook-grounded MCQs
-- `Datasheet_for_SCM-Cert-Bench.md` (comprehensive dataset documentation)
+- `docs/design-docs/datasheet.md` (comprehensive dataset documentation)
 
 #### Week 4: Version Control & Publication Strategy
 **Date**: November 1, 2025
@@ -218,7 +218,7 @@
 **Major Milestone**: ✅ **STAGE 1 PHASE A COMPLETE**
 
 **Comprehensive NotebookLM MCQ Generation Analysis**:
-- ✅ Created comprehensive analysis report: `docs/report/NOTEBOOKLM-MCQ-GENERATION-ANALYSIS.md`
+- ✅ Created comprehensive analysis report: `docs/reports/2025-11-07-notebooklm-mcq-generation-analysis.md`
 - ✅ **Total MCQs Generated**: 181+ questions across 19 sections/chapters
 - ✅ **CPIM Exam Guides**: 71 questions
   - KB-CPIM-001: 4 sections (C, D, E, G) - ~30-40 questions (JSON migration needed)
@@ -380,8 +380,8 @@
 **Documentation Updates**:
 - ✅ Updated `KB-CPIM-002-SESSION-INDEX.md` with all 4 sections
 - ✅ Updated `KB-CPIM-003` directory with all session files
-- ✅ Updated `docs/plan/notebooklm-prompts.md` to v1.8 (2,400 lines, 24 prompts)
-- ✅ Created comprehensive analysis: `docs/report/NOTEBOOKLM-MCQ-GENERATION-ANALYSIS.md`
+- ✅ Updated `docs/references/prompts/notebooklm-prompts.md` to v1.8 (2,400 lines, 24 prompts)
+- ✅ Created comprehensive analysis: `docs/reports/2025-11-07-notebooklm-mcq-generation-analysis.md`
 - ✅ **Created migration script**: `scripts/migrate_kb_cpim_001_json.py` ✨ NEW
 - ✅ **Updated analysis report** with KB-CPIM-001 migration results (258 MCQs total) ✨ UPDATED
 
@@ -401,7 +401,7 @@
 **Method**: NotebookLM-based manual curation  
 **Status**: ✅ **COMPLETE** (Nov 7, 2025)
 
-**Final Inventory** (Comprehensive Analysis Report: `docs/report/NOTEBOOKLM-MCQ-GENERATION-ANALYSIS.md`):
+**Final Inventory** (Comprehensive Analysis Report: `docs/reports/2025-11-07-notebooklm-mcq-generation-analysis.md`):
 - ✅ **Total MCQs Generated**: **258 questions** (**UPDATED Nov 7** after KB-CPIM-001 migration)
 - ✅ **CPIM Exam Guides**: 148 questions across 3 guides (10 sections)
   - KB-CPIM-001 (Part 1): 4 sections - **77 questions** ✅ Migrated (Nov 7)
@@ -525,27 +525,27 @@ data/knowledge_base/
 - **Status**: Accepted  
 - **Date**: October 2025  
 - **Decision**: Use PostgreSQL + Neo4j + Qdrant for production  
-- **File**: `docs/adr/001-persistent-knowledge-layer.md`
+- **File**: `docs/design-docs/adr/001-persistent-knowledge-layer.md`
 
 **ADR-002**: Phased KB Implementation Strategy  
 - **Status**: Accepted  
 - **Date**: October 2025  
 - **Decision**: Prototype (JSONL) → MVP (Postgres) → Production (Multi-modal)  
 - **Current Phase**: Prototype (JSONL)  
-- **File**: `docs/adr/002-phased-kb-implementation.md`
+- **File**: `docs/design-docs/adr/002-phased-kb-implementation.md`
 
 **ADR-003**: Hybrid Strategy for Textbook-Grounded MCQs  
 - **Status**: Accepted  
 - **Date**: October 2025  
 - **Decision**: Phase A (NotebookLM) → Phase B (Automated LLM)  
-- **File**: `docs/adr/003-textbook-mcq-generation.md`
+- **File**: `docs/design-docs/adr/003-textbook-mcq-generation.md`
 
 **ADR-004**: Textbook Version Control Strategy  
 - **Status**: Accepted (Implemented)  
 - **Date**: November 1, 2025  
 - **Decision**: Include textbooks in dev repo, exclude from public release  
 - **Impact**: Enables team collaboration while preserving academic integrity  
-- **File**: `docs/adr/004-textbook-version-control-strategy.md`
+- **File**: `docs/design-docs/adr/004-textbook-version-control-strategy.md`
 
 **ADR-005**: LLM Provider Architecture (AgentRouter)  
 - **Status**: DEPRECATED  
@@ -553,7 +553,7 @@ data/knowledge_base/
 - **Decision**: Originally adopted AgentRouter as unified gateway  
 - **Outcome**: Connectivity issues discovered, abandoned same day  
 - **Superseded By**: ADR-006  
-- **File**: `docs/adr/005-llm-provider-architecture.md`
+- **File**: `docs/design-docs/adr/005-llm-provider-architecture.md`
 
 **ADR-006**: Free-Tier Multi-Provider Strategy  
 - **Status**: Accepted (Implemented)  
@@ -561,7 +561,7 @@ data/knowledge_base/
 - **Decision**: Direct API integration with Gemini, Groq, Mistral  
 - **Implementation**: `generation/llm_client.py` (800+ lines)  
 - **Features**: Rate limiting, auto-fallback, token tracking, task-specific selection  
-- **File**: `docs/adr/006-free-tier-llm-strategy.md`
+- **File**: `docs/design-docs/adr/006-free-tier-llm-strategy.md`
 
 ### Key Technical Decisions
 
@@ -709,9 +709,9 @@ data/knowledge_base/
 6. ⏸️ Generate Stage 1 quality report
 
 **Documentation**:
-1. ⏸️ Create `docs/report/stage1-extraction-report.md`
+1. ⏸️ Create `docs/reports/stage1-extraction-report.md`
 2. ⏸️ Document extraction methodology and results
-3. ⏸️ Update progress in DEVLOG.md
+3. ⏸️ Update progress in `docs/exec-plans/devlog.md`
 
 ### Mid-term (Nov 24 - Dec 15)
 
@@ -830,7 +830,7 @@ data/knowledge_base/
 
 #### 14:15 - NotebookLM Prompts Updated ✅
 
-**Activity**: Added comprehensive CPIM-001 Section C and E prompt specifications to `/docs/plan/notebooklm-prompts.md`
+**Activity**: Added comprehensive CPIM-001 Section C and E prompt specifications to `/docs/references/prompts/notebooklm-prompts.md`
 
 **Content Added**:
 - **Section C Prompts** (2 prompts):
@@ -892,23 +892,23 @@ data/knowledge_base/
 
 ### Key Documents
 - [README.md](./README.md) - Project overview and setup
-- [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) - Detailed repository structure
+- [Repo Structure](../design-docs/repo-structure.md) - Detailed repository structure
 - [SETUP_SUMMARY.md](./SETUP_SUMMARY.md) - Setup checklist and status
 - [VERSION_CONTROL_UPDATE.md](./VERSION_CONTROL_UPDATE.md) - Version control strategy
-- [Datasheet_for_SCM-Cert-Bench.md](./Datasheet_for_SCM-Cert-Bench.md) - Dataset documentation
+- [Datasheet](../design-docs/datasheet.md) - Dataset documentation
 
 ### Architecture Decision Records
-- [ADR-001](./docs/adr/001-persistent-knowledge-layer.md) - Knowledge layer architecture
-- [ADR-002](./docs/adr/002-phased-kb-implementation.md) - Phased implementation
-- [ADR-003](./docs/adr/003-textbook-mcq-generation.md) - Textbook MCQ generation
-- [ADR-004](./docs/adr/004-textbook-version-control-strategy.md) - Version control strategy
-- [ADR-005](./docs/adr/005-llm-provider-architecture.md) - AgentRouter (DEPRECATED)
-- [ADR-006](./docs/adr/006-free-tier-llm-strategy.md) - Multi-provider strategy
+- [ADR-001](../design-docs/adr/001-persistent-knowledge-layer.md) - Knowledge layer architecture
+- [ADR-002](../design-docs/adr/002-phased-kb-implementation.md) - Phased implementation
+- [ADR-003](../design-docs/adr/003-textbook-mcq-generation.md) - Textbook MCQ generation
+- [ADR-004](../design-docs/adr/004-textbook-version-control-strategy.md) - Version control strategy
+- [ADR-005](../design-docs/adr/005-llm-provider-architecture.md) - AgentRouter (DEPRECATED)
+- [ADR-006](../design-docs/adr/006-free-tier-llm-strategy.md) - Multi-provider strategy
 
 ### Planning Documents
-- [Three-Stage Generation Pipeline](./docs/plan/three-stage-generation-pipeline.md)
-- [LLM Provider Integration](./docs/plan/llm-provider-integration.md)
-- [NotebookLM Prompts](./docs/plan/notebooklm-prompts.md)
+- [Three-Stage Generation Pipeline](../design-docs/three-stage-generation-pipeline.md)
+- [LLM Provider Integration](../references/deprecated/agentrouter/llm-provider-integration.md)
+- [NotebookLM Prompts](../references/prompts/notebooklm-prompts.md)
 
 ---
 

@@ -11,7 +11,7 @@ isbn_10: "1-292-15421-7"
 isbn_13: "978-1-292-15421-3"
 original_us_edition_isbn: "978-0-13-379825-8"
 edition: "Sixth Edition, Global Edition"
-source_file: "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/managing-quality-integrating-scm.md"
+source_file: "data/textbooks/source/managing-quality-integrating-scm.md"
 license: "Copyright © 2017 by Pearson Education Limited. All rights reserved."
 topics:
   - "quality management"

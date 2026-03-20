@@ -241,8 +241,8 @@ From the 15 MCQs, 20 structured knowledge facts were extracted and stored in `ex
 
 ## 🔗 Related Documentation
 
-- **[ADR-003](../../docs/adr/003-textbook-mcq-generation.md)**: Stage 1 MCQ Generation Strategy
-- **[Three-Stage Pipeline](../../docs/plan/three-stage-generation-pipeline.md)**: Overall benchmark generation plan
+- **[ADR-003](../../../../../../docs/design-docs/adr/003-textbook-mcq-generation.md)**: Stage 1 MCQ Generation Strategy
+- **[Three-Stage Pipeline](../../../../../../docs/design-docs/three-stage-generation-pipeline.md)**: Overall benchmark generation plan
 - **[Knowledge Base README](./README.md)**: Raw outputs directory organization
 - **[KB-BOOK-003 Metadata](../KB-BOOK-003--managing-quality-scm.md)**: Book reference file
 

@@ -66,4 +66,4 @@ Evaluation automatically uses the fastest available provider:
 - **Fallback**: Google Gemini 2.5 Flash (if Groq rate limits exceeded)
 - **Secondary Fallback**: Mistral AI
 
-The multi-provider client in `generation/llm_client.py` handles automatic routing and rate limit management. See [ADR-006](../docs/adr/006-free-tier-llm-strategy.md) for details.
+The multi-provider client in `generation/llm_client.py` handles automatic routing and rate limit management. See [ADR-006](../docs/design-docs/adr/006-free-tier-llm-strategy.md) for details.

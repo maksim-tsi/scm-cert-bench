@@ -202,6 +202,16 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# Private copyrighted sources (NOT committed)
+data/textbooks/**
+!data/textbooks/README.md
+data/cpim/**
+!data/cpim/README.md
+
+# Outputs / artifacts
+results/
+artifacts/
+
 # Marimo
 marimo/_static/
 marimo/_lsp/

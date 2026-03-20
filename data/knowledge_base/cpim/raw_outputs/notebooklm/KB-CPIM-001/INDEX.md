@@ -179,7 +179,7 @@ Advanced     │ █████░░░░░░░░ │  8 questions (25%)
 
 ### For Continuation
 1. Reference this section's approach for subsequent sections (A-F, H-J)
-2. Use same prompt framework from `notebooklm-prompts.md`
+2. Use same prompt framework from `docs/references/prompts/notebooklm-prompts.md`
 3. Maintain consistent metadata structure
 4. Follow established quality standards
 
@@ -187,10 +187,12 @@ Advanced     │ █████░░░░░░░░ │  8 questions (25%)
 
 **Parent Structure:**
 ```
-/data/knowledge_base/cpim/
-├── cpim-part-1.md                          ← Source material
+/data/cpim/source/                          ← Local-only source material (gitignored)
+├── cpim-part-1.md
 ├── cpim-part-2-1.md
 ├── cpim-part-2-2.md
+
+/data/knowledge_base/cpim/
 ├── KB-CPIM-001--part-1-bscm.md             ← Metadata file
 ├── README.md
 └── raw_outputs/

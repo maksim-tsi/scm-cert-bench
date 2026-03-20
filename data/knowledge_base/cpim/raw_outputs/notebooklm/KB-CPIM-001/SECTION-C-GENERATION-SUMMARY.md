@@ -334,7 +334,7 @@ All questions passed:
 
 **Related Resources:**
 - `notebooklm-prompts.md` (full prompt specifications)
-- `../../../../../../../docs/plan/three-stage-generation-pipeline.md` (Stage 1 context)
+- `../../../../../../../docs/design-docs/three-stage-generation-pipeline.md` (Stage 1 context)
 - `../README.md` (CPIM-001 overview)
 
 ---

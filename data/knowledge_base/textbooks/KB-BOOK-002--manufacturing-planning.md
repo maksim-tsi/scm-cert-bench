@@ -11,7 +11,7 @@ year: 2011
 publisher: "McGraw-Hill Education"
 isbn: "978-0-07-175032-5"
 edition: "APICS/CPIM Certification Edition"
-source_file: "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/manufacturing-planning.md"
+source_file: "data/textbooks/source/manufacturing-planning.md"
 license: "Copyright © 2011 by The McGraw-Hill Companies, Inc. All rights reserved."
 topics:
   - "manufacturing"

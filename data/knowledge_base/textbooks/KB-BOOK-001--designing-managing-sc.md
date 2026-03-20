@@ -15,7 +15,7 @@ publisher: "McGraw-Hill Education"
 isbn_13: "9781307747270"
 isbn_10: "1307747272"
 edition: "Fourth Edition"
-source_file: "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/designing-managing-sc.md"
+source_file: "data/textbooks/source/designing-managing-sc.md"
 license: "Copyright © 2021 by McGraw-Hill Education. All rights reserved."
 topics:
   - "supply chain management"

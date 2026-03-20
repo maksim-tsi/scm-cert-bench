@@ -26,7 +26,7 @@
       "blockchain",
       "IoT"
     ],
-    "source_file": "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/designing-managing-sc.md"
+    "source_file": "data/textbooks/source/designing-managing-sc.md"
   },
   {
     "id": "KB-BOOK-002",
@@ -51,7 +51,7 @@
       "MRP",
       "production planning"
     ],
-    "source_file": "/Users/max/Documents/My Study/PhD/MDPI'25 SCM LLM Bench/source/books/manufacturing-planning.md"
+    "source_file": "data/textbooks/source/manufacturing-planning.md"
   },
   {
     "id": "KB-BOOK-003",
@@ -76,6 +76,6 @@
       "statistical quality control",
       "supplier quality"
     ],
-    "source_file": "/Users/max/Documents/code/scm-cert-bench/data/knowledge_base/textbooks/source/managing-quality-integrating-scm.md"
+    "source_file": "data/textbooks/source/managing-quality-integrating-scm.md"
   }
 ]

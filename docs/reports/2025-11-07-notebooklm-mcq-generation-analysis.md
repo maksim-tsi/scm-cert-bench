@@ -478,7 +478,7 @@ Each generation session includes:
 
 ## Prompt Documentation Status
 
-**File:** `docs/plan/notebooklm-prompts.md`  
+**File:** `docs/references/prompts/notebooklm-prompts.md`  
 **Current Version:** 1.8  
 **Size:** 2,400 lines  
 **Status:** ✅ Complete and current
@@ -584,7 +584,7 @@ Each generation session includes:
 
 ### Priority 4: Documentation Updates
 
-1. **Update DEVLOG.md**
+1. **Update `docs/exec-plans/devlog.md`**
    - Add Phase A completion summary (this report)
    - Update MCQ count metrics (95 → 181+)
    - Document data migration actions
@@ -682,5 +682,5 @@ All questions are now in standard benchmark format with verified uniqueness and 
 **Data Sources:** 
 - `/data/knowledge_base/cpim/raw_outputs/notebooklm/`
 - `/data/knowledge_base/textbooks/raw_outputs/notebooklm/`
-- `/docs/plan/notebooklm-prompts.md`
+- `/docs/references/prompts/notebooklm-prompts.md`
 - `/scripts/migrate_kb_cpim_001_json.py` ✨ NEW

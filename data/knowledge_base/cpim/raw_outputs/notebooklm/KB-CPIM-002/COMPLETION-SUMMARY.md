@@ -213,7 +213,7 @@ Questions clearly test **executive-level decision-making**, not tactical mechani
 
 ### Updated Files
 
-**`docs/plan/notebooklm-prompts.md`** +1100 lines added
+**`docs/references/prompts/notebooklm-prompts.md`** +1100 lines added
 - Complete KB-CPIM-002 specialized prompts
 - Module 1, Section G: Strategic Trade-Off prompts (2 prompts)
 - Module 1, Section F: Financial Analysis prompts (2 prompts)
@@ -332,7 +332,7 @@ MCQ Source:
 - module1-section-g-mcq-examples.json (JSON data)
 
 Prompts Used:
-- docs/plan/notebooklm-prompts.md (Section G + F prompts)
+- docs/references/prompts/notebooklm-prompts.md (Section G + F prompts)
 ```
 
 **To Cross-Reference:**
@@ -372,4 +372,3 @@ Part 2 addition now tests **"Can the AI think like a COO or VP Supply Chain?"**
 **Date:** November 3, 2025  
 **Next Review:** After Section F completion (Nov 5)  
 **Questions:** See files or contact project lead
-

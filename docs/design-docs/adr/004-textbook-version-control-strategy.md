@@ -1,9 +1,13 @@
 # **ADR-004: Textbook Version Control and Pre-Publication Data Sanitization Strategy**
 
-*   **Status:** Accepted
+*   **Status:** Superseded
 *   **Date:** 2025-11-01
 *   **Deciders:** Maksim Ilin, Dmitry Pavlyuk
-*   **Last Updated:** 2025-11-01
+*   **Last Updated:** 2026-03-20
+
+> **Superseded by:** ADR-007 (`docs/design-docs/adr/007-no-copyrighted-sources-in-repo.md`).  
+> The repository no longer commits copyrighted source manuals/books; sources are local-only under gitignored
+> `data/textbooks/` and `data/cpim/`.
 
 ---
 
