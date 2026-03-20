@@ -211,6 +211,7 @@ data/cpim/**
 # Outputs / artifacts
 results/
 artifacts/
+tree.txt
 
 # Marimo
 marimo/_static/
