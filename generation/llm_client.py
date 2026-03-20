@@ -682,22 +682,18 @@ class AgentRouterClient:
             )
 
         self.base_url = base_url
-        self.model = model or os.getenv("AGENTROUTER_MODEL") or "deepseek-r1-0528"
+        self.model = model or os.getenv("AGENTROUTER_MODEL") or "deepseek/deepseek-r1"
 
         from openai import AsyncOpenAI
 
-        default_headers: Dict[str, str] = {}
-        http_referer = os.getenv("AGENTROUTER_HTTP_REFERER") or os.getenv("HTTP_REFERER")
-        x_title = os.getenv("AGENTROUTER_X_TITLE") or os.getenv("X_TITLE")
-        if http_referer:
-            default_headers["HTTP-Referer"] = http_referer
-        if x_title:
-            default_headers["X-Title"] = x_title
-
         self.client = AsyncOpenAI(
             api_key=self.api_key,
-            base_url=self.base_url,
-            default_headers=default_headers or None,
+            base_url="https://agentrouter.org/v1",
+            default_headers={
+                "User-Agent": "claude-code/1.0.0",
+                "HTTP-Referer": "https://agentrouter.org",
+                "X-Title": "Claude Code",
+            },
         )
 
     async def generate_with_reasoning(

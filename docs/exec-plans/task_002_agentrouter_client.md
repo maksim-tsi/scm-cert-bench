@@ -78,3 +78,40 @@ Traceback (most recent call last):
     raise self._make_status_error_from_response(err.response) from None
 openai.AuthenticationError: Error code: 401 - {'error': {'message': 'unauthorized client detected, contact support for assistance at https://discord.com/invite/V6kaP6Rg44'}, 'message': 'UNAUTHENTICATED', 'success': False, 'type': 'unauthorized_client_error'}
 ```
+
+```text
+Rerun: 2026-03-20 23:07:47 EET (spoofed Claude Code headers, model fallback deepseek/deepseek-r1)
+INFO:httpx:HTTP Request: POST https://agentrouter.org/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+Calling AgentRouter...
+Traceback (most recent call last):
+  File "/Users/max/Documents/code/scm-cert-bench/scripts/test_agentrouter_client.py", line 59, in <module>
+    raise SystemExit(asyncio.run(main()))
+                     ~~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/max/Documents/code/scm-cert-bench/scripts/test_agentrouter_client.py", line 39, in main
+    result = await client.generate_with_reasoning(prompt, temperature=None)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/max/Documents/code/scm-cert-bench/generation/llm_client.py", line 715, in generate_with_reasoning
+    response = await self.client.chat.completions.create(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/max/Documents/code/scm-cert-bench/venv/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 2714, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+    ...<49 lines>...
+    )
+    ^
+  File "/Users/max/Documents/code/scm-cert-bench/venv/lib/python3.13/site-packages/openai/_base_client.py", line 1884, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/max/Documents/code/scm-cert-bench/venv/lib/python3.13/site-packages/openai/_base_client.py", line 1669, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'unauthorized client detected, contact support for assistance at https://discord.com/invite/V6kaP6Rg44'}, 'message': 'UNAUTHENTICATED', 'success': False, 'type': 'unauthorized_client_error'}
+```
