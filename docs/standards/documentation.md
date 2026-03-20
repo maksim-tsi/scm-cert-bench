@@ -6,10 +6,13 @@ Welcome to the SCM-Cert-Bench documentation repository. This directory contains 
 
 ```
 docs/
-├── README.md              # This file - documentation standards and guidelines
-├── adr/                   # Architecture Decision Records
-├── plan/                  # Project plans, roadmaps, and specifications
-└── report/                # Research reports, analysis, and findings
+├── index.md               # Documentation map (start here)
+├── design-docs/           # Architecture, specs, and design notes
+│   └── adr/               # Architecture Decision Records (ADRs)
+├── exec-plans/            # Execution plans and development log
+├── reports/               # Research reports, analysis, and findings
+├── references/            # Prompts and other reference material
+└── standards/             # Documentation standards and guidelines (this file)
 ```
 
 ## 📋 Documentation Standards
