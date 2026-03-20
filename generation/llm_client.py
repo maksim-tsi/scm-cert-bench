@@ -19,7 +19,10 @@ from collections import defaultdict
 
 from google import genai
 from google.genai import types as gemini_types
-from mistralai import Mistral
+try:
+    from mistralai import Mistral
+except ImportError:  # pragma: no cover
+    from mistralai.client import Mistral
 from groq import Groq
 
 # Configure logging
@@ -656,3 +659,89 @@ class MultiProviderLLMClient:
     def get_available_providers(self) -> List[LLMProvider]:
         """Get list of available (initialized) providers."""
         return list(self.providers.keys())
+
+
+class AgentRouterClient:
+    """Async client for AgentRouter's OpenAI-compatible API."""
+
+    def __init__(
+        self,
+        api_key: Optional[str] = None,
+        base_url: str = "https://agentrouter.org/v1",
+        model: Optional[str] = None,
+    ):
+        from dotenv import load_dotenv
+
+        load_dotenv()
+
+        self.api_key = api_key or os.getenv("AGENTROUTER_API_KEY")
+        if not self.api_key:
+            raise ValueError(
+                "AgentRouter API key not found. Set AGENTROUTER_API_KEY in .env "
+                "or pass api_key parameter."
+            )
+
+        self.base_url = base_url
+        self.model = model or os.getenv("AGENTROUTER_MODEL") or "deepseek-r1-0528"
+
+        from openai import AsyncOpenAI
+
+        default_headers: Dict[str, str] = {}
+        http_referer = os.getenv("AGENTROUTER_HTTP_REFERER") or os.getenv("HTTP_REFERER")
+        x_title = os.getenv("AGENTROUTER_X_TITLE") or os.getenv("X_TITLE")
+        if http_referer:
+            default_headers["HTTP-Referer"] = http_referer
+        if x_title:
+            default_headers["X-Title"] = x_title
+
+        self.client = AsyncOpenAI(
+            api_key=self.api_key,
+            base_url=self.base_url,
+            default_headers=default_headers or None,
+        )
+
+    async def generate_with_reasoning(
+        self, prompt: str, *, temperature: float | None = None, max_tokens: int | None = None
+    ) -> Dict[str, str]:
+        """
+        Generate a completion and extract both final content and reasoning trace.
+
+        Note: If temperature is None, the parameter is omitted (server default).
+        """
+        messages = [{"role": "user", "content": prompt}]
+
+        kwargs: Dict[str, Any] = {"model": self.model, "messages": messages}
+        if temperature is not None:
+            kwargs["temperature"] = temperature
+        if max_tokens is not None:
+            kwargs["max_tokens"] = max_tokens
+
+        response = await self.client.chat.completions.create(**kwargs)
+
+        if not getattr(response, "choices", None):
+            return {"content": "", "reasoning": ""}
+
+        message = response.choices[0].message
+
+        content = getattr(message, "content", "") or ""
+        if not isinstance(content, str):
+            content = str(content)
+
+        reasoning = getattr(message, "reasoning_content", None)
+        if not reasoning and hasattr(message, "model_dump"):
+            dumped = message.model_dump()
+            reasoning = dumped.get("reasoning_content")
+
+        if not reasoning:
+            import re
+
+            match = re.search(r"<think>(.*?)</think>", content, flags=re.DOTALL | re.IGNORECASE)
+            if match:
+                reasoning = (match.group(1) or "").strip()
+                content = (re.sub(r"<think>.*?</think>", "", content, flags=re.DOTALL | re.IGNORECASE)).strip()
+
+        reasoning = reasoning or ""
+        if not isinstance(reasoning, str):
+            reasoning = str(reasoning)
+
+        return {"content": content.strip(), "reasoning": reasoning.strip()}
