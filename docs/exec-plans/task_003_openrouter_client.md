@@ -48,11 +48,37 @@ Implement a clean, officially supported LLM gateway integration using **OpenRout
 ## 4. Execution Steps & Progress Tracker
 **@Assistant:** Update the checkboxes `[x]` below as you complete each step. Keep changes focused on OpenRouter.
 
-- [ ] **Step 1:** Add OpenRouter env vars to `.env.example` and verify `.env` config locally.
-- [ ] **Step 2:** Add `openai` dependency and install requirements.
-- [ ] **Step 3:** Implement `generation/openrouter_client.py`.
-- [ ] **Step 4:** Implement `scripts/test_openrouter_client.py`.
-- [ ] **Step 5:** Run the test script and paste console output below.
+- [x] **Step 1:** Add OpenRouter env vars to `.env.example` and verify `.env` config locally.
+- [x] **Step 2:** Add `openai` dependency and install requirements.
+- [x] **Step 3:** Implement `generation/openrouter_client.py`.
+- [x] **Step 4:** Implement `scripts/test_openrouter_client.py`.
+- [x] **Step 5:** Run the test script and paste console output below.
 
 ### Assistant Execution Log
 *(Assistant: Paste the console output from your test run here)*
+
+```text
+Run: 2026-03-21 00:36:20 EET
+Calling OpenRouter...
+✓ API call succeeded
+
+[REASONING TRACE]
+Okay, let's go step-by-step.  
+
+1. Start with 3 apples.  
+2. Give away 1 apple:  
+\( 3 - 1 = 2 \) apples left.  
+3. Buy a box containing twice what I have left:  
+Twice what's left is \( 2 \times 2 = 4 \) apples in the box.  
+4. Add the box to what I currently have:  
+\( 2 + 4 = 6 \) apples.  
+
+So, in total, I now have **6 apples**.
+
+[FINAL ANSWER]
+After starting with 3 apples and giving away 1, you have 2 apples left. Buying a box containing twice that amount means adding 4 apples (since 2 × 2 = 4). Adding those to your remaining 2 gives you a total of 6 apples.
+
+**Final answer: 6 apples**
+
+✓ Success: reasoning captured and final answer validated.
+```
