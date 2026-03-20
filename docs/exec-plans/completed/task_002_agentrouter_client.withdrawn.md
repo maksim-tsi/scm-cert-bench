@@ -1,4 +1,8 @@
-# TASK: Develop AgentRouter LLM Client with Reasoning Trace Support
+# TASK: Develop AgentRouter LLM Client with Reasoning Trace Support (WITHDRAWN)
+
+**Status:** Withdrawn (2026-03-21)
+
+**Reason:** AgentRouter repeatedly returned `UNAUTHENTICATED / unauthorized client detected` despite multiple client implementations (OpenAI SDK, raw `httpx`, HTTP/2, and multiple header profiles). Continuing would require ongoing adversarial WAF reverse-engineering, which is not a productive use of engineering time. Pivot to OpenRouter for programmatic access.
 
 ## 1. Objective
 We are migrating our LLM infrastructure to use `agentrouter.org` as a unified gateway, specifically targeting the **DeepSeek-R1** reasoning model. Your task is to implement an asynchronous Python client compatible with this endpoint and write a rigorous test to ensure we can capture both the final output and the model's internal reasoning traces.
