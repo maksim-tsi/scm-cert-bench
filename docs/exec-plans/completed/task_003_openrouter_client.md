@@ -1,5 +1,7 @@
 # TASK: Develop OpenRouter LLM Client with Reasoning Trace Support
 
+**Status:** Completed (2026-03-21)
+
 ## 1. Objective
 Implement a clean, officially supported LLM gateway integration using **OpenRouter** for DeepSeek-R1 reasoning, replacing the withdrawn AgentRouter effort. The client must return both the final answer and the reasoning trace (when available), with robust fallback extraction from `<think>...</think>` blocks.
 
