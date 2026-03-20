@@ -14,7 +14,6 @@ import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
-from mistralai import Mistral
 
 
 def parse_args() -> argparse.Namespace:
@@ -62,6 +61,16 @@ def main() -> int:
     """Run OCR workflow and save markdown output."""
     args = parse_args()
     load_dotenv()
+
+    try:
+        from mistralai.client import Mistral
+    except Exception:
+        try:
+            # Backward compatibility with older mistralai SDK versions.
+            from mistralai import Mistral  # type: ignore
+        except Exception as exc:
+            print(f"ERROR: Failed to import mistralai client: {exc}", file=sys.stderr)
+            return 1
 
     api_key = os.getenv("MISTRAL_API_KEY")
     if not api_key:

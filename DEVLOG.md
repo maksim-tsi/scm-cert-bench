@@ -4,7 +4,7 @@
 **Lead Developer**: Maksim Ilin  
 **Academic Collaborator**: Dmitry Pavlyuk  
 **Start Date**: October 2025  
-**Last Updated**: November 7, 2025
+**Last Updated**: March 20, 2026
 
 ---
 
@@ -51,6 +51,27 @@
 ---
 
 ## Development Timeline
+
+### March 2026 - Mistral OCR Script Hardening
+
+#### March 20: venv + CLI Standardization for OCR
+- ✅ Refactored `scripts/mistral_ocr.py` from Colab-style notebook export to a production-ready CLI script.
+- ✅ Added required parameters for OCR execution:
+  - `--file_id`
+  - `--file_name`
+  - `--output_path`
+- ✅ Aligned environment handling with repo standards:
+  - Loads credentials from `.env` using `python-dotenv`
+  - Validates `MISTRAL_API_KEY` and fails fast with clear error output
+- ✅ Added robust output handling:
+  - Creates parent directories for destination path automatically
+  - Writes UTF-8 markdown output and returns consistent exit codes
+- ✅ Resolved SDK compatibility issue for `mistralai` 2.x by using `from mistralai.client import Mistral` with backward-compatible fallback.
+- ✅ Repaired local project venv after stale interpreter symlink issue and reinstalled dependencies from `requirements.txt`.
+- ✅ Added script usage guidelines in new subdirectory documentation:
+  - `scripts/README.md` (prerequisites, command examples, validation checks, troubleshooting)
+
+**Outcome**: OCR workflow is now reproducible from project venv and parameter-driven for arbitrary document conversion.
 
 ### October 2025 - Foundation & Planning
 
