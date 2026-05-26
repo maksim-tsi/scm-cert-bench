@@ -1,0 +1,47 @@
+{
+  "template_id": "QMCO-001",
+  "name": "Transportation Mode Selection",
+  "category": "Quantitative Multi-Criteria Optimization",
+  "description": "Compare multiple transportation modes (rail, road, air, sea) based on cost, time, and other criteria",
+  "cognitive_skills": [
+    "Multi-criteria decision making",
+    "Cost calculation",
+    "Route optimization",
+    "Tool usage (Maps API, Python)"
+  ],
+  "parameters": {
+    "origin": {
+      "type": "location",
+      "format": "UN/LOCODE",
+      "example": "PLGDN"
+    },
+    "destination": {
+      "type": "location",
+      "format": "UN/LOCODE",
+      "example": "ESBCN"
+    },
+    "shipment_weight": {
+      "type": "number",
+      "unit": "tonnes",
+      "range": [5, 100]
+    },
+    "transportation_options": {
+      "type": "array",
+      "options": ["rail", "road", "air", "sea"]
+    }
+  },
+  "required_grounding_facts": [
+    "transportation_costs_per_mode",
+    "location_coordinates",
+    "route_connectivity"
+  ],
+  "requires_tools": ["python_interpreter", "maps_api"],
+  "question_template": "A shipment of {shipment_weight} tonnes must be moved from {origin} to {destination}. Calculate the most cost-effective transportation option among: {transportation_options}.",
+  "answer_format": "The most cost-effective option is {mode} with a total cost of {cost}.",
+  "reasoning_steps": [
+    "Extract location coordinates from knowledge base",
+    "Query Maps API for route distances",
+    "Calculate costs for each transportation mode",
+    "Compare options and select minimum cost"
+  ]
+}

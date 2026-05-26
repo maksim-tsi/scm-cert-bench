@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "c8516051-2030-434c-a1f1-ffdf118893de",
+    "entity_name": "Hutchison Ports ECT Euromax",
+    "attributes": {
+      "ID": "920e3497-a071-4fb7-b472-30b411b40a7f",
+      "Name": "Hutchison Ports ECT Euromax",
+      "URL": "ect.nl/en/terminals/hutchison-ports-ect-euromax",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-80",
+      "port_name": "19.65",
+      "shore_power_status": "Rail: Over 100 shuttle trains weekly connecting to major European economic centers, with a dedicated terminal featuring 6 tracks. Road: Direct access to the A15 motorway, large truck capacity, and 24/7 terminal operation for road hauliers. Barge: Daily connections to numerous destinations in the Netherlands, Germany, Belgium, France, and Switzerland, with over 400 inland vessels calling weekly.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "Navis/Gottwald"
+    }
+  },
+  {
+    "id": "c3bb4211-c28b-4c1d-bba2-b6388278530b",
+    "entity_name": "Port of Felixstowe",
+    "attributes": {
+      "ID": "56902fe7-9ec6-4ec7-b0ff-b7d653a104ad",
+      "Name": "Port of Felixstowe",
+      "URL": "portoffelixstowe.co.uk",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "40-50",
+      "port_name": "18.0",
+      "shore_power_status": "The Port of Felixstowe has extensive intermodal connections. Rail: It has 3 rail terminals, connecting to 15-16 inland destinations with 58-76 daily train movements. Road: Direct road connections to the UK's strategic road network, including the A14, facilitate access to major distribution hubs. Barge: Coastal feeder services are available to east coast and Scottish ports, with Ro/Ro services to Europe.",
+      "primary_digital_platform": "ISO 14001, ISO 5001, PERS, IEMA Acorn Scheme",
+      "ulcv_crane_outreach_rows": "GB",
+      "ulcv_ready_draft_meters": "OCEAN"
+    }
+  },
+  {
+    "id": "782b78ae-4c87-4ae3-9413-537f6fbd89cf",
+    "entity_name": "Taulov Container and Rail Terminal",
+    "attributes": {
+      "ID": "1f41865d-03eb-4b7d-b248-54388aa79096",
+      "Name": "Taulov Container and Rail Terminal",
+      "URL": "dk.dbcargo.com/rail-dk-en/services/intermodalterminals/taulov",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "15.0",
+      "shore_power_status": "Rail: 3 tracks (600m each) connect to the European network and offer a shuttle to the Port of Fredericia for maritime transport. Road: Located adjacent to a highway with 87 gates, facilitating efficient handling of trailers and containers. Barge: Not directly available at the terminal, but connected via shuttle to the Port of Fredericia.",
+      "primary_digital_platform": "ISO 14001, TÜV Süd certification - use of green electricity, DGNB Silver certified",
+      "ulcv_crane_outreach_rows": "DK",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "90ef43f1-2c7b-46b9-af5e-794c8fec76cb",
+    "entity_name": "Port of Hamburg Multimodal Container Terminals",
+    "attributes": {
+      "ID": "1875ac3f-319a-43c1-b6ec-c3db0561e2cf",
+      "Name": "Port of Hamburg Multimodal Container Terminals",
+      "URL": "hafen-hamburg.de/en/portofhamburg/terminals",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "50-70",
+      "port_name": "15.40",
+      "shore_power_status": "Rail: The Port of Hamburg features a 300 km track network handling around 200 freight trains daily, with over 2,000 weekly container train connections to Europe and beyond. Road: Excellent highway access via A7 and A1 connects the port to wider Europe. Trucks are utilized for last-mile logistics. Barge: The Elbe River and Elbe-Seiten Canal enable efficient inland waterway transport to Germany and the Czech Republic.",
+      "primary_digital_platform": "Climate-neutral",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "66abd482-9cf3-4689-8f6d-6e09f9de2b1f",
+    "entity_name": "Combi Terminal Twente B.V.",
+    "attributes": {
+      "ID": "abb6bda3-1f18-44f1-b4aa-22f936c32502",
+      "Name": "Combi Terminal Twente B.V.",
+      "URL": "ctt-twente.nl",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Not available connections (services extend to Eastern and Southern Europe via Rotterdam), Road: Not available connections (available at Hengelo and Rotterdam terminals), Barge: Not available connections (available at Hengelo and Rotterdam terminals, connecting to the Netherlands and German hinterland).",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "in-house system"
+    }
+  },
+  {
+    "id": "3b1b130f-719c-45f0-9f0c-1e5be3f1ca73",
+    "entity_name": "Port of Piraeus",
+    "attributes": {
+      "ID": "cef7ce6e-4893-4ae3-a0f4-ce45f9692927",
+      "Name": "Port of Piraeus",
+      "URL": "pct.com.gr",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "19.5",
+      "shore_power_status": "The Port of Piraeus provides extensive intermodal connections. Rail: Direct links to the national rail network, with dedicated weekly liner trains and block trains serving Central Europe and the Balkans, including Austria, Czech Republic, Poland, and Germany. Multiple trains dispatched daily. Road: Direct connection to the EU network, offering first/last mile trucking and linking to logistics and distribution hubs. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001, PERS (Port Environmental Review System), ECO PORT, Green Ports",
+      "ulcv_crane_outreach_rows": "GR",
+      "ulcv_ready_draft_meters": "HPCS"
+    }
+  },
+  {
+    "id": "8e67756c-8996-4595-ab33-ed4ec5cc6c3b",
+    "entity_name": "MSC PSA European Terminal (MPET)",
+    "attributes": {
+      "ID": "37b685d6-e95e-4edb-b991-c4d0bcb38537",
+      "Name": "MSC PSA European Terminal (MPET)",
+      "URL": "mpet.be/en/msc-psa-european-terminal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-85",
+      "port_name": "16.0",
+      "shore_power_status": "Rail: Handles an average of 8 trains daily, with numerous direct shuttle services to European countries. Road: Facilitates over 2,400 truck movements daily, connecting to an extensive network. Barge: Handles an average of 21 barges daily, connected to the pan-European inland waterway network.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "BE",
+      "ulcv_ready_draft_meters": "MPET Connect"
+    }
+  },
+  {
+    "id": "43479829-0159-449c-b913-effa34f94ba3",
+    "entity_name": "Port of Valencia",
+    "attributes": {
+      "ID": "d8b80cb4-673a-40da-8a15-7260e6fa4ea3",
+      "Name": "Port of Valencia",
+      "URL": "valenciaport.com/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "40",
+      "port_name": "18.0-20.0 meters",
+      "shore_power_status": "Rail: Numerous connections to inland logistics hubs like Madrid, Valladolid, Bilbao, and Zaragoza, and wider European networks, with 10 operators managing services and over 4,000 trains handled annually. Road: Extensive connections via the V-30 bypass and major motorways (A-7, V-21, V-31, A-38, A-3, A-23, A-35) linking to national and international road networks. Barge: Not available.",
+      "primary_digital_platform": "PERS (Port Environment Review System), ISO 14001, EMAS III, ISO 50001, Green Terminals",
+      "ulcv_crane_outreach_rows": "ES",
+      "ulcv_ready_draft_meters": "ValenciaportPCS"
+    }
+  },
+  {
+    "id": "eac940f5-6348-4bb9-a043-3219343673ba",
+    "entity_name": "Port of Bremen",
+    "attributes": {
+      "ID": "9db79c1e-cadb-4fcb-883b-4f822561b09e",
+      "Name": "Port of Bremen",
+      "URL": "bremenports.de/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "14.0-16.5 meters",
+      "shore_power_status": "The Port of Bremen, a multimodal container terminal in Europe, offers comprehensive intermodal connections. Rail transport is facilitated by direct links to the European rail network via stations like Bremen-Inlandshafen and Bremen-Stahlwerke, supported by an extensive terminal railway system connecting to the hinterland. Road connectivity is robust, featuring direct access to the federal motorway network via the A281 and A27. Additionally, the port is integrated with the European inland canal system through the Weser River, enabling efficient barge and inland waterway transport.",
+      "primary_digital_platform": "PERS, ISO 14001",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Bremen Harbour Telematics (BHT)"
+    }
+  },
+  {
+    "id": "cfbb2534-8a2d-443f-a462-b035b56353f7",
+    "entity_name": "Bettembourg-Dudelange Intermodal Terminal",
+    "attributes": {
+      "ID": "bde75e36-ae38-4732-98dc-59967b6f7c64",
+      "Name": "Bettembourg-Dudelange Intermodal Terminal",
+      "URL": "cfl-mm.lu/en-gb/solutions/infrastructure/terminal-intermodal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Extensive connectivity to numerous European destinations including Curtici (Romania) with 3 weekly rotations, Le Boulou (France) with 25 weekly connections (also as a rail motorway service with 3 daily round-trips), Lübeck (Germany), Antwerp (Belgium) with 3 weekly rotations, Rostock (Germany) with 3 weekly rotations, Lyon (France) with 6 weekly rotations, Trieste (Italy) with 9 weekly rotations, and Halkali (Turkey) with 2 weekly connections. Additional rail services link to Valenton (Paris, France), Champigneulles (Nancy, France), Poznań (Poland), Kiel (Germany), Sète (France), and Zeebrugge (Belgium). Road: The terminal is situated close to the highway network, ensuring efficient road access. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001, SuperDrecksKëscht Label",
+      "ulcv_crane_outreach_rows": "LU",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "25450e17-e0b1-4298-b432-16e9b5528e39",
+    "entity_name": "HHLA Container Terminal Tollerort",
+    "attributes": {
+      "ID": "cb9ac563-3fa1-4276-a390-9f30a7fe63ad",
+      "Name": "HHLA Container Terminal Tollerort",
+      "URL": "hafen-hamburg.de/en/address/hhla-container-terminal-tollerort-gmbh-7943",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-85",
+      "port_name": "15.1",
+      "shore_power_status": "Rail: 5 connections, supported by 5 railway tracks and a dedicated rail terminal capable of handling block trains, which facilitates extensive European rail services, including wagonload, shuttle, and block train operations. Road: Not available, as specific numbers of road connections or routes are not detailed in the provided information. Barge: Not available, as specific numbers of barge connections or routes are not detailed in the provided information.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "81bfff3d-25d7-49b8-aacf-c46150134b61",
+    "entity_name": "Rail Hub Milano",
+    "attributes": {
+      "ID": "93c822de-0f59-4ddb-b3fc-26481d886040",
+      "Name": "Rail Hub Milano",
+      "URL": "contshipitalia.com/en/group-company/rail-hub-milano",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-80",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Rail Hub Milano offers extensive rail connectivity, serving as a hub between maritime ports like Genoa, La Spezia, and Ravenna, and continental destinations including Rotterdam, Basel, Duisburg, Munich, and Vienna. It also connects to national hubs such as Padua and Bari, and newer routes to Maddaloni-Marcianise, the Port of Trieste, Moerdijk, and Rotterdam Botlek (linking to the UK). Road: First-mile and last-mile trucking services are available, facilitating road-to-rail transfers. Barge: Not available.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "IT",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "3f32225b-2a8f-4dfc-a239-1bbc0eaf3e99",
+    "entity_name": "HHLA Container Terminal Altenwerder",
+    "attributes": {
+      "ID": "9ab8e43a-db5f-4795-84b4-2ef26d53f5cd",
+      "Name": "HHLA Container Terminal Altenwerder",
+      "URL": "hhla.de/en/the-power-of-networks/automation/cta-hamburg-the-container-terminal-altenwerder",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "75-85",
+      "port_name": "16.7",
+      "shore_power_status": "Rail: The HHLA Container Terminal Altenwerder (CTA) features the Kombi-Transeuropa Terminal Hamburg (KTH), Europe's largest container rail terminal, with nine tracks, each 720 meters long, designed for full-length freight trains. The Port of Hamburg offers extensive rail connectivity with 1,891 connections. Barge: Inland waterway vessels are available as an intermodal connection. Road: Specific details regarding the number of road connections are not provided in the available information.",
+      "primary_digital_platform": "Climate-neutral company, certified by TÜV NORD",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "b91f3f29-b564-404f-970c-63cb12f1d63a",
+    "entity_name": "DP World London Gateway",
+    "attributes": {
+      "ID": "71122b45-747f-48f9-9725-4875436159fe",
+      "Name": "DP World London Gateway",
+      "URL": "dpworld.com/london-gateway",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-90",
+      "port_name": "17.0",
+      "shore_power_status": "DP World London Gateway provides the following intermodal connections: Rail: Over 70 weekly rail services are available, accommodating six trains simultaneously and trains up to 775m long, with international connections. Road: Direct dual-carriageway access to the A13 and proximity to the M25 motorway facilitates access to national road networks. Barge: Not available.",
+      "primary_digital_platform": "Planet Mark, ISO 14001",
+      "ulcv_crane_outreach_rows": "GB",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "6897e22d-2fd8-4522-adad-11bab278c47c",
+    "entity_name": "Duisburg Intermodal Terminal GmbH",
+    "attributes": {
+      "ID": "f5634192-99c4-485d-b7e3-4f401e87b3f5",
+      "Name": "Duisburg Intermodal Terminal GmbH",
+      "URL": "contargo.net/en/locations/terminals-a-k/duisburg",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "The Duisburg Intermodal Terminal (DIT) offers comprehensive intermodal connections. It features Rail: 6 tracks, providing extensive connections to numerous European destinations including Rotterdam, Antwerp, Wilhelmshaven, Austria, Bulgaria, China, Italy, Poland, the Czech Republic, and Hungary, with multiple weekly shuttles to key ports. The terminal is equipped with Barge: 2 berths, facilitating regular barge services with 3-5 weekly connections to Rotterdam and Antwerp. As a trimodal facility, it also supports Road connections, connecting seamlessly with the highway network.",
+      "primary_digital_platform": "ISO 14001, DIN EN 16258, EcoVadis rating",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "In-house system"
+    }
+  },
+  {
+    "id": "cf6aff1c-4d11-4d6b-ad13-63d27128d393",
+    "entity_name": "JadeWeserPort Multimodal Transport Terminal",
+    "attributes": {
+      "ID": "55e13d06-15a1-40f8-bf03-fd1d225f8ca0",
+      "Name": "JadeWeserPort Multimodal Transport Terminal",
+      "URL": "jadeweserport.de/en/ship-rail/multimodal-transport-terminal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "16.5",
+      "shore_power_status": "Rail: Nearly 30 railway companies and seaport hinterland operators provide extensive connections to major economic centers across Germany, Austria, Switzerland, and Italy, utilizing a six-track intermodal terminal and 16 formation sidings. Road: Optimal connectivity is ensured via direct, traffic-light-free access to the A29 motorway, which links to the A1, A28, and A30 motorways, providing efficient access to key economic regions. Barge: Not available.",
+      "primary_digital_platform": "PERS (Port Environmental Review System)",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "db7839c5-6708-418b-9aba-f18f89d05a55",
+    "entity_name": "Port of Rotterdam",
+    "attributes": {
+      "ID": "df33947d-fee8-455f-a415-76f4d5a25555",
+      "Name": "Port of Rotterdam",
+      "URL": "portofrotterdam.com/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-90",
+      "port_name": "22.55",
+      "shore_power_status": "Rail: Over 400 international container rail services weekly, plus daily block trains for bulk cargo. Direct connections to European destinations, including the Betuwe Route. Road: Primarily for short distances and last-mile delivery, connecting to national/European networks via A15. Many journeys stay within the Rotterdam region or Netherlands. Barge: Extensive network via Maas and Rhine rivers to major European centres (NL, DE, BE, FR, CH, AT), extending to Black Sea via Main/Danube. Handles ~50% of cargo between Rotterdam and Europe.",
+      "primary_digital_platform": "PERS",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "Port Community System",
+      "report_ulcv.ulcv_readiness_metrics": {
+        "max_accessible_draught": "Up to 22.55 meters inbound, with tidal dependency for vessels with draughts exceeding 17.40 meters. The maximum departure draught is 21.50 meters. This represents the deepest nautical access in the Hamburg-Le Havre range.",
+        "ulcv_berth_capability": "The port features two primary, highly automated ULCV-ready terminals on Maasvlakte 2: APM Terminals Maasvlakte II (APMT-MV2) and Rotterdam World Gateway (RWG). Both have quay walls with a water depth of 20 meters. Additionally, the ECT Delta Terminal is being upgraded with new cranes to handle 24,000+ TEU vessels, and the Prinses Amaliahaven expansion has added 1,825 meters of deep-sea quay walls, further boosting ULCV capacity.",
+        "crane_outreach": "The port's most advanced terminals are equipped with cranes capable of handling the largest vessels currently in service. Specifically, Rotterdam World Gateway (RWG) has cranes with a 26-row reach, while APM Terminals Maasvlakte II (APMT-MV2) and the newly upgraded ECT Delta terminal have cranes with a 25-row reach.",
+        "ulcv_call_volume": "In the first half of 2025, the port handled over 100 ships with call sizes exceeding 12,000 TEU, indicating a very high and consistent volume of ULCV traffic.",
+        "key_advantage": "Unmatched nautical access with the deepest available draught in the Hamburg-Le Havre range, combined with highly automated and dedicated ULCV terminals on Maasvlakte 2 that are specifically designed for high efficiency and large-scale operations.",
+        "key_constraint": "As of H1 2025, the port is experiencing significant operational pressure due to its success. This includes land-side congestion, long container dwell times (exceeding 9 days in March 2025), and vessel delays of 48-72 hours, which challenge its ability to efficiently process the high volume of ULCV traffic it attracts."
+      },
+      "report_ulcv.rotterdam_blocks": {
+        "rotterdam_infrastructure_developments": {
+          "project_name": "APM Terminals Maasvlakte II (MVII) Expansion",
+          "location": "APM Terminals Maasvlakte II, Port of Rotterdam",
+          "scope_summary": "A major expansion project to double the terminal's capacity, adding 51 hectares of terminal land and 1,000 meters of deep-sea quay. The project includes a fully electrified, sustainable infrastructure with the latest generation of Automatic Terminal Trucks and emission-free Automated Guided Vehicles (AGVs).",
+          "timeline": "The project officially started on February 24, 2025, with the first phase expected to be completed by the end of 2026. Shore power is planned for implementation from 2028.",
+          "investment_value": "Over €1 billion (as part of an agreement between the Port of Rotterdam Authority and APM Terminals).",
+          "status": "Underway"
+        },
+        "rotterdam_iso_standards_landscape": {
+          "entity_name": "Port of Rotterdam Authority (Havenbedrijf Rotterdam N.V.)",
+          "entity_type": "Port Authority",
+          "standard": "ISO 55001 (Asset Management System)",
+          "status": "Certified",
+          "scope_and_details": "The certification covers the asset management process for the development and maintenance of the port's physical assets, including customer sites and public infrastructure such as quay walls, jetties, roads, and patrol vessels. The Port of Rotterdam was the first port authority to achieve this certification, which is externally audited by DNV-GL. The certification ensures continuous improvement through the Plan-Do-Check-Act cycle."
+        },
+        "rotterdam_decarbonization_initiatives": "The Port of Rotterdam is executing an aggressive and multi-faceted decarbonization strategy, positioning itself as a leader in sustainable port operations. A cornerstone of this strategy is the large-scale rollout of shore power (Onshore Power Supply - OPS), facilitated by the 'Rotterdam Shore Power (RSP)' joint venture between the Port Authority and energy company Eneco. This initiative has secured commitments from all major ULCV terminals: APM Terminals Maasvlakte II (APMT MVII) will be equipped with shore power from 2028, Hutchinson Ports ECT has signed an agreement for its terminals to be operational by 2030, and Rotterdam World Gateway (RWG) has secured €25 million in funding for its own installation. This is complemented by the comprehensive electrification of terminal equipment. The port's most advanced terminals, RWG and APMT MVII, already operate on a CO2-neutral basis (Scope 1 & 2) using fully electric fleets of Automated Guided Vehicles (AGVs) and energy-regenerating cranes, all powered by 100% renewable electricity. Furthermore, Rotterdam is a pioneer in preparing for the next generation of fuels. It achieved a major milestone on April 12, 2025, with a successful ship-to-ship ammonia bunkering pilot at APMT MVII, and has demonstrated its readiness to handle methanol-powered ULCVs, as shown during the naming ceremony for a Maersk dual-fuel vessel in March 2025.",
+        "rotterdam_digitalization_and_optimization": "The Port of Rotterdam leverages an advanced, dual-platform digital strategy to optimize vessel calls and enhance supply chain efficiency. The foundation of this strategy is Portbase, the neutral, non-profit Port Community System (PCS) for all Dutch ports, which provides over 40 digital services to connect the entire logistics community. It serves as a single window for all cargo-related information, from pre-reporting vessels and customs declarations to the secure, digital release of containers via its 'Certified Pick up' service, integrating directly with terminal operating systems. Complementing this is PortXchange Synchronizer, a specialized Port Call Optimization platform designed to enable Just-in-Time (JIT) arrivals. PortXchange provides a shared, real-time platform for shipping lines, terminals, and nautical service providers to exchange standardized information, allowing vessels to adjust their speed based on actual berth availability. This approach has yielded measurable results: a pilot of PortXchange demonstrated a 20% reduction in vessel waiting times. Furthermore, research has shown that implementing JIT arrivals in the final 12 hours of a voyage can reduce a container ship's fuel consumption and CO2 emissions by over 4%. This digital ecosystem is continuously enhanced, for example, with the 2024 launch of a geofence system that provides more precise arrival notifications to further optimize terminal planning."
+      }
+    }
+  },
+  {
+    "id": "461063da-ca1a-4f95-bd2b-44f36caccd45",
+    "entity_name": "CMP Combi Terminal, Norra Hamnen, Malmö",
+    "attributes": {
+      "ID": "0174814c-e029-4609-a96e-0e522daeb03e",
+      "Name": "CMP Combi Terminal, Norra Hamnen, Malmö",
+      "URL": "cmport.com/services/rail",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "The CMP Combi Terminal at Norra Hamnen, Malmö, offers comprehensive intermodal connections. It features two separate 850-meter rail track systems, facilitating efficient loading and unloading, and is integrated into the European rail network. The terminal benefits from well-developed road infrastructure and loading ramps for seamless transfer of goods between road, sea, and rail. Additionally, excellent sea connections are available, including ferry services linking to the European continent, and CMP operates barges for container transport, indicating barge connectivity.",
+      "primary_digital_platform": "ISO 14001, EcoPorts",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "PIC Terminal Operating System"
+    }
+  },
+  {
+    "id": "7bd77f92-2943-49f5-94a0-82b67196d1e1",
+    "entity_name": "Jönköpings Kombiterminal",
+    "attributes": {
+      "ID": "05996ddd-ad4e-429d-87b2-2473da51070c",
+      "Name": "Jönköpings Kombiterminal",
+      "URL": "kombiterminalen.se",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "The exact number of intermodal connections is not specified. Jönköpings Kombiterminal is a multimodal terminal with significant rail connections, handling transshipment from north and south via railway. It is strategically located near the E4 highway, facilitating seamless integration with road transport. The terminal operates multiple weekly train loops, connecting to major hubs like the Port of Gothenburg. Barge connections are not mentioned in the available information.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "Hogia Terminal System"
+    }
+  },
+  {
+    "id": "dcbf1574-d9f8-400a-a9cd-4056eae40564",
+    "entity_name": "Kaunas Intermodal Terminal",
+    "attributes": {
+      "ID": "5b4bc0e5-9280-46c2-8bc0-d0d87e7aa916",
+      "Name": "Kaunas Intermodal Terminal",
+      "URL": "ltginfra.lt/en/services/terminal-management-and-development/terminals/kaunas",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Connected to both 1435mm (European standard) and 1520mm (Russian) gauges, integrated with Rail Baltica. Features four loading tracks totaling 1360m, facilitating connections to Western and Eastern European markets. Road: Direct access to main state roads A1 and A6, and proximity to the Via Baltica A5 motorway. Barge: Not available.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "LT",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "d891c68d-14dd-4a98-9ce5-adcf66ef4726",
+    "entity_name": "APM Terminals Rotterdam",
+    "attributes": {
+      "ID": "939a8bbf-e57d-41de-98a9-efb17da8babf",
+      "Name": "APM Terminals Rotterdam",
+      "URL": "apmterminals.com/service-locator",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-90",
+      "port_name": "19.50",
+      "shore_power_status": "APM Terminals Rotterdam (Maasvlakte II) offers extensive intermodal connections: Rail: Open Access Rail Terminal with 4 tracks and 2 cranes, connected to the Betuweroute, facilitating approximately 16 maritime and 30 continental train departures weekly. Barge: 500 meters of quay with 3 cranes, supporting a daily fixed-time service via the Rhine and Maas rivers. Road: Available for hinterland distribution.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "fc8ba753-5819-4264-b645-3a7ff3b80c91",
+    "entity_name": "Vänerterminalen",
+    "attributes": {
+      "ID": "0d213db8-0507-4583-9f48-62facf0ce59d",
+      "Name": "Vänerterminalen",
+      "URL": "vanerhamn.se/en/vanerterminalen",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Vänerterminalen offers robust intermodal connectivity. Rail: Direct tracks into the terminal for covered loading/unloading. Road: Excellent connections with 24/7 access. Barge: Ship berths on Lake Vänern facilitate transfers to vessels and waterway network connections.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "393626a8-4b3a-418e-ad88-04339e784508",
+    "entity_name": "Helsingborgs hamn Combi terminal",
+    "attributes": {
+      "ID": "e1b212a4-ef20-43b6-8d85-af80c619fd3b",
+      "Name": "Helsingborgs hamn Combi terminal",
+      "URL": "port.helsingborg.se/en/land-services/kombiterminal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "12.3",
+      "shore_power_status": "The Helsingborgs hamn Combi terminal offers: Rail: 19 departures per week via five regular shuttles operated by Dania Connect, connecting to key Swedish logistics hubs like Jönköping and Älmhult, and reaching almost any destination in Sweden within 24 hours. Road: Available connections for handling containers, swap bodies, and semi-trailers, supported by a central gate for land services. Barge: Not available, as no barge or inland waterway connections are mentioned in the provided information.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "39dd04ec-1556-4cf8-b52b-7e567aefe38c",
+    "entity_name": "Arken Kombiterminal",
+    "attributes": {
+      "ID": "159035e8-ef3d-4e85-807f-dd1ee5098313",
+      "Name": "Arken Kombiterminal",
+      "URL": "portofgothenburg.com/maritime/terminals/arken",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "19.05",
+      "shore_power_status": "Rail: 7 connections, with a total length of 3,360 meters. Road: Integrated infrastructure for truck transshipment. Barge: Specific details not provided, but likely integrated within the broader Port of Gothenburg infrastructure.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "2572a8c3-557e-4abf-8d44-05ff38a5acd0",
+    "entity_name": "Rhine Europe Terminals",
+    "attributes": {
+      "ID": "4489747b-cf3e-4290-9926-9f1d5b86b95f",
+      "Name": "Rhine Europe Terminals",
+      "URL": "rhine-europe-terminals.com",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rhine Europe Terminals (RET) operates three trimodal terminals in Strasbourg (North and South) and Lauterbourg. Rail: Multiple rail lines and extensive track infrastructure across three terminals, with direct links to major European destinations and seaports. Lauterbourg has two 400m lines, North has over 3,700m on six lines, and South has 1,420m on four lines. Road: Direct access via the A35 motorway connects all terminals to the road network. Barge: 24/7 river access is available at all terminals, facilitating connections to major European seaports.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "FR",
+      "ulcv_ready_draft_meters": "Integrated IT system"
+    }
+  },
+  {
+    "id": "53725d10-2ca8-41af-8423-0503178e8900",
+    "entity_name": "RET Strasbourg Terminal Nord",
+    "attributes": {
+      "ID": "efba07a8-2627-4459-a934-06e9b3d57048",
+      "Name": "RET Strasbourg Terminal Nord",
+      "URL": "rhine-europe-terminals.com/fr/terminaux/strasbourg-terminal-conteneurs-nord.html",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "The RET Strasbourg Terminal Nord provides extensive intermodal connectivity. It features direct inland waterway (barge) connections to Rotterdam, Antwerp, and Zeebrugge, with specific frequencies of 2x per week to Rotterdam and Antwerp, and a total of 12 barges per week. For rail transport, the terminal is equipped with six railway tracks and offers regular rail links to Rotterdam (2x per week) and Antwerp (5x per week), as well as to other key destinations like Le Havre, Lyon, and Marseille-Fos. RET operates 17 trains weekly, and the Port of Strasbourg has daily shuttles. Road access is facilitated by easy connections to the French and German motorway networks.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "FR",
+      "ulcv_ready_draft_meters": "ETIS"
+    }
+  },
+  {
+    "id": "79ac7410-195f-4368-ba22-1208f2db63bc",
+    "entity_name": "TX Logistik Combi Terminal Padborg",
+    "attributes": {
+      "ID": "b48e32d6-272f-48c4-a79a-d6fd032415c3",
+      "Name": "TX Logistik Combi Terminal Padborg",
+      "URL": "txlogistik.eu/en/network/denmark/padborg",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "22",
+      "shore_power_status": "Rail: Multiple weekly connections to key European destinations including Verona (Italy), Oslo (Norway), Rotterdam (Netherlands), Stockholm Norvik (Sweden), Malmö (Sweden), and Duisburg (Germany), with TX Logistik's network supporting broader Germany-Italy and East-West traffic. Road: Available for first and last-mile collection and distribution as the terminal is bi-modal (Rail-Road). Barge: Not available.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "DK",
+      "ulcv_ready_draft_meters": "TXCARGOSTARonline system"
+    }
+  },
+  {
+    "id": "8250f51f-c99c-4eed-b678-fae9b84e63d9",
+    "entity_name": "Rostock Trimodal GmbH",
+    "attributes": {
+      "ID": "1ba4bc1a-b820-4758-8bf6-d9338b193b03",
+      "Name": "Rostock Trimodal GmbH",
+      "URL": "euroports.de/en/terminals/rostock-trimodal-gmbh",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "48",
+      "shore_power_status": "Rostock Trimodal GmbH offers extensive intermodal connections. Rail: Approximately 50 weekly train connections to European destinations, including Italy, Czech Republic, Romania, Slovakia, Luxembourg, and Germany, with links to France and Spain. The terminal has a 6-track system for block trains up to 720 meters. Road: Direct access to the A19 and A20 motorways connects to the German and European road network. Barge: Not explicitly detailed.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "d83a1190-4501-48c4-b2ed-3d1fab3f9706",
+    "entity_name": "Hutchison Ports Venlo",
+    "attributes": {
+      "ID": "86a5b7ff-2bb2-4ba1-a164-0e738dec8eba",
+      "Name": "Hutchison Ports Venlo",
+      "URL": "hutchisonportsvenlo.nl/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "50-70",
+      "port_name": "Unknown",
+      "shore_power_status": "Hutchison Ports Venlo offers intermodal connections: Rail: 20 weekly connections to the Port of Rotterdam. Road: Not available (truck transport is a modality). Barge: 5 weekly connections (3 to Rotterdam, 2 to Antwerp). These services are part of the Hutchison Ports Europe Intermodal network, linking major ports with inland European destinations.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "In-house system"
+    }
+  },
+  {
+    "id": "77016cb1-580b-4a24-8411-bb81bbf410b6",
+    "entity_name": "Kouvola RRT",
+    "attributes": {
+      "ID": "75d7b1d9-07f9-4e8c-a259-141a9b2a4a4b",
+      "Name": "Kouvola RRT",
+      "URL": "rrtkouvola.fi/en/home",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Kouvola RRT offers extensive intermodal connections. It is a key rail and road terminal, being the sole Finnish member of the TEN-T Core Network. It features multiple rail connections in all directions, with kilometre-long tracks, including 1.5 km at RRT West and 2 km at RRT East, capable of handling trains up to 1,100 meters long. The terminal also provides road network connections in six directions, making it a central hub for freight traffic. Barge connections are not available.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "FI",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "e4a15a45-07e3-48fe-be56-f98f0d5f1950",
+    "entity_name": "Europe Container Terminals (ECT)",
+    "attributes": {
+      "ID": "b1e4344c-f0d2-477d-8235-a63994c1b558",
+      "Name": "Europe Container Terminals (ECT)",
+      "URL": "ect.nl",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "75",
+      "port_name": "17.5",
+      "shore_power_status": "Europe Container Terminals (ECT) provides comprehensive intermodal connectivity. Rail services include over 100 shuttle trains weekly, linking to major European economic centers. Road transport benefits from direct access to the European motorway network, enabling transport to a large part of Europe within 24 hours, with terminals operating 24/7 for trucks. Barge services are extensive, providing daily connections to numerous destinations across the Netherlands, Germany, Belgium, France, and Switzerland, with over 400 inland vessels calling weekly at its terminals.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "MyTerminal"
+    }
+  },
+  {
+    "id": "196cd43a-7117-4219-bc2e-92af3b9931ac",
+    "entity_name": "HHLA TK Estonia",
+    "attributes": {
+      "ID": "8a9e5075-d1b5-457a-9743-e45d7c9c6bbf",
+      "Name": "HHLA TK Estonia",
+      "URL": "hhla-tk.ee/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "21",
+      "shore_power_status": "HHLA TK Estonia features six rail tracks supporting both 1520 mm and the planned 1435 mm (Rail Baltica) gauges, with capacity for full block trains. The terminal handles up to six block trains daily, including daily services to Russia and South Estonia, and offers 24/7 departure availability. Road connectivity is robust, ensuring efficient truck turnaround times within 30 minutes and serving as a key point for multimodal ferry-rail-truck services. Barge connections are not explicitly detailed as a primary intermodal service for cargo in the provided information.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "EE",
+      "ulcv_ready_draft_meters": "in-house system"
+    }
+  },
+  {
+    "id": "8ca1d21a-dc65-4e5b-9ef9-33e6f1f44277",
+    "entity_name": "Euroterminal Sławków",
+    "attributes": {
+      "ID": "15d279d3-dc48-48af-94b3-1b42a64a8527",
+      "Name": "Euroterminal Sławków",
+      "URL": "euterminal.pl/en/about",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Direct connection via broad gauge LHS line (1520 mm) to Ukraine, Central Asia, and the Far East, integrated with European standard gauge (1435 mm) lines, including access to AGTC Agreement lines (CE30, CE65) and TEN-T corridors (E30, E65). It also has regular intermodal connections with Polish Baltic Ports, Italy, and Germany. Road: Excellent access via major routes including the A1, A4, E40, S1 expressway, and DK94 national road. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001:2015",
+      "ulcv_crane_outreach_rows": "PL",
+      "ulcv_ready_draft_meters": "TOS KONTI"
+    }
+  },
+  {
+    "id": "caf0287b-492d-46c3-bd67-9ddd95195a8e",
+    "entity_name": "Contargo GmbH & Co. KG",
+    "attributes": {
+      "ID": "4622e7bb-d948-4047-a66b-e8689a012eb0",
+      "Name": "Contargo GmbH & Co. KG",
+      "URL": "contargo.net/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "75-90",
+      "port_name": "Unknown",
+      "shore_power_status": "Contargo GmbH & Co. KG offers comprehensive intermodal connections: Rail services include multiple intermodal train connections with national and international routes, operating 62 trains weekly. Road transport is facilitated by a fleet of trucks and e-trucks, providing Europe-wide direct trucking services. Barge transport is supported by four inland shipping lines and Contargo's own barge transport lines, which connect inland terminals with major sea ports.",
+      "primary_digital_platform": "ISO 14001, DIN EN 16258, EcoVadis rating",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "COLA"
+    }
+  },
+  {
+    "id": "55dfa46a-6632-40db-924b-ce835dd24ef5",
+    "entity_name": "Hutchison Ports Belgium (TCT)",
+    "attributes": {
+      "ID": "e3e3f2fd-3de4-40ab-89c6-49acfcd15402",
+      "Name": "Hutchison Ports Belgium (TCT)",
+      "URL": "hutchisonportsbelgium.be/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-90",
+      "port_name": "9.0",
+      "shore_power_status": "Rail: Over 20 weekly connections to southern Germany and Venlo. Road: Services available. Barge: Daily connections to Antwerp (2 per day) and weekly connections to Rotterdam (2 per week), linking to the European hinterland.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "BE",
+      "ulcv_ready_draft_meters": "Customer Portal"
+    }
+  },
+  {
+    "id": "a7b1f1dc-165f-4c0a-b064-67d325093eed",
+    "entity_name": "Le Havre Multimodal Terminal",
+    "attributes": {
+      "ID": "5b917ccf-311a-4ea2-baba-ed1845c2dbd1",
+      "Name": "Le Havre Multimodal Terminal",
+      "URL": "haropaport.com/en/le-havre-multimodal-terminal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-90",
+      "port_name": "17.0",
+      "shore_power_status": "Rail: Features 10 rail lines and 4 combined transport operators connecting to major French cities, supported by 3 railway operators and approximately 60 weekly connections. Road: Direct access is available via the A29 and A131/A28 motorways with weekday services. Barge: Includes 2 river berths and 2 gantries, with 8 river operators providing services along the Seine Axis to destinations like Paris and Rouen.",
+      "primary_digital_platform": "ISO 14001, PERS",
+      "ulcv_crane_outreach_rows": "FR",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "b013fc40-98bd-4d0a-a5c3-981446894dfc",
+    "entity_name": "APM Terminals Maasvlakte II",
+    "attributes": {
+      "ID": "4ef8ef58-5553-4d35-9d57-9e71d22e8c72",
+      "Name": "APM Terminals Maasvlakte II",
+      "URL": "apmterminals.com/en/maasvlakte",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-100",
+      "port_name": "20.0",
+      "shore_power_status": "Rail: The terminal is directly connected to the Betuweroute, linking Rotterdam to Germany, featuring 4 tracks (800m total) and 2 rail cranes, with expansion to add three new 750m tracks. Barge: A dedicated barge crane area and a 500m automated barge berth support services like the 'Cool Port' barge service, connecting Rotterdam to inland destinations such as Venlo. Road: The terminal utilizes electric automated terminal trucks, and trucks account for approximately 40% of its modal split, indicating strong road connectivity for hinterland transport.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "084a330f-7803-4d4f-9f23-d601671c8501",
+    "entity_name": "CLIP Container Terminal Swarzędz",
+    "attributes": {
+      "ID": "7f16efe7-bdb1-4f9d-8376-f156d05307bf",
+      "Name": "CLIP Container Terminal Swarzędz",
+      "URL": "clip-group.com/en/intermodal-terminal",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "15",
+      "shore_power_status": "The CLIP Container Terminal Swarzędz features: Rail: Extensive rail services with key routes to Duisburg (6x weekly, bi-directional, containers/semi-trailers) and Barcelona (2x weekly, bi-directional, containers/semi-trailers). Also, 4x weekly rail services to Rotterdam for trailers, plus connections across Poland and Western Europe, as part of the New Silkroad and TEN T corridors. Road: Available. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001:2015, Certificate of guarantee of origin for electricity generated entirely from renewable energy sources",
+      "ulcv_crane_outreach_rows": "PL",
+      "ulcv_ready_draft_meters": "dedicated IT system"
+    }
+  },
+  {
+    "id": "01fa251c-fd3d-4443-8c8e-ed5a337090c4",
+    "entity_name": "Port of Hamburg",
+    "attributes": {
+      "ID": "eae638ee-2d7f-460f-808e-86bbcaf6227b",
+      "Name": "Port of Hamburg",
+      "URL": "hafen-hamburg.de/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-90",
+      "port_name": "16.10",
+      "shore_power_status": "Rail: Approximately 200-210 freight trains operate daily on about 290-300 km of tracks, served by over 160 rail companies, offering 1,891 connections throughout Europe and handling 45.6 million tons annually. Road: The port manages 130 km of road network with daily traffic of up to 33,000 vehicles, supported by IT traffic management systems like DIVA. Barge: Hamburg is a key hub for inland waterway shipping with daily services on the Elbe and canals connecting to various destinations, handling around 130,000 TEU annually via waterways.",
+      "primary_digital_platform": "ISO 14001, EcoProfit standard, Climate-neutral certification, EfbV Certificate, WHG Certificate",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Port Community System"
+    }
+  },
+  {
+    "id": "095a211a-3c99-4e6b-a6ef-3da274121757",
+    "entity_name": "Hutchison Ports ECT Delta",
+    "attributes": {
+      "ID": "7cf0e39a-45bf-4e31-b77b-aa54f71f154f",
+      "Name": "Hutchison Ports ECT Delta",
+      "URL": "ect.nl/en/terminals/hutchison-ports-ect-delta",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-80",
+      "port_name": "17.5",
+      "shore_power_status": "Hutchison Ports ECT Delta offers extensive intermodal connections. Rail: Three terminals with 16 tracks, facilitating over 100 weekly shuttle trains. Road: Direct access to the A15 motorway, large truck capacity, and 24/7 terminal operation. Barge: Daily connections to various countries, with over 400 inland vessels calling weekly.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "MyTerminal"
+    }
+  },
+  {
+    "id": "21354efb-b942-4535-8303-e424406a6948",
+    "entity_name": "Rotterdam World Gateway",
+    "attributes": {
+      "ID": "d18d27b3-2d17-4f23-a72b-b8fc66fbe76a",
+      "Name": "Rotterdam World Gateway",
+      "URL": "rwg.nl/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-100",
+      "port_name": "26",
+      "shore_power_status": "Rail: 38 intermodal destinations and 182 weekly services, with direct connections to the European rail network. Road: 125 lorry handling positions and automated handling with a Truck Appointment System. Barge: 550 metres of quay for barges and feeders serving a vast network of European destinations.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "NL",
+      "ulcv_ready_draft_meters": "E-Services portal"
+    }
+  },
+  {
+    "id": "720397f4-e5aa-4e1c-8d8f-be3f74c912d8",
+    "entity_name": "Container-Terminal Bremerhaven",
+    "attributes": {
+      "ID": "75bdc15f-47d7-4937-8dd3-2afe3d3cfcd4",
+      "Name": "Container-Terminal Bremerhaven",
+      "URL": "www1.eurogate.de/en/Terminals/Bremerhaven/EUROGATE-Container-Terminal-Bremerhaven",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "70-80",
+      "port_name": "14.5",
+      "shore_power_status": "Rail: Extensive rail network with 32 weekly connections offered by EGIM to key inland terminals in Germany and Budapest. The new Rail Gate Bremerhaven facility enhances capacity with six transhipment tracks. Additional services connect Bremerhaven to the Czech Republic and other European regions. Road: Direct access to major European highways and excellent hinterland connectivity. Barge: Not available.",
+      "primary_digital_platform": "PERS, ISO 14001",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "Navis N4"
+    }
+  },
+  {
+    "id": "45ae0d2c-ab8c-4792-b777-6da3ecf3016b",
+    "entity_name": "Duisburger Hafen AG",
+    "attributes": {
+      "ID": "b9fd335c-ca15-490d-85a2-6e3cc931fefc",
+      "Name": "Duisburger Hafen AG",
+      "URL": "duisport.de/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Over 400 intermodal train connections weekly to 100 destinations across Europe and Asia, processing approximately 25,000 trains annually. It is recognized as Europe's number one rail hub. Road: Direct access to major international highway axes including the A2, A3, A40, A57, and A59. Barge: Situated on the Rhine, Europe's most important waterway, facilitating extensive maritime hinterland traffic and continental/intercontinental connections, handling over 20,000 ships annually.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "ATOSS Logistics Solution"
+    }
+  },
+  {
+    "id": "5850a6f0-33b6-427e-80c3-008aef95b13a",
+    "entity_name": "Port of Antwerp-Bruges",
+    "attributes": {
+      "ID": "4ebd36df-4f22-4a58-aecb-45eeaf969bd5",
+      "Name": "Port of Antwerp-Bruges",
+      "URL": "portofantwerpbruges.com/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "75-95",
+      "port_name": "16.77",
+      "shore_power_status": "Rail: Extensive rail network with over 1,000 km of lines in Antwerp and 135 km in Zeebrugge, offering rapid connections to major European rail corridors and new routes to Switzerland, Germany, and China. Road: Direct highway access and a central European location provide excellent reach to economic centers, supported by infrastructure like charging hubs for heavy-duty vehicles. Barge: Excellent connectivity to the extensive European barge network, including the 1,500 km Belgian waterway system and pan-European rivers/canals, making inland navigation a primary transport mode.",
+      "primary_digital_platform": "ISO 14001, ISO 50001",
+      "ulcv_crane_outreach_rows": "BE",
+      "ulcv_ready_draft_meters": "APICS"
+    }
+  },
+  {
+    "id": "dbf4c23c-f173-46f4-9fe7-56003b4845a3",
+    "entity_name": "Katrineholm Rail Point AB",
+    "attributes": {
+      "ID": "ed55160e-16a8-4158-8d23-d3b25120a936",
+      "Name": "Katrineholm Rail Point AB",
+      "URL": "katrineholmrailpoint.eu",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: 36 locations served, with direct shuttles to the Port of Gothenburg, utilizing four tracks for trains up to 750 meters. Road: Supports truck trailers and containers, benefiting from strategic location and excellent road access to major cities and population centers. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "beee83b0-4771-44db-9682-be30d4a15202",
+    "entity_name": "Hallands Hamnar - Combined terminal",
+    "attributes": {
+      "ID": "c5e947f6-014f-420c-b255-858ed786ba3d",
+      "Name": "Hallands Hamnar - Combined terminal",
+      "URL": "hallandshamnar.se/english/hallands-hamnar/our-services/land-transport/combined-terminal.html",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "Rail: Two tracks connected to the regional railway network and Halmstad's full-length railway yard, with daily shuttle train services to inland terminals in the Nordic region and Europe. Road: Direct connections to Europe's road networks and major European and national roads, facilitating easy access across Sweden and Northern Europe. Barge: Not available.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "SE",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "8b3cdbc6-45bc-43a2-9e2c-d41a6f79c7ba",
+    "entity_name": "PSCCT, Perpignan Saint-Charles conteneur terminal",
+    "attributes": {
+      "ID": "a95fe145-d413-4b01-8a32-d1237b049776",
+      "Name": "PSCCT, Perpignan Saint-Charles conteneur terminal",
+      "URL": "pscct.com",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "Unknown",
+      "port_name": "Unknown",
+      "shore_power_status": "PSCCT features robust intermodal connections, including multiple direct and indirect rail services to key European cities like Antwerp, Cologne, Dourges, Paris, Zeebruges, Calais, and Rotterdam, as well as Barcelona. The terminal handles containers, swap bodies, and P400 trailers. It provides efficient road connectivity, acting as a crucial rail-road transport hub. Maritime networks link PSCCT via ports like Port-Vendres and Barcelona. Barge connections are not explicitly mentioned in the provided sources.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "FR",
+      "ulcv_ready_draft_meters": "unknown"
+    }
+  },
+  {
+    "id": "65922cc9-61e7-466a-8941-2cb4d6752e6f",
+    "entity_name": "Hupac Intermodal",
+    "attributes": {
+      "ID": "da6c110a-f143-44d3-9667-e7f3ad7c36ea",
+      "Name": "Hupac Intermodal",
+      "URL": "hupac.com",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-90",
+      "port_name": "Unknown",
+      "shore_power_status": "Hupac Intermodal offers extensive intermodal connections. Rail: 5 craneable tracks at the Antwerp terminal with a capacity for 12 train pairs daily, part of a broader network operating 130 trains per day across Europe and to the Far East. Road: 2 traffic lanes at the terminal and integrated services like the Rolling Highway for seamless cargo movement. Barge: Connections to the 1,500 km Belgian and pan-European waterway networks, including specific services on the Rhine.",
+      "primary_digital_platform": "ISO 14001",
+      "ulcv_crane_outreach_rows": "CH",
+      "ulcv_ready_draft_meters": "WOLF customer platform"
+    }
+  },
+  {
+    "id": "05514999-2cf9-412e-8390-a77e7c2cc3df",
+    "entity_name": "Kombiverkehr KG",
+    "attributes": {
+      "ID": "4d616bbd-bb7d-4b2f-82a4-8718b3972928",
+      "Name": "Kombiverkehr KG",
+      "URL": "kombiverkehr.de/en",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "yes",
+      "congestion_indicator_2025": "80-90",
+      "port_name": "Unknown",
+      "shore_power_status": "Kombiverkehr KG provides extensive intermodal connections. Rail: Operates over 170 trains per night, with 15,000 gateway connections and 110 terminals across Germany and Europe, serving numerous routes. Road: Integrated feeder and distribution services are fundamental to their strategy of shifting cargo from road to rail at their terminals. Barge: Not explicitly detailed.",
+      "primary_digital_platform": "No certifications found",
+      "ulcv_crane_outreach_rows": "DE",
+      "ulcv_ready_draft_meters": "myKombiverkehr"
+    }
+  },
+  {
+    "id": "852b4ba0-6b11-4438-aefd-2aaf0219a9b6",
+    "entity_name": "Antwerp Container Terminal",
+    "attributes": {
+      "ID": "28e6cf6b-0ec7-4b7a-b718-3d6dfcae135d",
+      "Name": "Antwerp Container Terminal",
+      "URL": "portofantwerpbruges.com/en/deepsea-terminals",
+      "europe_location_check": "yes",
+      "multimodal_container_terminal_check": "no",
+      "congestion_indicator_2025": "skipped",
+      "port_name": "skipped",
+      "shore_power_status": "skipped",
+      "primary_digital_platform": "skipped",
+      "ulcv_crane_outreach_rows": "skipped",
+      "ulcv_ready_draft_meters": "skipped",
+      "un_locode": "skipped",
+      "throughput_teu": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_capacity": "skipped"
+    }
+  },
+  {
+    "id": "f8e65fec-f376-4096-97ce-c32a4b8c6c47",
+    "entity_name": "Port of Shanghai",
+    "attributes": {
+      "ID": "8269a092-4907-4a83-9c8c-6a078c2a33a6",
+      "Name": "Port of Shanghai",
+      "URL": "en.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Over 50 million TEU",
+      "automation_level": "Cranes originating from Shanghai: 22 container rows wide. Cranes manufactured by Shanghai's Zhenhua Port Machinery Company (ZPMC): 25 rows across the deck.",
+      "country_code": "Quay Cranes: 156, Yard Cranes: Data unavailable. Handling capacity: Over 50 million TEU (annual throughput). Efficiency: Yangshan quay crane efficiency: 196.64 moves/hour; vessel productivity: 850.53 moves/hour.",
+      "intermodal_connections": "The average dwell time for containers at the Port of Shanghai is approximately 6.5 days.",
+      "crane_outreach_container_rows": "Port of Shanghai"
+    }
+  },
+  {
+    "id": "bff4ef32-fe3a-486d-8a14-323aa9c330cd",
+    "entity_name": "Port of Hong Kong",
+    "attributes": {
+      "ID": "0a295365-005c-46c4-9b3f-569bcfa10975",
+      "Name": "Port of Hong Kong",
+      "URL": "hkmpb.gov.hk/en/port.html",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "13.69 million TEU",
+      "automation_level": "Between 22 to 24 container rows",
+      "country_code": "Quay Cranes: 96, Yard Cranes: 332. Handling capacity: Over 20 million TEUs per annum. Efficiency: Average crane rate of 36 MPH with a peak rate of 40 MPH, making it one of the most efficient ports globally.",
+      "intermodal_connections": "The average container dwell time at the Port of Hong Kong is 3-4 days for import and export containers, and 4-5 days for transshipment containers.",
+      "crane_outreach_container_rows": "Port of Hong Kong"
+    }
+  },
+  {
+    "id": "f22032e7-1bab-4090-8f43-770b826a107a",
+    "entity_name": "Shenzhen Container Terminals",
+    "attributes": {
+      "ID": "673af08f-1b18-4d5b-a323-ed12e8f45799",
+      "Name": "Shenzhen Container Terminals",
+      "URL": "en.wikipedia.org/wiki/Port_of_Shenzhen",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "30,036,000 TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: over 70, Yard Cranes: Data unavailable. Handling capacity: 10 million TEU (2013). Efficiency: Remote-controlled and semi-automatic quay cranes handle over 40 containers per hour; ship planning for mega vessels takes half an hour with 1,000 moves per minute; tractor turnaround time within 35 minutes.",
+      "intermodal_connections": "In 2022, the Shenzhen area ports recorded export dwell times of 6.83 days and 6.39 days. Project44 also tracks weekly average container dwell times for outbound containers from Shenzhen.",
+      "crane_outreach_container_rows": "Port of Shenzhen"
+    }
+  },
+  {
+    "id": "bf601f37-befe-4318-856e-3f19635856ae",
+    "entity_name": "PSA Pasir Panjang Terminal",
+    "attributes": {
+      "ID": "489b6df4-fe6b-40ae-9d6d-c279dd2c9d29",
+      "Name": "PSA Pasir Panjang Terminal",
+      "URL": "singaporepsa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "40.9 million TEU",
+      "automation_level": "Between 22 and 25 container rows",
+      "country_code": "Quay Cranes: 147, Yard Cranes: 106. Handling capacity: 43.9 million TEUs. Efficiency: 20-25% productivity increase from automated yard systems; reduced average waiting times; operational excellence through data analytics and automation.",
+      "intermodal_connections": "1.1 days",
+      "crane_outreach_container_rows": "Port of Singapore"
+    }
+  },
+  {
+    "id": "a4780af1-b048-47df-b173-6dc65fac9300",
+    "entity_name": "Yangshan Phase IV Automated Container Terminal",
+    "attributes": {
+      "ID": "173700f5-787a-4997-9edd-b5f2f1bcdb35",
+      "Name": "Yangshan Phase IV Automated Container Terminal",
+      "URL": "en.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Over 8.52 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 28, Yard Cranes: 121. Handling capacity: 4-6 million TEU. Efficiency: High productivity, with individual bridge cranes exceeding 1,000 TEUs per day/night, labor productivity 213% of conventional terminals, quay crane handling efficiency of 196.64 moves/hour, and specific operations seeing efficiency increases of up to 50% or doubling.",
+      "intermodal_connections": "around 6.5 days",
+      "crane_outreach_container_rows": "Shanghai Port"
+    }
+  },
+  {
+    "id": "6a9028bb-fb3f-43e6-b0a4-d5396c25f41f",
+    "entity_name": "Tan Cang - Cat Lai Terminal",
+    "attributes": {
+      "ID": "0394abe3-445e-4447-932c-8d929908f258",
+      "Name": "Tan Cang - Cat Lai Terminal",
+      "URL": "catlaiport.com.vn/en",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "around 5,332,128 TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 24, Yard Cranes: 57. Handling capacity: 40-45 containers per hour (Kocks cranes), 100 tons lifting capacity (shore cranes). Efficiency: Optimized operations through real-time management systems like TOPX, which shorten container handling times.",
+      "intermodal_connections": "The average dwell time for containers at Tan Cang - Cat Lai Terminal is 3 days.",
+      "crane_outreach_container_rows": "Ho Chi Minh City"
+    }
+  },
+  {
+    "id": "2d8ca56c-2699-422f-9486-b6992dac75ba",
+    "entity_name": "Fuzhou Qingzhou Container Terminal",
+    "attributes": {
+      "ID": "4c890b48-7ec0-4d6a-9cb1-cbcb155fa2f5",
+      "Name": "Fuzhou Qingzhou Container Terminal",
+      "URL": "fct-fuzhou.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Unknown",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 4, Yard Cranes: Data unavailable. Handling capacity: Data unavailable. Efficiency: Data unavailable.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Fuzhou Port"
+    }
+  },
+  {
+    "id": "b4c8433a-ed57-4c4a-84cf-69fbbb5f1f70",
+    "entity_name": "Yantai International Container Terminals Ltd.",
+    "attributes": {
+      "ID": "e60f021a-bd72-4824-b561-3f2e79c61325",
+      "Name": "Yantai International Container Terminals Ltd.",
+      "URL": "ictsi.com/operations/yantai-international-container-terminals-ltd-yictl-shandong-china",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "In 2023: 4,627,700 TEU. In 2022: 4,117,800 TEU.",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 85, Yard Cranes: Data unavailable. Handling capacity: Accommodates six 200,000-DWT vessels simultaneously across 20 deep-water berths; yard storage capacity of 400,000 slots. Efficiency: Quay crane productivity of 35 moves per hour, average truck turnaround time under 32 minutes, tandem lifting capability, and high system uptime.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "not_sure"
+    }
+  },
+  {
+    "id": "8b8b8d01-2dd3-471c-9998-7ccb4a0730f8",
+    "entity_name": "Dalian Port",
+    "attributes": {
+      "ID": "8e5d86a0-668f-49bd-a1d3-23dbc40a01b4",
+      "Name": "Dalian Port",
+      "URL": "portdalian.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "4,906,861 TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 33, Yard Cranes: 24. Handling capacity: 6,600,000 TEU. Efficiency: Single quay crane operations efficiency increased by 5%, vessel operations efficiency increased by 10%.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Port of Dalian"
+    }
+  },
+  {
+    "id": "320642b2-1bff-46ed-86b6-c095ec31a3eb",
+    "entity_name": "Port of Tanjung Priok",
+    "attributes": {
+      "ID": "e79cbd1c-6c25-41f0-a6a2-e629d4e95659",
+      "Name": "Port of Tanjung Priok",
+      "URL": "npct1.co.id",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "7.6 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 8, Yard Cranes: 24. Handling capacity: 1.5 million TEUs. Efficiency: 205 ship-to-shore moves per hour with a Gross Crane Rate (GCR) of 43 moves per hour.",
+      "intermodal_connections": "The average dwell time at Tanjung Priok Port was reported as 3 to 3.2 days in September 2016. Earlier figures from 2013 indicated an average of 6.4 days.",
+      "crane_outreach_container_rows": "Port of Tanjung Priok"
+    }
+  },
+  {
+    "id": "482d8313-db95-4134-8572-d19686da2e39",
+    "entity_name": "Mawan SmartPort (MCT)",
+    "attributes": {
+      "ID": "0adde97e-aa51-49fd-b45f-b08bd9f4e185",
+      "Name": "Mawan SmartPort (MCT)",
+      "URL": "en.portshekou.com/xmgk",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "3 million TEUs",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: Data unavailable, Yard Cranes: Data unavailable. Handling capacity: Data unavailable. Efficiency: Quay crane efficiency: remote control semi-automatic operation is 28 containers/hour, remote control full manual operation is 35 containers/hour, average achieved efficiency is 29.34 containers/hour.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Port of Shenzhen"
+    }
+  },
+  {
+    "id": "9851b553-f711-4792-bb25-96e8b6a49124",
+    "entity_name": "Port Klang",
+    "attributes": {
+      "ID": "37dc7c48-0a78-42ed-a923-047303ca68ac",
+      "Name": "Port Klang",
+      "URL": "pka.gov.my/index.php/en",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "14.64 million TEU",
+      "automation_level": "24 containers, 18 containers, 21 rows",
+      "country_code": "Quay Cranes: 66, Yard Cranes: Data unavailable. Handling capacity: 14 million TEUs annually. Efficiency: 30 moves per hour.",
+      "intermodal_connections": "The average import dwell time at Port Klang is 2.8 days, and the average export dwell time is 1.9 days.",
+      "crane_outreach_container_rows": "Port Klang",
+      "report_tri_hub.port_profile": {
+        "port_name": "Port Klang",
+        "country": "Malaysia",
+        "primary_operators": "Port Klang Authority (PKA), Westports, Northport",
+        "main_function": "Regional Transshipment & National Gateway Hub"
+      }
+    }
+  },
+  {
+    "id": "74e1aaae-25b7-4231-81a6-4c9054b03b89",
+    "entity_name": "Port of Tanjung Pelepas",
+    "attributes": {
+      "ID": "92dad76f-79c6-43e3-9fce-642fe471d3a1",
+      "Name": "Port of Tanjung Pelepas",
+      "URL": "ptp.com.my",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "12.25 million TEU",
+      "automation_level": "24 cranes (container rows)",
+      "country_code": "Quay Cranes: 66, Yard Cranes: 174. Handling capacity: Over 12.5 million TEU per year. Efficiency: Recognized as the 5th most efficient container port in the world, with recent optimizations leading to reduced quay crane waiting time and truck cycle time.",
+      "intermodal_connections": "7 days",
+      "crane_outreach_container_rows": "Port of Tanjung Pelepas"
+    }
+  },
+  {
+    "id": "8384012f-aca2-4a40-85e6-9e8a84f5c122",
+    "entity_name": "Port of Tianjin",
+    "attributes": {
+      "ID": "e7e72249-641a-4868-a545-85afb0154011",
+      "Name": "Port of Tianjin",
+      "URL": "tianjin-port.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "23.28 million TEU",
+      "automation_level": "18 containers wide",
+      "country_code": "Quay Cranes: 23, Yard Cranes: Data unavailable. Handling capacity: 685,285 TEU/QC. Efficiency: 20 mph (Move per Hour).",
+      "intermodal_connections": "The average dwell time for export containers at the Port of Tianjin is 3.4 days, and for import containers, it is 3.0 days.",
+      "crane_outreach_container_rows": "Port of Tianjin"
+    }
+  },
+  {
+    "id": "b542e4fa-7695-48f8-bd00-3ded8bec41ec",
+    "entity_name": "Port of Guangzhou",
+    "attributes": {
+      "ID": "a876f8c7-2670-4f3d-a58f-0bfba45d7a10",
+      "Name": "Port of Guangzhou",
+      "URL": "en.gzport.com/pub/ywwzmb1/index.html",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "26.45 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 12, Yard Cranes: 36. Handling capacity: 1,440,000 TEUs. Efficiency: average vessel turnaround efficiency increased by 70.22%, and the average bridge turnaround efficiency rose by 15.47%.",
+      "intermodal_connections": "The average dwell time for the Port of Guangzhou is 0.8 days.",
+      "crane_outreach_container_rows": "Port of Guangzhou"
+    }
+  },
+  {
+    "id": "94f1dc3e-d361-4c8a-a3b5-63f56fce00c8",
+    "entity_name": "Ho Chi Minh City Port",
+    "attributes": {
+      "ID": "1a129da9-89ac-4845-b77a-2f3ecaae2057",
+      "Name": "Ho Chi Minh City Port",
+      "URL": "saigonport.vn/home",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "9.1 million TEU",
+      "automation_level": "13 container rows and 14 container rows",
+      "country_code": "Quay Cranes: 9, Yard Cranes: 5. Handling capacity: 100 tons. Efficiency: 24/7 stevedoring operations.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "not_sure"
+    }
+  },
+  {
+    "id": "d62fcadd-540b-48d4-bed8-f1c1896bc358",
+    "entity_name": "Guangzhou South China Oceangate Container Terminal",
+    "attributes": {
+      "ID": "4c77a6c4-56f7-486e-b9fc-af063255115d",
+      "Name": "Guangzhou South China Oceangate Container Terminal",
+      "URL": "goct.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "5,747,136 TEU",
+      "automation_level": "23 containers across",
+      "country_code": "Quay Cranes: 72, Yard Cranes: 79. Handling capacity: 5,761,203 TEU. Efficiency: lower-than-average efficiency.",
+      "intermodal_connections": "The Guangzhou South China Oceangate Container Terminal (GOCT) has an import dwell time of 5.0 days. Export dwell time is 0.9 days, and transshipment dwell time is 0.8 days.",
+      "crane_outreach_container_rows": "Guangzhou Harbor"
+    }
+  },
+  {
+    "id": "1de50715-2fcb-4f40-ab5c-3997ebc35805",
+    "entity_name": "Port of Ningbo-Zhoushan",
+    "attributes": {
+      "ID": "0ed83c7a-d2de-4233-b192-480adb04e5d8",
+      "Name": "Port of Ningbo-Zhoushan",
+      "URL": "zjseaport.com/jtwwen/gywm/gkgk",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "47.64 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Data unavailable.",
+      "intermodal_connections": "The average container dwell time at the Port of Ningbo-Zhoushan was 4.4 days in August 2024.",
+      "crane_outreach_container_rows": "Port of Ningbo-Zhoushan"
+    }
+  },
+  {
+    "id": "bf68135c-d950-40ea-87bf-f554d741f4f2",
+    "entity_name": "Port of Singapore",
+    "attributes": {
+      "ID": "c8a91a7d-b348-4a76-a6ac-fd5e577992c1",
+      "Name": "Port of Singapore",
+      "URL": "singaporepsa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "41.12 million TEU",
+      "automation_level": "24 rows of containers",
+      "country_code": "Quay Cranes: 245, Yard Cranes: ~1000. Handling capacity: ~40 million TEU annually. Efficiency: Advanced automation, remote-controlled operations, twin-lift capability, data analytics, and electrification.",
+      "intermodal_connections": "The average container dwell time at the Port of Singapore is reported as 7.1 days as of March 2025. More recent data from May 2025 indicates that dwell times for transshipments average 9.5 days.",
+      "crane_outreach_container_rows": "Port of Singapore",
+      "report_tri_hub.port_profile": {
+        "port_name": "Port of Singapore",
+        "country": "Singapore",
+        "primary_operators": "Maritime and Port Authority of Singapore (MPA), PSA Singapore",
+        "main_function": "Global Transshipment Hub"
+      }
+    }
+  },
+  {
+    "id": "00003c68-e3eb-4562-8073-0e094afecdff",
+    "entity_name": "Port of Rizhao",
+    "attributes": {
+      "ID": "2284ad10-5729-4876-847b-a294c29070bf",
+      "Name": "Port of Rizhao",
+      "URL": "rzport.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Approximately 6.26 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 22, Yard Cranes: 49. Handling capacity: 6,260,391 TEU (annual throughput); 58 container units per hour (single-crane peak). Efficiency: 0.49 (static efficiency); Malmquist index analysis shows positive trends (effch: 1.073, techch: 1.012, tfpch: 1.086); Ranked seventh globally in annual cargo throughput.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Port of Rizhao"
+    }
+  },
+  {
+    "id": "04995a87-51c8-4319-9435-b3bb7b243a83",
+    "entity_name": "New Priok Container Terminal One (NPCT1)",
+    "attributes": {
+      "ID": "50063ce0-4f4b-4c2c-94c9-e6042c465553",
+      "Name": "New Priok Container Terminal One (NPCT1)",
+      "URL": "npct1.co.id",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "1 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 8, Yard Cranes: 24. Handling capacity: Data unavailable. Efficiency: 30 containers per hour.",
+      "intermodal_connections": "The average dwell time at New Priok Container Terminal One (NPCT1) is between 3 to 4 days.",
+      "crane_outreach_container_rows": "not_sure"
+    }
+  },
+  {
+    "id": "4acf07b5-f737-4a5f-aa64-41092df3e034",
+    "entity_name": "LYG-PSA Container Terminal",
+    "attributes": {
+      "ID": "35f1c5d0-12f6-47b2-be57-b8331283f998",
+      "Name": "LYG-PSA Container Terminal",
+      "URL": "lyg-psa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Unknown",
+      "automation_level": "23 rows",
+      "country_code": "Quay Cranes: 14. Yard Cranes: Data unavailable. Handling capacity: Data unavailable. Efficiency: Data unavailable.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Port of Lianyungang"
+    }
+  },
+  {
+    "id": "74d16d1d-0a5a-4ca1-ac2d-d2e7ac97b2b4",
+    "entity_name": "PSA Corporation Limited",
+    "attributes": {
+      "ID": "488ada5a-d756-44fb-b888-57643c46c7a5",
+      "Name": "PSA Corporation Limited",
+      "URL": "singaporepsa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "In 2024, PSA International reported a global annual container throughput of 100.2 million TEU, while PSA Singapore handled 40.9 million TEU.",
+      "automation_level": "24 rows of containers",
+      "country_code": "Data unavailable.",
+      "intermodal_connections": "For transshipment cargo, the average dwell time at PSA Singapore is 7-14 days.",
+      "crane_outreach_container_rows": "Port of Singapore"
+    }
+  },
+  {
+    "id": "13fec6da-13a3-46fb-8488-90fe73904043",
+    "entity_name": "Hongkong International Terminals Limited",
+    "attributes": {
+      "ID": "16549dd7-73b7-45d1-816b-4004f7c6b3f6",
+      "Name": "Hongkong International Terminals Limited",
+      "URL": "hit.com.hk",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "six million TEU",
+      "automation_level": "22 rows",
+      "country_code": "Quay Cranes: 46, Yard Cranes: 179. Handling capacity: 20 million TEU. Efficiency: 20% more efficient and productive than manual ones.",
+      "intermodal_connections": "The average container dwell time at the Port of Hong Kong ranges from 3 to 5 days.",
+      "crane_outreach_container_rows": "Port of Hong Kong"
+    }
+  },
+  {
+    "id": "64186b60-e78d-488e-9c9f-bd80693e41bf",
+    "entity_name": "Chiwan Container Terminal",
+    "attributes": {
+      "ID": "e2ace617-40ba-4b44-a089-24fe49125e9b",
+      "Name": "Chiwan Container Terminal",
+      "URL": "cmport.com.hk/EN/business/Detail.aspx?id=10005316",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "5.1 million TEU",
+      "automation_level": "22 rows of containers",
+      "country_code": "Quay Cranes: 35, Yard Cranes: 108. Handling capacity: 6.2 million TEUs. Efficiency: Post-Panamax quay cranes, twin-lift capability for quay and yard cranes, RTGs can stack 6 tiers.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Port of Shenzhen"
+    }
+  },
+  {
+    "id": "e1da57f7-6dc5-4cf9-928f-661fdb8f9176",
+    "entity_name": "PSA Singapore Terminals",
+    "attributes": {
+      "ID": "bbcdeec1-e87b-431f-b3b5-023ffba7e476",
+      "Name": "PSA Singapore Terminals",
+      "URL": "singaporepsa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "40.9 million TEU",
+      "automation_level": "24 rows",
+      "country_code": "Quay Cranes: Data unavailable, Yard Cranes: Data unavailable. Handling capacity: 43.9 million TEUs. Efficiency: Automated systems, AI-enabled technology for STS cranes, fully-automated electric yard crane system.",
+      "intermodal_connections": "The average dwell time for containers in Singapore is 7.1 days.",
+      "crane_outreach_container_rows": "Port of Singapore"
+    }
+  },
+  {
+    "id": "972baacc-d357-4124-bf94-61a6ab84c40e",
+    "entity_name": "Yantian International Container Terminals",
+    "attributes": {
+      "ID": "3ccc9909-53b4-4f98-854c-f22b51548f01",
+      "Name": "Yantian International Container Terminals",
+      "URL": "yict.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "15 million TEU",
+      "automation_level": "Between 20 and 24 container rows",
+      "country_code": "Quay Cranes: 85, Yard Cranes: 283. Handling capacity: 27 Super Post-Panamax cranes capable of tandem lifting operations. Efficiency: Quay crane productivity ratio of 35 moves per hour. Average truck turnaround time less than 32 minutes.",
+      "intermodal_connections": "The rolling seven-day average dwell time at Yantian Port was 12.9 days for exports and 4.2 days for imports as of July 1, 2021.",
+      "crane_outreach_container_rows": "Yantian Port"
+    }
+  },
+  {
+    "id": "1c254708-64b3-49f5-9e1b-2cabb5f23611",
+    "entity_name": "Cai Mep International Terminal",
+    "attributes": {
+      "ID": "380fe5ef-7b6a-4b98-9a51-88d2e90734b0",
+      "Name": "Cai Mep International Terminal",
+      "URL": "cmit.com.vn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "1.80 million TEU",
+      "automation_level": "23 container rows",
+      "country_code": "Quay Cranes: 6, Yard Cranes: 15. Handling capacity: 65-100 Tons. Efficiency: Average crane productivity over 42 containers/hour.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Cai Mep"
+    }
+  },
+  {
+    "id": "b2550d1e-be86-4893-82cf-7194a36c780c",
+    "entity_name": "Shekou Container Terminals Ltd.",
+    "attributes": {
+      "ID": "8eac676a-02f8-4729-9eab-36f64a1cb964",
+      "Name": "Shekou Container Terminals Ltd.",
+      "URL": "szports.org.cn/en/about/member/item/10-sct.html",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "5.62 million TEU",
+      "automation_level": "48-meter outreach, capable of handling 17 containers wide",
+      "country_code": "Quay Cranes: 33, Yard Cranes: 107. Handling capacity: Data unavailable. Efficiency: Data unavailable.",
+      "intermodal_connections": "The container yard dwell time for Shekou Port is 2.6 days for imports, 7.0 days for exports, and 4.6 days for transshipments.",
+      "crane_outreach_container_rows": "Shekou"
+    }
+  },
+  {
+    "id": "3e13f1c9-70cb-4a01-9c25-d0703221005d",
+    "entity_name": "Ningbo Beilun International Container Terminal (NBCT)",
+    "attributes": {
+      "ID": "b487a2ec-7ef4-444e-a7d9-9bffea7c58b5",
+      "Name": "Ningbo Beilun International Container Terminal (NBCT)",
+      "URL": "nbct.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "34.2 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Data unavailable.",
+      "intermodal_connections": "The average dwell time for containers at Ningbo Beilun International Container Terminal (NBCT) varies by type: 7.0 days for exports, 1.6 days for imports, and 8.7 days for transshipments.",
+      "crane_outreach_container_rows": "Port of Ningbo-Zhoushan"
+    }
+  },
+  {
+    "id": "97d217bb-9f63-4858-a4a3-53c7e7e4b3f3",
+    "entity_name": "Shanghai East Container Terminal",
+    "attributes": {
+      "ID": "add0b41e-0953-45e9-b6b2-e8cfb9b3fb89",
+      "Name": "Shanghai East Container Terminal",
+      "URL": "apmterminals.com/en/shanghai",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Unknown",
+      "automation_level": "23 containers",
+      "country_code": "Quay Cranes: 17, Yard Cranes: 48. Handling capacity: Lifting capacity of 61 tons (for STS cranes). Efficiency: Data unavailable.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Shanghai Port"
+    }
+  },
+  {
+    "id": "7fc674a0-c77f-408c-8895-15bc46b684c6",
+    "entity_name": "Qingdao Qianwan Container Terminal",
+    "attributes": {
+      "ID": "1e7f80d7-7adf-47f3-88f3-01b7730c5d2b",
+      "Name": "Qingdao Qianwan Container Terminal",
+      "URL": "en.qqct.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "6.5 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 41, Yard Cranes: 110. Handling capacity: 9 million TEU. Efficiency: world class container handling facility provides efficient and cost-effective service.",
+      "intermodal_connections": "The average dwell time for import containers at Qingdao Qianwan Container Terminal is 2.0 days, and for export containers, it is 3.0 days.",
+      "crane_outreach_container_rows": "Qingdao Port"
+    }
+  },
+  {
+    "id": "0b48efd6-cb86-496d-89f7-2eada10042c8",
+    "entity_name": "Waigaoqiao Port",
+    "attributes": {
+      "ID": "c966277e-2983-400a-ac69-71644b464400",
+      "Name": "Waigaoqiao Port",
+      "URL": "en.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "ten million TEUs",
+      "automation_level": "23 containers",
+      "country_code": "Quay Cranes: 17, Yard Cranes: Data unavailable. Handling capacity: 61 tons (for super-Panamax STS cranes), 40 tons (for additional cranes). Efficiency: Data unavailable.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Waigaoqiao Port"
+    }
+  },
+  {
+    "id": "04f0c597-683d-4901-bc04-9afb814139a9",
+    "entity_name": "Yangshan Deep-Water Port",
+    "attributes": {
+      "ID": "c19a444b-cae5-4a23-90c2-4f045bedcc50",
+      "Name": "Yangshan Deep-Water Port",
+      "URL": "en.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "Over 25 million TEU",
+      "automation_level": "Not available",
+      "country_code": "Quay Cranes: 34, Yard Cranes: 120 RTG. Handling capacity: 26,066 TEUs in 24 hours. Efficiency: Ranked #1 in 2023 CPPI, reduced ship waiting times, and a 213% increase in efficiency compared to traditional ports.",
+      "intermodal_connections": "Unknown",
+      "crane_outreach_container_rows": "Yangshan Deep-Water Port"
+    }
+  },
+  {
+    "id": "6a0d5716-ab88-405d-9be3-ff255cf8ed47",
+    "entity_name": "Tuas Port",
+    "attributes": {
+      "ID": "a89b0342-cbf9-4dab-8e9b-99aaf96a0905",
+      "Name": "Tuas Port",
+      "URL": "singaporepsa.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "40.9 million TEU",
+      "automation_level": "Between 24 and 25 container rows",
+      "country_code": "Quay Cranes: Data unavailable, Yard Cranes: Data unavailable. Handling capacity: 65 million TEUs (projected). Efficiency: High efficiency through full automation, AI, electrification, AGVs, and advanced digital architecture.",
+      "intermodal_connections": "Under 2 days",
+      "crane_outreach_container_rows": "Port of Singapore"
+    }
+  },
+  {
+    "id": "6eef9a08-d6f6-497a-b120-6f8a8ec3aad1",
+    "entity_name": "Quanzhou Port",
+    "attributes": {
+      "ID": "c224b223-51bd-43e5-9502-3ecd09c62502",
+      "Name": "Quanzhou Port",
+      "URL": "thefreight.net/port/quanzhou-cnqzj",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "no",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "2fdd593b-af0c-4424-bf2b-35a9b97438f1",
+    "entity_name": "NANTONG TONGHAI TERMINAL",
+    "attributes": {
+      "ID": "92ffcf6c-2f4f-4719-8be3-a7df656344ee",
+      "Name": "NANTONG TONGHAI TERMINAL",
+      "URL": "nttonghaiport.com",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "no",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "88a1133a-e7d7-4b83-8ce2-0f4e78c0477a",
+    "entity_name": "Shanghai International Port Group",
+    "attributes": {
+      "ID": "77e3060c-45d0-4016-92a2-5fa84d5d9f16",
+      "Name": "Shanghai International Port Group",
+      "URL": "en.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "yes",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "fbde440f-289c-4451-b165-4fecf0dd1240",
+    "entity_name": "COSCO-PSA Terminal (Shanghai)",
+    "attributes": {
+      "ID": "f6358c1f-d5e8-4c3b-abe6-e080289bdd50",
+      "Name": "COSCO-PSA Terminal (Shanghai)",
+      "URL": "en.wikipedia.org/wiki/COSCO_Shipping_Ports",
+      "Description": "COSCO Shipping Ports is a significant global operator of container terminals. While the specific name \"COSCO-PSA Terminal\" is associated with operations in Singapore, COSCO Shipping Ports has a substantial presence in Shanghai, China. Shanghai is the world's busiest container port, functioning as a major seaport and river port with a capacity far exceeding 10,000 TEU and ranking first globally in container throughput.",
+      "location_check": "no",
+      "port_type_check": "yes",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "df202d7c-d898-48a9-9934-11f77c1aea52",
+    "entity_name": "Port of Shenzhen",
+    "attributes": {
+      "ID": "228cf2ac-8442-48cf-8e4e-385a5297c6bc",
+      "Name": "Port of Shenzhen",
+      "URL": "sz.gov.cn/en_szgov/life/transport/ports/index.html",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "1ca330b2-fd49-4e48-8e09-eba3d4bd8387",
+    "entity_name": "Shanghai Luojing Port",
+    "attributes": {
+      "ID": "1288a973-999c-433f-9114-4ec284445d35",
+      "Name": "Shanghai Luojing Port",
+      "URL": "luojing.portshanghai.com.cn",
+      "location_check": "yes",
+      "port_type_check": "yes",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "9a28ed78-e5bb-4729-ba83-38ab6b7a26a9",
+    "entity_name": "Laem Chabang Port",
+    "attributes": {
+      "ID": "5812e6ae-6455-47c5-af65-a3469e6a0857",
+      "Name": "Laem Chabang Port",
+      "URL": "lcp.port.co.th/cs/internet/lcp/Information.html",
+      "Description": "Laem Chabang Port is a major deep-sea port located on Thailand's east coast, serving as a primary gateway for container traffic and a hub for export-oriented industries. It is one of the busiest ports in Southeast Asia, handling over 8 million TEU annually, and is recognized as a world-class container port. The port features multiple container terminals and is equipped to handle large vessels, playing a vital role in international trade.",
+      "location_check": "yes",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped",
+      "report_tri_hub.port_profile": {
+        "port_name": "Laem Chabang Port",
+        "country": "Thailand",
+        "primary_operators": "Port Authority of Thailand (PAT)",
+        "main_function": "National Gateway Port and Eastern Economic Corridor (EEC) Hub"
+      }
+    }
+  },
+  {
+    "id": "d4fc76d2-fc7e-4e13-8d07-9644b1625ba3",
+    "entity_name": "Kaohsiung Port",
+    "attributes": {
+      "ID": "2cdd5922-feb8-45a0-b4d1-ae80346224d7",
+      "Name": "Kaohsiung Port",
+      "URL": "en.wikipedia.org/wiki/List_of_busiest_container_ports",
+      "Description": "Kaohsiung Port is a major international seaport located in Taiwan, consistently ranked among the world's busiest container ports. It handles millions of TEUs annually, serving as a significant maritime trade hub in East Asia.",
+      "location_check": "no",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "yes",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "104546d7-77da-4b3f-b87b-0b829b8c7f6f",
+    "entity_name": "Lanshan Port",
+    "attributes": {
+      "ID": "09220d48-9665-4d9a-aaa1-e29bcdb3e628",
+      "Name": "Lanshan Port",
+      "URL": "thefreight.net/port/lanshan-cnlsn",
+      "location_check": "skipped",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "35228662-0de9-419d-9ae2-bb1ed6ba918e",
+    "entity_name": "Wusongkou Container Terminal",
+    "attributes": {
+      "ID": "84614f51-1130-4eba-b94b-d0c598a3de7a",
+      "Name": "Wusongkou Container Terminal",
+      "URL": "worldshipping.org/top-50-container-ports",
+      "Description": "Wusongkou Container Terminal is a significant container handling facility located within the Port of Shanghai, China. The Port of Shanghai is recognized as the world's busiest container port, handling tens of millions of TEUs annually, thus meeting the criteria for high capacity and global ranking.",
+      "location_check": "skipped",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "eb6fe567-5fee-4a35-b97d-eb2ad983d2d5",
+    "entity_name": "Zhenhai Container Terminal (Ningbo-Zhoushan)",
+    "attributes": {
+      "ID": "9994308e-76d2-4239-bb48-8e8a23079584",
+      "Name": "Zhenhai Container Terminal (Ningbo-Zhoushan)",
+      "URL": "nbport.com.cn/gfww",
+      "Description": "Zhenhai Container Terminal is part of the Ningbo-Zhoushan Port, one of the world's busiest container ports, consistently ranking among the top three globally. Located in China, it functions as a major seaport and a vital hub connecting inland waterways to international trade routes. The port boasts extensive infrastructure, including numerous large berths capable of handling significant container volumes, and plays a crucial role in global supply chains.",
+      "location_check": "skipped",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "fd339100-4911-41ea-a802-9fbdc68bbab8",
+    "entity_name": "Yangshan Deepwater Port Phase 3",
+    "attributes": {
+      "ID": "c690be06-32a4-4bfc-b413-541b791bda5b",
+      "Name": "Yangshan Deepwater Port Phase 3",
+      "URL": "incodocs.com/ports/cn/sea-port/cnsgh",
+      "Description": "Yangshan Deepwater Port Phase 3 is a container terminal located within the Yangshan Deepwater Port complex in Shanghai, China. As part of Shanghai, the world's busiest port, this terminal is a significant facility for handling ultra-large container ships and contributes to the massive container throughput of the region.",
+      "location_check": "skipped",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "bf2e7319-efab-4476-8be2-24b8535f300a",
+    "entity_name": "Port of Zhuhai",
+    "attributes": {
+      "ID": "7006d51c-5e06-4ec1-ba34-fe7cd567570c",
+      "Name": "Port of Zhuhai",
+      "Description": "Not found in provided search results.",
+      "location_check": "skipped",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "no",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "439f2018-9eab-4bd1-a2e3-9bb2291200ac",
+    "entity_name": "Port of Manila",
+    "attributes": {
+      "ID": "893e09ca-83cd-4db8-bcc0-f68d481f1e95",
+      "Name": "Port of Manila",
+      "URL": "shiphub.co/top-50-seaports-2022",
+      "Description": "The Port of Manila is a significant seaport in the Philippines, located in Southeast Asia. It is recognized as one of the world's busiest container ports, ranking within the top 50 globally. It plays a critical role in the country's international trade and cargo handling.",
+      "location_check": "no",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "skipped",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  },
+  {
+    "id": "83b89d52-e8f1-4941-8f90-ebdfd496cbde",
+    "entity_name": "Nanshan Port",
+    "attributes": {
+      "ID": "f8a0b7f4-44e3-4a13-806d-d0a10cfa55de",
+      "Name": "Nanshan Port",
+      "URL": "portofnansha.com",
+      "location_check": "no",
+      "port_type_check": "skipped",
+      "storage_capacity_check": "skipped",
+      "top_50_busiest_port_check": "skipped",
+      "annual_throughput_amount": "skipped",
+      "automation_level": "skipped",
+      "country_code": "skipped",
+      "intermodal_connections": "skipped",
+      "crane_outreach_container_rows": "skipped",
+      "terminal_name": "skipped",
+      "un_locode": "skipped",
+      "annual_throughput_teu": "skipped",
+      "number_of_cranes": "skipped",
+      "terminal_operator": "skipped"
+    }
+  }
+]

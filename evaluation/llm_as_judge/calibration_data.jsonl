@@ -1,0 +1,27 @@
+# LLM-as-Judge Calibration Data
+#
+# This file contains calibrated examples for training/validating the LLM judge.
+# Each line contains:
+# - A question from the benchmark
+# - Multiple agent responses with varying quality
+# - Expert human ratings for each response
+# - Expected judge scores
+#
+# Used to:
+# 1. Calibrate the judge prompts
+# 2. Validate inter-rater reliability
+# 3. Establish baseline judgment quality
+#
+# Format:
+# {
+#   "question_id": "QMCO-001",
+#   "responses": [
+#     {
+#       "agent": "baseline-gpt4",
+#       "answer": "...",
+#       "reasoning": "...",
+#       "human_rating": {"correctness": 9, "reasoning": 8, "tools": 10},
+#       "expected_judge_rating": {"correctness": 9, "reasoning": 8, "tools": 10}
+#     }
+#   ]
+# }
