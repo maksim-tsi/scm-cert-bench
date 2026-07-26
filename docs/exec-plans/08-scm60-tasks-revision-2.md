@@ -12,9 +12,12 @@ extension. The historical questions-only bundle is immutable.
 - [x] Preserve `scenario_context` and `agent_prompt` as distinct fields.
 - [x] Exclude the ambiguous Kraljic task from the candidate.
 - [x] Record that no same-family L-sized reserve is currently available.
-- [ ] Add the researcher-approved independently audited replacement.
-- [ ] Freeze exactly 60 records at S/M/L 8/25/27.
+- [x] Add the researcher-approved independently audited replacement.
+- [x] Freeze exactly 60 records at S/M/L 8/25/27.
 
-The candidate is deliberately blocked at 59 records. It is not a benchmark
-release and must not be used for provider execution until the replacement and
-private evaluator are approved and hash-bound.
+The 59-record candidate remains immutable blocker provenance. The separate
+60-record Revision 2 artifact includes the authorized, independently audited
+same-family replacement and binds the complete public rendering contract. It
+is not a benchmark release and grants no provider authority; research-factory
+must separately bind the private evaluator pack, Tool Catalog v2, Prompt Pack
+v2, sandbox image, and Contract 0.7 before any qualification attempt.

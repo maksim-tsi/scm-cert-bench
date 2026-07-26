@@ -1,0 +1,84 @@
+{
+  "answer_fields_present": false,
+  "changes": [
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "MPS_PAB_Calc_Rotterdam_2025H1"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "atp_qingdao_terminal_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "bde75e36-ae38-4732-98dc-59967b6f7c64"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "SC_CSL_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "sc_avail_calc_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "sc_failure_rate_arken_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "supply_chain_load_calc_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "supply_chain_turnover_2024_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "demand_forecast_001"
+    },
+    {
+      "change": "researcher_approved_new_same_family_replacement",
+      "replaces": "kraljic_strategic_item_analysis_001",
+      "task_id": "sc_kraljic_weighted_port_automation_001"
+    }
+  ],
+  "dataset": {
+    "path": "data/gold/scm60_tasks_revision_2_questions_only.jsonl",
+    "sha256": "67b17a83102e0fa4a3de89431f973b9832ac2dfbeeadabb7ece08a7ac065c4f0",
+    "size_counts": {
+      "L": 27,
+      "M": 25,
+      "S": 8
+    },
+    "task_count": 60
+  },
+  "provider_execution_authorized": false,
+  "rendering": {
+    "canonical_template": "Scenario context:\n{scenario_context}\n\nTask:\n{agent_prompt}",
+    "context_delivery_task_ids": [
+      "quanzhou_port_forecast_001",
+      "sc_wacc_001"
+    ],
+    "provider_payload_fields": [
+      "scenario_context",
+      "agent_prompt"
+    ]
+  },
+  "replacement": {
+    "excluded_task_id": "kraljic_strategic_item_analysis_001",
+    "independent_public_audit_required": true,
+    "kernel": "weighted_kraljic_strategy_classification",
+    "replacement_public_proposal_sha256": "bf4eabc6dc0dcdaa321af3fad9f9972c53225d56b4c12c9633472531502c175b",
+    "replacement_task_id": "sc_kraljic_weighted_port_automation_001",
+    "researcher_authorized": true
+  },
+  "revision_id": "SCM60-R2",
+  "schema_version": "0.2",
+  "selection_sha256": "091fca7c708710f9bc06be78474266b7c4922679ed9f862e76e26697434edfeb",
+  "source": {
+    "path": "data/gold/golden_tasks_questions_only.jsonl",
+    "sha256": "342d0d37835c3762e04067f3ef8d021f704a905ca7acebe5e5a03fa1b6295484"
+  },
+  "status": "FROZEN_PENDING_RESEARCH_FACTORY_BINDING"
+}
