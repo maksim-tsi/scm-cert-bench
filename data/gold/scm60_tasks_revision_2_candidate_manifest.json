@@ -1,0 +1,79 @@
+{
+  "answer_fields_present": false,
+  "candidate": {
+    "path": "data/gold/scm60_tasks_revision_2_candidate_questions_only.jsonl",
+    "sha256": "a1407d35336c829629cbf788c3f4d7a59d5afaa3c60212dd501db16082d3db98",
+    "size_counts": {
+      "L": 26,
+      "M": 25,
+      "S": 8
+    },
+    "task_count": 59
+  },
+  "changes": [
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "MPS_PAB_Calc_Rotterdam_2025H1"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "atp_qingdao_terminal_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "bde75e36-ae38-4732-98dc-59967b6f7c64"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "SC_CSL_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "sc_avail_calc_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "sc_failure_rate_arken_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "supply_chain_load_calc_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "supply_chain_turnover_2024_001"
+    },
+    {
+      "change": "kernel_preserving_prompt_clarification",
+      "task_id": "demand_forecast_001"
+    }
+  ],
+  "excluded_task_id": "kraljic_strategic_item_analysis_001",
+  "provider_execution_authorized": false,
+  "rendering": {
+    "canonical_template": "Scenario context:\\n{scenario_context}\\n\\nTask:\\n{agent_prompt}",
+    "context_delivery_task_ids": [
+      "quanzhou_port_forecast_001",
+      "sc_wacc_001"
+    ],
+    "provider_payload_fields": [
+      "scenario_context",
+      "agent_prompt"
+    ]
+  },
+  "replacement": {
+    "reason": "No independently audited unused same-family L-sized reserve exists in the precommitted reserve population.",
+    "required_family": "strategy_and_classification",
+    "required_kernel": "kraljic_or_equivalent_unique_strategy_classification",
+    "required_size": "L",
+    "status": "researcher_decision_required"
+  },
+  "revision_id": "SCM60-R2-CANDIDATE",
+  "schema_version": "0.1",
+  "selection_sha256": "091fca7c708710f9bc06be78474266b7c4922679ed9f862e76e26697434edfeb",
+  "source": {
+    "path": "data/gold/golden_tasks_questions_only.jsonl",
+    "sha256": "342d0d37835c3762e04067f3ef8d021f704a905ca7acebe5e5a03fa1b6295484"
+  },
+  "status": "BLOCKED_REPLACEMENT_REQUIRED"
+}
